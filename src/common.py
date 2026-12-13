@@ -26,6 +26,11 @@ def load_config(path: str | Path = ROOT / "config.yaml") -> dict[str, Any]:
         threshold = cfg["cleaning"]["fuzzy_match_threshold"]
         if isinstance(threshold, bool) or not isinstance(threshold, (int, float)) or not 0 <= threshold <= 100:
             raise ValueError(f"cleaning.fuzzy_match_threshold must be a number from 0 to 100, got {threshold!r}")
+        recent = cfg["project"]["twist"]["recent_games_year"]
+        games = sorted(cfg["sources"]["wikipedia"]["pages"])
+        if recent not in games:
+            raise ValueError(f"project.twist.recent_games_year must be a Summer Games year "
+                             f"({', '.join(str(y) for y in games[-5:])}, ...), got {recent!r}")
     except (OSError, UnicodeError, yaml.YAMLError, ValueError, KeyError, TypeError) as error:
         raise SystemExit(f"ERROR: cannot use {path}: {type(error).__name__}: {error}\n"
                          "Fix the setting (or restore the file with: git checkout -- config.yaml) and run again.")

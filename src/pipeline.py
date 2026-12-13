@@ -135,6 +135,10 @@ def run_full(cfg: dict[str, Any], out: dict[str, Any], logger: logging.Logger, d
     wb_countries = clean_wb_country_metadata(cfg, logger)
     medals_kept, medals_rej, countries, countries_rej, wb_countries = map(
         blank_to_na, (medals_kept, medals_rej, countries, countries_rej, wb_countries))
+    code = cfg["project"]["twist"]["case_study_country"]
+    if code not in set(countries["cca3"]):
+        raise SystemExit(f"ERROR: project.twist.case_study_country {code!r} is not an ISO3 country code "
+                         "(for example EGY or USA). No output was changed.")
     _save(medals_kept, interim / "medals_kept.csv")
     _save(medals_rej, rejected / "medals_rejected.csv")
     _save(countries, interim / "countries_cleaned.csv")
