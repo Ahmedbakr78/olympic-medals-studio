@@ -53,7 +53,7 @@ The options below work with both `./run.sh` and `python -m src.pipeline`:
 **Change a setting and re-run:** edit `config.yaml` (for example `project.twist.recent_games_year` or
 `cleaning.fuzzy_match_threshold`), then run `./run.sh` again. It recomputes everything from raw in a few seconds.
 
-**Trace rows back to raw data** (on Windows use `python`):
+**Trace rows back to raw data** (on Windows use `python`; each run picks and prints a new seed, `--seed N` repeats it):
 
 ```bash
 .venv/bin/python -m src.trace --random 3
