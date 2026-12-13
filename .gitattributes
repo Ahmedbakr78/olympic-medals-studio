@@ -1,1 +1,6 @@
+# LF everywhere so a Windows run gives the same bytes as a Mac run
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+# raw snapshots are never converted (their SHA-256 is in MANIFEST.csv)
 data/raw/** binary

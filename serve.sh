@@ -1,14 +1,10 @@
 #!/usr/bin/env bash
-# Start the Olympic Medals Studio dashboard on the configured host/port.
+# Start the Olympic Medals Studio dashboard on the configured host/port. Stop it with Ctrl-C.
 set -euo pipefail
 cd "$(dirname "$0")"
 
-if [ ! -x .venv/bin/python ]; then
-  echo "Virtual environment missing. Run ./run.sh once first." >&2
-  exit 1
-fi
-if [ ! -f app/data/summary.json ]; then
-  echo "App data missing. Run ./run.sh once first." >&2
+if ! .venv/bin/python -c "import src" >/dev/null 2>&1; then
+  echo "Virtual environment missing or incomplete. Run ./run.sh once first." >&2
   exit 1
 fi
 
