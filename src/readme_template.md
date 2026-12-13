@@ -129,10 +129,9 @@ Raw rows reconcile with final plus rejected rows: **1,461 = @@MEDALS@@ + 30** fo
    metrics; medal rows without population/GDP are kept. Pre-1960 Games have no indicators.
 6. **Aggregates removed:** World Bank regional totals are identified through the country API and moved to
    rejected (not filtered away).
-7. **No fuzzy guesswork in the final mapping:** fuzzy matching has a @@FUZZY_THRESHOLD@@% threshold (`config.yaml`), and a best
-   candidate is logged for every one of the @@MAPPING_ROWS@@ historical names. No fuzzy match was accepted;
-   the one candidate above the threshold (Australasia → Australia, 90%) was reviewed and overruled because the
-   team also represents New Zealand.
+7. **Fuzzy matching is bounded and visible:** it has a @@FUZZY_THRESHOLD@@% threshold (`config.yaml`), and a best
+   candidate is logged for every one of the @@MAPPING_ROWS@@ historical names. It decided @@FUZZY_ACCEPTED@@;
+   the curated table overrules it where needed (Australasia → Australia scores 90% but also represents New Zealand).
 8. **Explicit UTC dates:** Games years become `YYYY-07-01T00:00:00Z` reference instants; annual indicators
    become 31 December UTC; invalid dates are logged.
 
