@@ -151,6 +151,8 @@ Each has a one-to-two sentence finding in [`reports/visualization_notes.md`](rep
   calendar year, not exact date. The 2020 Games were held in 2021 but keep their official edition year (2020).
 - Historical teams mapped to successors create continuity choices (e.g. Soviet Union → Russia). The mapping is
   documented and flagged; efficiency aggregates can mix teams that competed separately.
+- Country-Games rows that include a successor or defunct team have `efficiency_comparable = False` and get no
+  per-capita or per-GDP metric, because today's population and GDP do not describe the historical team.
 - Wikipedia tables may omit teams with no medals, so the dataset is medallists only - it cannot tell participation.
 - Medal reallocations (doping) are taken as the current Wikipedia state; `‡` markers flag changed totals.
 - @@UNMAPPED_TEAMS@@ teams have no current country and are excluded from country rankings but kept in the medal table.

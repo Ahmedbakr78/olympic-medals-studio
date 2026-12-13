@@ -120,7 +120,8 @@ def make_figures(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logge
                                 "several orders of magnitude, so equal horizontal distances are equal percentage differences.")})
 
     # 3. top 15 countries by medals per million people
-    recent_eff = eff[(eff["games_year"] == recent) & eff["medals_per_million"].notna() & (eff["total"] > 0)]
+    recent_eff = eff[(eff["games_year"] == recent) & eff["efficiency_comparable"].astype(bool)
+                     & eff["medals_per_million"].notna() & (eff["total"] > 0)]
     top = recent_eff.nlargest(15, "medals_per_million").sort_values("medals_per_million")
     ax = top.set_index("country_name")["medals_per_million"].plot.barh(figsize=(8, 5), color=PALETTE["accent"])
     ax.set_title(f"Top 15 countries by medals per million people, {recent}")
