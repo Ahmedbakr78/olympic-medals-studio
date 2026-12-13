@@ -7,4 +7,4 @@ clean_worldbank,country_code,"remove regional aggregates (World, Arab World, ...
 clean_worldbank,value,"empty cells are structural missing (kept as NaN, never imputed); non-positive values rejected",0,(blank),"NaN, excluded from efficiency metrics"
 team_mapping,team_name -> mapped_cca3,reviewed mapping of historical teams (successors and renames kept in the original name),105,Soviet Union / United Arab Republic,RUS / EGY (team_name kept)
 integrate,mapped_cca3,"unmapped historical/multinational teams are kept and flagged, not deleted",41,Yugoslavia,"kept, has_current_country=False"
-transform,games_date_utc / indicator_date_utc,explicit year formats converted to UTC (Games reference 1 July; annual indicators 31 December),1431,2024,2024-07-01T00:00:00Z
+transform,games_date_utc / indicator_date_utc,explicit year formats converted to UTC (Games opening date; annual indicators 31 December),1431,2024,2024-07-26T00:00:00Z

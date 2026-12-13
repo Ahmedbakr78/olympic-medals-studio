@@ -5,8 +5,15 @@ from src.dates import games_date_utc, indicator_date_utc, parse_iso_date_utc, wi
 
 
 class DatesTest(unittest.TestCase):
-    def test_games_reference_date_is_utc(self):
-        self.assertEqual(games_date_utc(2024), "2024-07-01T00:00:00Z")
+    def test_games_opening_date_is_utc(self):
+        self.assertEqual(games_date_utc(2024), "2024-07-26T00:00:00Z")
+        self.assertEqual(games_date_utc(1956), "1956-11-22T00:00:00Z")
+
+    def test_tokyo_keeps_nominal_year_but_opened_in_2021(self):
+        self.assertEqual(games_date_utc(2020), "2021-07-23T00:00:00Z")
+
+    def test_year_without_games(self):
+        self.assertIsNone(games_date_utc(1940))
 
     def test_games_invalid_year(self):
         self.assertIsNone(games_date_utc("not-a-year"))

@@ -505,8 +505,8 @@ The highest-scoring names where fuzzy was the deciding factor:
          "rows_affected": int(medals["mapped_cca3"].isna().sum()),
          "before_example": "Yugoslavia", "after_example": "kept, has_current_country=False"},
         {"step": "transform", "column": "games_date_utc / indicator_date_utc",
-         "rule": "explicit year formats converted to UTC (Games reference 1 July; annual indicators 31 December)",
-         "rows_affected": len(medals), "before_example": "2024", "after_example": "2024-07-01T00:00:00Z"},
+         "rule": "explicit year formats converted to UTC (Games opening date; annual indicators 31 December)",
+         "rows_affected": len(medals), "before_example": "2024", "after_example": "2024-07-26T00:00:00Z"},
     ])
     _write_csv(changelog, reports / "cleaning_changelog.csv")
 

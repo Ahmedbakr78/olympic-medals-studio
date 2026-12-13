@@ -132,7 +132,7 @@ Raw rows reconcile with final plus rejected rows: **1,461 = @@MEDALS@@ + 30** fo
 7. **Fuzzy matching is bounded and visible:** it has a @@FUZZY_THRESHOLD@@% threshold (`config.yaml`), and a best
    candidate is logged for every one of the @@MAPPING_ROWS@@ historical names. It decided @@FUZZY_ACCEPTED@@;
    the curated table overrules it where needed (Australasia → Australia scores 90% but also represents New Zealand).
-8. **Explicit UTC dates:** Games years become `YYYY-07-01T00:00:00Z` reference instants; annual indicators
+8. **Explicit UTC dates:** Games years become the real opening date (table in `src/dates.py`; merges still use the nominal year); annual indicators
    become 31 December UTC; invalid dates are logged.
 
 ## 6. Figures
