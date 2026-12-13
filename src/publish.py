@@ -353,10 +353,10 @@ The two structural gaps are **population/GDP before 1960** (the World Bank serie
 
 | Table | Rule | Effect |
 |---|---|---|
-| Medals | Team and medal fields must parse, otherwise the row is rejected with a reason | 30 summary rows rejected, no team rows silently dropped |
-| Historical teams | A team with no current country is kept and flagged `has_current_country = False`; only country rankings exclude it | 10 teams stay in the medal table |
+| Medals | Team and medal fields must parse, otherwise the row is rejected with a reason | {len(ctx["medals_rejected"])} rows rejected with a reason, none silently dropped |
+| Historical teams | A team with no current country is kept and flagged `has_current_country = False`; only country rankings exclude it | {int(mapping["mapped_cca3"].isna().sum())} teams stay in the medal table |
 | Population / GDP | World Bank blanks are structural missing: kept as NaN, never imputed; zero/negative values rejected | Efficiency metrics are blank, not zero |
-| Country metadata | ISO3 and common name are required | 0 rejected |
+| Country metadata | ISO3 and common name are required | {len(ctx["countries_rejected"])} rejected |
 | Efficiency | Division is guarded: no population/GDP means no metric | No infinite values |
 
 No value is filled from another year, another country or an average.
@@ -422,6 +422,12 @@ The highest-scoring names where fuzzy was the deciding factor:
     changed = raw_medals[raw_medals["team_raw"].astype(str) != raw_medals["team_name"].astype(str)]
     example_before = changed["team_raw"].iloc[0] if len(changed) else "France *‡"
     example_after = changed["team_name"].iloc[0] if len(changed) else "France"
+    rejected_medals = ctx["medals_rejected"]
+    summaries = rejected_medals[rejected_medals["reject_reason"] == "summary_total_row"]
+    # tied ranks: every row after the first with the same rank had no rank cell of its own
+    ranked = ctx["medals_kept"].dropna(subset=["rank_official"])
+    tied_rows = int(ranked.duplicated(subset=["games_year", "rank_official"]).sum())
+    kosovo_rows = int((countries["cca3"] == "XKX").sum())
     changelog = pd.DataFrame([
         {"step": "parse_wikipedia", "column": "team_raw -> team_name",
          "rule": "strip host marker *, medal-change marker ‡, dagger † and [footnotes]",
@@ -429,12 +435,12 @@ The highest-scoring names where fuzzy was the deciding factor:
         {"step": "parse_wikipedia", "column": "row_kind",
          "rule": "summary 'Totals' rows moved to rejected with reason summary_total_row",
          "rows_affected": int((ctx["medals_rejected"]["reject_reason"] == "summary_total_row").sum()),
-         "before_example": "Totals (91 entries)", "after_example": "rejected: summary_total_row"},
+         "before_example": str(summaries["team_raw"].iloc[-1]) if len(summaries) else "", "after_example": "rejected: summary_total_row"},
         {"step": "parse_wikipedia", "column": "rank_official",
          "rule": "rowspan cells expanded (tied ranks) instead of dropping the row",
-         "rows_affected": 373, "before_example": "row without a rank cell (skipped)", "after_example": "row kept with the tied rank"},
+         "rows_affected": tied_rows, "before_example": "row without a rank cell (skipped)", "after_example": "row kept with the tied rank"},
         {"step": "clean_countries", "column": "cca3", "rule": "normalise Kosovo UNK -> XKX (REST Countries code)",
-         "rows_affected": 1, "before_example": "UNK", "after_example": "XKX"},
+         "rows_affected": kosovo_rows, "before_example": "UNK", "after_example": "XKX"},
         {"step": "clean_worldbank", "column": "country_code",
          "rule": "remove regional aggregates (World, Arab World, ...) using the country API",
          "rows_affected": int(ctx["wb_rejected"]["reject_reason"].eq("regional_aggregate").sum()),
