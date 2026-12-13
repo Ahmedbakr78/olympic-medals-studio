@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Olympic Medals Studio: Olympic Games Medals & Country Indicators"
+message: "If you use this dataset or code, please cite it as below."
+type: software
+authors:
+  - family-names: "Bakr"
+    given-names: "Ahmed"
+    alias: "Ahmedbakr78"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Ahmedbakr78/olympic-medals-studio"
+url: "https://github.com/Ahmedbakr78/olympic-medals-studio"
+abstract: >-
+  A reproducible data-wrangling pipeline that scrapes 30 Summer Games medal
+  tables from Wikipedia, joins country metadata and World Bank population/GDP
+  indicators, and publishes a traceable medal dataset with 19 automated
+  validation checks, six figures, a data dictionary and a local dashboard.
+keywords:
+  - olympic games
+  - data wrangling
+  - pandas
+  - python
+  - world bank
+  - data visualization
+  - open data

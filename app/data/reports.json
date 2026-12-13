@@ -1,0 +1,22 @@
+[
+ {
+  "file": "source_evaluation.md",
+  "title": "Source evaluation"
+ },
+ {
+  "file": "data_quality_report.md",
+  "title": "Data quality report"
+ },
+ {
+  "file": "integration_report.md",
+  "title": "Integration report"
+ },
+ {
+  "file": "validation_report.md",
+  "title": "Validation report"
+ },
+ {
+  "file": "visualization_notes.md",
+  "title": "Visualization notes"
+ }
+]

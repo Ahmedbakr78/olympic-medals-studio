@@ -1,0 +1,1138 @@
+2026-12-13T14:39:58Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T14:39:58Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T14:39:58Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T14:39:58Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T14:39:58Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T14:39:58Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T14:39:59Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T14:40:00Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T14:40:00Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T14:40:00Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:00Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:00Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T14:40:00Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T14:40:00Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T14:40:01Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T14:40:01Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T14:40:01Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T14:40:01Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T14:40:01Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T14:40:01Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T14:40:01Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T14:40:01Z | ERROR   | pipeline | pipeline failed
+Traceback (most recent call last):
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 202, in main
+    run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 132, in run_full
+    figures = make_figures(ctx, cfg, logger)
+  File "/home/ahmed/Downloads/DW_Project/src/figures.py", line 83, in make_figures
+    miss = _before_after_missing(ctx).sort_values("after")
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/figures.py", line 57, in _before_after_missing
+    naive = naive.merge(countries[["cca3", "name_common"]], on="cca3", how="left")
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/frame.py", line 16192, in merge
+    return merge(
+        self,
+    ...<10 lines>...
+        validate=validate,
+    )
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 391, in merge
+    op = _MergeOperation(
+        left_df,
+    ...<10 lines>...
+        validate=validate,
+    )
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 1014, in __init__
+    ) = self._get_merge_keys()
+        ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/reshape/merge.py", line 1646, in _get_merge_keys
+    left_keys.append(left._get_label_or_level_values(lk))
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/generic.py", line 1708, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'cca3'
+2026-12-13T14:40:23Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T14:40:23Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T14:40:23Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T14:40:23Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T14:40:23Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T14:40:24Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T14:40:25Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T14:40:25Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T14:40:25Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:25Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:25Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T14:40:26Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T14:40:26Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T14:40:26Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T14:40:26Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T14:40:26Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T14:40:26Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T14:40:26Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T14:40:26Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T14:40:26Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T14:40:26Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T14:40:27Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T14:40:27Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T14:40:27Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T14:40:27Z | ERROR   | pipeline | pipeline failed
+Traceback (most recent call last):
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 202, in main
+    run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 132, in run_full
+    figures = make_figures(ctx, cfg, logger)
+  File "/home/ahmed/Downloads/DW_Project/src/figures.py", line 157, in make_figures
+    ax = box_data.plot.box(figsize=(7, 4.4), color=[PALETTE["muted"], PALETTE["primary"]],
+                           patch_artist=True, grid=False)
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_core.py", line 1905, in box
+    return self(kind="box", by=by, **kwargs)
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_core.py", line 1435, in __call__
+    return plot_backend.plot(data, kind=kind, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_matplotlib/__init__.py", line 71, in plot
+    plot_obj.generate()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_matplotlib/core.py", line 528, in generate
+    self._make_plot(fig)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_matplotlib/boxplot.py", line 237, in _make_plot
+    self.maybe_color_bp(bp)
+    ~~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_matplotlib/boxplot.py", line 187, in maybe_color_bp
+    maybe_color_bp(bp, color_tup=color_tup, **self.kwds)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/plotting/_matplotlib/boxplot.py", line 276, in maybe_color_bp
+    mpl.artist.setp(bp["boxes"], color=color_tup[0], alpha=1)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1911, in setp
+    ret = [o.update(funcvals) for o in objs] + [o.set(**kwargs) for o in objs]
+                                                ~~~~~^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 140, in <lambda>
+    cls.set = lambda self, **kwargs: Artist.set(self, **kwargs)
+                                     ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1321, in set
+    return self._internal_update(cbook.normalize_kwargs(kwargs, self))
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1313, in _internal_update
+    return self._update_props(
+           ~~~~~~~~~~~~~~~~~~^
+        kwargs, "{cls.__name__}.set() got an unexpected keyword argument "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "{prop_name!r}")
+        ^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1274, in _update_props
+    ret.append(func(v))
+               ~~~~^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/patches.py", line 426, in set_color
+    self.set_edgecolor(c)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/patches.py", line 394, in set_edgecolor
+    self._set_edgecolor(color)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/patches.py", line 382, in _set_edgecolor
+    self._edgecolor = colors.to_rgba(color, self._alpha)
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/colors.py", line 353, in to_rgba
+    rgba = _to_rgba_no_colorcycle(c, alpha)
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/matplotlib/colors.py", line 430, in _to_rgba_no_colorcycle
+    raise ValueError("RGBA sequence should have length 3 or 4")
+ValueError: RGBA sequence should have length 3 or 4
+2026-12-13T14:40:39Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T14:40:39Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T14:40:39Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T14:40:39Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T14:40:39Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T14:40:39Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T14:40:40Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:41Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:41Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T14:40:41Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T14:40:41Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T14:40:41Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T14:40:41Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:41Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:41Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T14:40:41Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T14:40:41Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T14:40:41Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T14:40:41Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T14:40:41Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T14:40:41Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T14:40:41Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T14:40:41Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T14:40:41Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T14:40:41Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T14:40:42Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T14:40:43Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T14:40:43Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T14:40:43Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T14:40:43Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T14:40:43Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T14:40:43Z | ERROR   | pipeline | pipeline failed
+Traceback (most recent call last):
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 202, in main
+    run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 137, in run_full
+    publish_app_data(ctx, datasets, figures, validation, cfg, logger)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/publish.py", line 183, in publish_app_data
+    top_medals = recent_eff.nlargest(8, "total")[["country_name", "total", "gold", "flag_emoji"]]
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/frame.py", line 4336, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 6609, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['flag_emoji'] not in index"
+2026-12-13T14:40:53Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T14:40:53Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T14:40:53Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T14:40:53Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T14:40:53Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:53Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T14:40:54Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T14:40:55Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T14:40:55Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T14:40:55Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:55Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:40:55Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T14:40:55Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T14:40:56Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T14:40:56Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T14:40:56Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T14:40:56Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T14:40:56Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T14:40:56Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T14:40:56Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T14:40:56Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T14:40:56Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T14:40:57Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T14:40:57Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T14:40:57Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T14:40:57Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T14:40:58Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T14:40:58Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T14:40:58Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T14:40:58Z | ERROR   | pipeline | pipeline failed
+Traceback (most recent call last):
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 202, in main
+    run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/pipeline.py", line 138, in run_full
+    publish_reports(ctx, datasets, validation, figures, cfg, logger)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/src/publish.py", line 354, in publish_reports
+    "rows_affected": marked, "before_example": raw_medals.loc[raw_medals['markers'].str.len() > 0, 'team_raw'].iloc[0],
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 2432, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/ahmed/Downloads/DW_Project/.venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 2365, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+2026-12-13T14:41:12Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T14:41:12Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T14:41:12Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T14:41:12Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T14:41:12Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T14:41:12Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T14:41:13Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T14:41:14Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T14:41:14Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T14:41:14Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:41:14Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T14:41:14Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T14:41:14Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T14:41:14Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T14:41:14Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T14:41:14Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T14:41:14Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T14:41:14Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T14:41:14Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T14:41:15Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T14:41:15Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T14:41:15Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T14:41:16Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T14:41:16Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T14:41:16Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T14:41:16Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T14:41:16Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T14:41:16Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T14:41:17Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T14:41:17Z | INFO    | pipeline | reports written
+2026-12-13T14:41:17Z | INFO    | pipeline | README written
+2026-12-13T14:41:17Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:03:56Z | INFO    | pipeline | pipeline start (stage=publish, download=False)
+2026-12-13T15:03:56Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:03:56Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:03:56Z | INFO    | pipeline | reports written
+2026-12-13T15:03:56Z | INFO    | pipeline | README written
+2026-12-13T15:03:56Z | INFO    | pipeline | late stage finished: publish
+2026-12-13T15:10:48Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:10:48Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:10:48Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:10:48Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:10:48Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:10:48Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:10:49Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:10:50Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:10:50Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:10:50Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:10:50Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:10:50Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:10:51Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:10:51Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:10:51Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:10:51Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:10:51Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:10:51Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:10:51Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:10:51Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:10:51Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:10:51Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:10:52Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:10:52Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:10:52Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:10:52Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:10:53Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:10:53Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:10:53Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:10:53Z | INFO    | pipeline | reports written
+2026-12-13T15:10:53Z | INFO    | pipeline | README written
+2026-12-13T15:10:53Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:11:44Z | INFO    | pipeline | pipeline start (stage=figures, download=False)
+2026-12-13T15:11:44Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:11:45Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:11:45Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:11:45Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:11:46Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:11:46Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:11:46Z | INFO    | pipeline | late stage finished: figures
+2026-12-13T15:11:47Z | INFO    | pipeline | pipeline start (stage=validate, download=False)
+2026-12-13T15:11:47Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:11:47Z | INFO    | pipeline | late stage finished: validate
+2026-12-13T15:11:48Z | INFO    | pipeline | pipeline start (stage=publish, download=False)
+2026-12-13T15:11:48Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:11:48Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:11:48Z | INFO    | pipeline | reports written
+2026-12-13T15:11:48Z | INFO    | pipeline | README written
+2026-12-13T15:11:48Z | INFO    | pipeline | late stage finished: publish
+2026-12-13T15:13:24Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:13:24Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:13:24Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:13:24Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:13:24Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:13:25Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:13:26Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:13:27Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:13:27Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:13:27Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:13:27Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:13:27Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:13:27Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:13:27Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:13:27Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:13:27Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:13:27Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:13:27Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:13:27Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:13:27Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:13:27Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:13:27Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:13:27Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:13:28Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:13:29Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:13:29Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:13:29Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:13:29Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:13:29Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:13:29Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:13:29Z | INFO    | pipeline | reports written
+2026-12-13T15:13:29Z | INFO    | pipeline | README written
+2026-12-13T15:13:29Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:25:44Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:25:44Z | INFO    | pipeline | HTTP client: timeout=30s retries=3 backoff=1.5x min_delay=1.0s
+2026-12-13T15:25:44Z | INFO    | pipeline | User-Agent: DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)
+2026-12-13T15:25:44Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:25:44Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:25:44Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:25:44Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:25:44Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:25:45Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:25:46Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:25:46Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:25:46Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:25:46Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:25:46Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:25:47Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:25:47Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:25:47Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:25:47Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:25:47Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:25:47Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:25:47Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:25:47Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:25:47Z | INFO    | pipeline | validation: 18/19 checks passed
+2026-12-13T15:25:47Z | WARNING | pipeline | validation FAILED: medal_rows_reconcile (712 rows) raw=2173, kept=1431, rejected=30
+2026-12-13T15:25:47Z | ERROR   | pipeline | validation failed: 1 check(s): medal_rows_reconcile
+2026-12-13T15:26:19Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:26:19Z | INFO    | pipeline | HTTP client: timeout=30s retries=3 backoff=1.5x min_delay=1.0s
+2026-12-13T15:26:19Z | INFO    | pipeline | User-Agent: DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)
+2026-12-13T15:26:19Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:26:19Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:26:19Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:26:19Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:26:19Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:26:20Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:26:21Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:26:21Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:26:21Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:26:21Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:26:21Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:26:21Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:26:21Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:26:21Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:26:21Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:26:21Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:26:21Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:26:21Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:26:21Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:26:21Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:26:21Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:26:21Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:26:21Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:26:21Z | INFO    | pipeline | validation gate passed (19 checks)
+2026-12-13T15:26:22Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:26:22Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:26:23Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:26:23Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:26:23Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:26:23Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:26:23Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:26:23Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:26:24Z | INFO    | pipeline | reports written
+2026-12-13T15:26:24Z | INFO    | pipeline | README written
+2026-12-13T15:26:24Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:28:54Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:28:54Z | INFO    | pipeline | HTTP client: timeout=30s retries=3 backoff=1.5x min_delay=1.0s
+2026-12-13T15:28:54Z | INFO    | pipeline | User-Agent: DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)
+2026-12-13T15:28:54Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:28:54Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:28:54Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:28:54Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:28:54Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:28:55Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:28:56Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:28:56Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:28:56Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:28:56Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:28:56Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:28:56Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:28:56Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:28:56Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:28:56Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:28:57Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:28:57Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:28:57Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:28:57Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:28:57Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:28:57Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:28:57Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:28:57Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:28:57Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:28:57Z | INFO    | pipeline | validation gate passed (19 checks)
+2026-12-13T15:28:57Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:28:58Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:28:58Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:28:59Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:28:59Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:28:59Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:28:59Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:28:59Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:28:59Z | INFO    | pipeline | reports written
+2026-12-13T15:28:59Z | INFO    | pipeline | README written
+2026-12-13T15:28:59Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:29:32Z | INFO    | pipeline | pipeline start (stage=all, download=False)
+2026-12-13T15:29:32Z | INFO    | pipeline | HTTP client: timeout=30s retries=3 backoff=1.5x min_delay=1.0s
+2026-12-13T15:29:32Z | INFO    | pipeline | User-Agent: DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)
+2026-12-13T15:29:32Z | INFO    | pipeline | robots.txt allows /wiki/2024_Summer_Olympics_medal_table
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1896 -> wikipedia_1896_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1900 -> wikipedia_1900_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1904 -> wikipedia_1904_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1908 -> wikipedia_1908_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1912 -> wikipedia_1912_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1920 -> wikipedia_1920_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1924 -> wikipedia_1924_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1928 -> wikipedia_1928_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1932 -> wikipedia_1932_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1936 -> wikipedia_1936_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1948 -> wikipedia_1948_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1952 -> wikipedia_1952_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1956 -> wikipedia_1956_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1960 -> wikipedia_1960_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1964 -> wikipedia_1964_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1968 -> wikipedia_1968_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1972 -> wikipedia_1972_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1976 -> wikipedia_1976_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1980 -> wikipedia_1980_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1984 -> wikipedia_1984_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1988 -> wikipedia_1988_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1992 -> wikipedia_1992_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 1996 -> wikipedia_1996_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2000 -> wikipedia_2000_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2004 -> wikipedia_2004_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2008 -> wikipedia_2008_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2012 -> wikipedia_2012_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2016 -> wikipedia_2016_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2020 -> wikipedia_2020_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia 2024 -> wikipedia_2024_20261213.html
+2026-12-13T15:29:32Z | INFO    | pipeline | countries -> countries_countries_20261213.json
+2026-12-13T15:29:32Z | INFO    | pipeline | worldbank population -> worldbank_population_20261213.zip
+2026-12-13T15:29:32Z | INFO    | pipeline | worldbank gdp -> worldbank_gdp_20261213.zip
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1896_20261213.html: 12 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1900_20261213.html: 20 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1904_20261213.html: 9 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1908_20261213.html: 20 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1912_20261213.html: 20 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1920_20261213.html: 23 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1924_20261213.html: 28 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1928_20261213.html: 34 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1932_20261213.html: 29 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1936_20261213.html: 33 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1948_20261213.html: 39 rows via rank_nation
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1952_20261213.html: 44 rows via rank_noc
+2026-12-13T15:29:32Z | INFO    | pipeline | wikipedia_1956_20261213.html: 39 rows via rank_nation
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1960_20261213.html: 45 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1964_20261213.html: 42 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1968_20261213.html: 45 rows via rank_nation
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1972_20261213.html: 49 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1976_20261213.html: 42 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1980_20261213.html: 37 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1984_20261213.html: 48 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1988_20261213.html: 53 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1992_20261213.html: 65 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_1996_20261213.html: 80 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_2000_20261213.html: 81 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_2004_20261213.html: 75 rows via rank_noc
+2026-12-13T15:29:33Z | INFO    | pipeline | wikipedia_2008_20261213.html: 88 rows via rank_noc
+2026-12-13T15:29:34Z | INFO    | pipeline | wikipedia_2012_20261213.html: 87 rows via rank_noc
+2026-12-13T15:29:34Z | INFO    | pipeline | wikipedia_2016_20261213.html: 87 rows via rank_noc
+2026-12-13T15:29:34Z | INFO    | pipeline | wikipedia_2020_20261213.html: 94 rows via rank_noc
+2026-12-13T15:29:34Z | INFO    | pipeline | wikipedia_2024_20261213.html: 93 rows via rank_noc
+2026-12-13T15:29:34Z | INFO    | pipeline | wikipedia rows: raw=1461 kept=1431 rejected=30
+2026-12-13T15:29:34Z | INFO    | pipeline | countries rows: raw=250 kept=250 rejected=0
+2026-12-13T15:29:34Z | INFO    | pipeline | worldbank population rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:29:34Z | INFO    | pipeline | worldbank gdp rows: raw=17556 kept=14322 rejected=3234 (aggregates=3234, invalid=0)
+2026-12-13T15:29:34Z | INFO    | pipeline | World Bank country metadata: 217 economies
+2026-12-13T15:29:35Z | INFO    | pipeline | team mapping: 166 teams, 156 mapped, 10 unmapped, 0 need review
+2026-12-13T15:29:35Z | INFO    | pipeline | medals stacked: 1431 rows across 30 Games
+2026-12-13T15:29:35Z | INFO    | pipeline | indicators reshaped: 14292 country-year rows (0 all-missing rows dropped)
+2026-12-13T15:29:35Z | INFO    | pipeline | merge medals_to_mapping        keys=team_name rows 1431->1431 matched_rows=1431 left_only_keys=0 right_only_keys=0
+2026-12-13T15:29:35Z | INFO    | pipeline | merge medals_to_countries      keys=mapped_cca3 rows 1431->1431 matched_rows=1390 left_only_keys=0 right_only_keys=109
+2026-12-13T15:29:35Z | INFO    | pipeline | merge medals_to_indicators     keys=mapped_cca3 + games_year rows 1431->1431 matched_rows=1060 left_only_keys=330 right_only_keys=13236
+2026-12-13T15:29:35Z | INFO    | pipeline | merge countries_to_wb_metadata keys=cca3 rows 250->250 matched_rows=216 left_only_keys=34 right_only_keys=1
+2026-12-13T15:29:35Z | INFO    | pipeline | analysis: 1386 country-Games medal rows, 30 Games with efficiency, Egypt medals=41
+2026-12-13T15:29:35Z | INFO    | pipeline | validation: 19/19 checks passed
+2026-12-13T15:29:35Z | INFO    | pipeline | validation gate passed (19 checks)
+2026-12-13T15:29:35Z | INFO    | pipeline | figure saved: fig1_missing_before_after.png
+2026-12-13T15:29:36Z | INFO    | pipeline | figure saved: fig2_medals_vs_gdp.png
+2026-12-13T15:29:36Z | INFO    | pipeline | figure saved: fig3_top15_per_million.png
+2026-12-13T15:29:36Z | INFO    | pipeline | figure saved: fig4_egypt_medals.png
+2026-12-13T15:29:37Z | INFO    | pipeline | figure saved: fig5_total_before_after.png
+2026-12-13T15:29:37Z | INFO    | pipeline | figure saved: fig6_main_merge.png
+2026-12-13T15:29:37Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:29:37Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:29:37Z | INFO    | pipeline | reports written
+2026-12-13T15:29:37Z | INFO    | pipeline | README written
+2026-12-13T15:29:37Z | INFO    | pipeline | pipeline finished: 1431 final medal rows, 19/19 checks passed
+2026-12-13T15:38:35Z | INFO    | pipeline | pipeline start (stage=publish, download=False)
+2026-12-13T15:38:36Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:38:36Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:38:36Z | INFO    | pipeline | reports written
+2026-12-13T15:38:36Z | INFO    | pipeline | README written from template (20 tokens)
+2026-12-13T15:38:36Z | INFO    | pipeline | late stage finished: publish
+2026-12-13T15:43:27Z | INFO    | pipeline | pipeline start (stage=publish, download=False)
+2026-12-13T15:43:27Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T15:43:27Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T15:43:27Z | INFO    | pipeline | reports written
+2026-12-13T15:43:27Z | INFO    | pipeline | README written from template (20 tokens)
+2026-12-13T15:43:27Z | INFO    | pipeline | late stage finished: publish

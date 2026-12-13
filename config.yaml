@@ -1,0 +1,102 @@
+# DW Project - Olympic Games Medals & Country Indicators
+# Every path, address, window and threshold used by the pipeline lives here.
+
+project:
+  name: "Olympic Games Medals & Country Indicators"
+  slug: "olympic_medals"
+  repo_url: "https://github.com/Ahmedbakr78/olympic-medals-studio"
+  website_url: "https://ahmedbakr78.github.io/olympic-medals-studio/"
+  # Personal twist parameter (normally assigned by the instructor).
+  # The whole project is parameterised so another team can change it.
+  twist:
+    case_study_country: "EGY"
+    case_study_label: "Egypt"
+    recent_games_year: 2024
+    games_window: [1896, 2024]
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  rejected: "data/rejected"
+  final: "data/final"
+  reports: "reports"
+  figures: "reports/figures"
+  logs: "logs"
+  app_data: "app/data"
+  cache: "data/raw/cache"
+
+sources:
+  wikipedia:
+    base_url: "https://en.wikipedia.org/wiki"
+    robots_url: "https://en.wikipedia.org/robots.txt"
+    pages:
+      1896: "1896_Summer_Olympics_medal_table"
+      1900: "1900_Summer_Olympics_medal_table"
+      1904: "1904_Summer_Olympics_medal_table"
+      1908: "1908_Summer_Olympics_medal_table"
+      1912: "1912_Summer_Olympics_medal_table"
+      1920: "1920_Summer_Olympics_medal_table"
+      1924: "1924_Summer_Olympics_medal_table"
+      1928: "1928_Summer_Olympics_medal_table"
+      1932: "1932_Summer_Olympics_medal_table"
+      1936: "1936_Summer_Olympics_medal_table"
+      1948: "1948_Summer_Olympics_medal_table"
+      1952: "1952_Summer_Olympics_medal_table"
+      1956: "1956_Summer_Olympics_medal_table"
+      1960: "1960_Summer_Olympics_medal_table"
+      1964: "1964_Summer_Olympics_medal_table"
+      1968: "1968_Summer_Olympics_medal_table"
+      1972: "1972_Summer_Olympics_medal_table"
+      1976: "1976_Summer_Olympics_medal_table"
+      1980: "1980_Summer_Olympics_medal_table"
+      1984: "1984_Summer_Olympics_medal_table"
+      1988: "1988_Summer_Olympics_medal_table"
+      1992: "1992_Summer_Olympics_medal_table"
+      1996: "1996_Summer_Olympics_medal_table"
+      2000: "2000_Summer_Olympics_medal_table"
+      2004: "2004_Summer_Olympics_medal_table"
+      2008: "2008_Summer_Olympics_medal_table"
+      2012: "2012_Summer_Olympics_medal_table"
+      2016: "2016_Summer_Olympics_medal_table"
+      2020: "2020_Summer_Olympics_medal_table"
+      2024: "2024_Summer_Olympics_medal_table"
+  # REST Countries v3.1 was retired mid-project (now requires a paid key).
+  # Equivalent replacement, documented in reports/source_evaluation.md:
+  # the upstream open dataset REST Countries was built from, same nested shape.
+  countries:
+    url: "https://raw.githubusercontent.com/mledoze/countries/master/countries.json"
+    fields: "name,cca2,cca3,ccn3,cioc,region,subregion,capital,currencies,flag,area,independent,unMember"
+    dead_source_url: "https://restcountries.com/v3.1/all"
+  worldbank:
+    base_indicator_url: "https://api.worldbank.org/v2/en/indicator"
+    country_api_url: "https://api.worldbank.org/v2/country"
+    indicators:
+      population: "SP.POP.TOTL"
+      gdp: "NY.GDP.MKTP.CD"
+    download_format: "csv"
+    country_api_per_page: 100
+
+http:
+  timeout_seconds: 30
+  retries: 3
+  backoff_factor: 1.5
+  min_delay_seconds: 1.0
+  user_agent: "DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)"
+
+cleaning:
+  # A medal count above this is treated as a scraping artefact and rejected.
+  max_medals_per_team_games: 250
+  fuzzy_match_threshold: 88
+  # Teams whose mapping confidence is below the threshold need manual review.
+  min_mapping_confidence: 88
+
+validation:
+  expected_min_games: 25
+  max_missing_population_share: 0.35
+  max_missing_gdp_share: 0.45
+
+app:
+  title: "Olympic Medals Studio"
+  host: "127.0.0.1"
+  port: 9341
+  default_theme: "light"

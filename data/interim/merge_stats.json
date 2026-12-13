@@ -1,0 +1,62 @@
+[
+  {
+    "merge": "medals_to_mapping",
+    "keys": "team_name",
+    "left_rows": 1431,
+    "right_rows": 166,
+    "rows_before": 1431,
+    "rows_after": 1431,
+    "left_key_unique": false,
+    "right_key_unique": true,
+    "matched_keys": 166,
+    "left_only_keys": 0,
+    "right_only_keys": 0,
+    "matched_rows": 1431,
+    "unmatched_left_rows": 0
+  },
+  {
+    "merge": "medals_to_countries",
+    "keys": "mapped_cca3",
+    "left_rows": 1431,
+    "right_rows": 250,
+    "rows_before": 1431,
+    "rows_after": 1431,
+    "left_key_unique": false,
+    "right_key_unique": true,
+    "matched_keys": 141,
+    "left_only_keys": 0,
+    "right_only_keys": 109,
+    "matched_rows": 1390,
+    "unmatched_left_rows": 41
+  },
+  {
+    "merge": "medals_to_indicators",
+    "keys": "mapped_cca3 + games_year",
+    "left_rows": 1431,
+    "right_rows": 14292,
+    "rows_before": 1431,
+    "rows_after": 1431,
+    "left_key_unique": false,
+    "right_key_unique": true,
+    "matched_keys": 1056,
+    "left_only_keys": 330,
+    "right_only_keys": 13236,
+    "matched_rows": 1060,
+    "unmatched_left_rows": 371
+  },
+  {
+    "merge": "countries_to_wb_metadata",
+    "keys": "cca3",
+    "left_rows": 250,
+    "right_rows": 217,
+    "rows_before": 250,
+    "rows_after": 250,
+    "left_key_unique": true,
+    "right_key_unique": true,
+    "matched_keys": 216,
+    "left_only_keys": 34,
+    "right_only_keys": 1,
+    "matched_rows": 216,
+    "unmatched_left_rows": 34
+  }
+]

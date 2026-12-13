@@ -1,0 +1,251 @@
+cca2,cca3,ccn3,cioc,name_common,name_official,name_ar,region,subregion,capital,currency_code,currency_name,currency_symbol,flag_emoji,area_km2,independent,un_member,name_ar_normalized
+AW,ABW,533,ARU,Aruba,Aruba,أروبا,Americas,Caribbean,Oranjestad,AWG,Aruban florin,ƒ,🇦🇼,180.0,False,False,اروبا
+AF,AFG,004,AFG,Afghanistan,Islamic Republic of Afghanistan,أفغانستان,Asia,Southern Asia,Kabul,AFN,Afghan afghani,؋,🇦🇫,652230.0,True,True,افغانستان
+AO,AGO,024,ANG,Angola,Republic of Angola,جمهورية أنغولا,Africa,Middle Africa,Luanda,AOA,Angolan kwanza,Kz,🇦🇴,1246700.0,True,True,جمهوريه انغولا
+AI,AIA,660,,Anguilla,Anguilla,أنغويلا,Americas,Caribbean,The Valley,XCD,Eastern Caribbean dollar,$,🇦🇮,91.0,False,False,انغويلا
+AX,ALA,248,,Åland Islands,Åland Islands,جزر أولاند,Europe,Northern Europe,Mariehamn,EUR,Euro,€,🇦🇽,1580.0,False,False,جزر اولاند
+AL,ALB,008,ALB,Albania,Republic of Albania,ألبانيا,Europe,Southeast Europe,Tirana,ALL,Albanian lek,L,🇦🇱,28748.0,True,True,البانيا
+AD,AND,020,AND,Andorra,Principality of Andorra,أندورا,Europe,Southern Europe,Andorra la Vella,EUR,Euro,€,🇦🇩,468.0,True,True,اندورا
+AE,ARE,784,UAE,United Arab Emirates,United Arab Emirates,الإمارات,Asia,Western Asia,Abu Dhabi,AED,United Arab Emirates dirham,د.إ,🇦🇪,83600.0,True,True,الامارات
+AR,ARG,032,ARG,Argentina,Argentine Republic,الأرجنتين,Americas,South America,Buenos Aires,ARS,Argentine peso,$,🇦🇷,2780400.0,True,True,الارجنتين
+AM,ARM,051,ARM,Armenia,Republic of Armenia,أرمينيا,Asia,Western Asia,Yerevan,AMD,Armenian dram,֏,🇦🇲,29743.0,True,True,ارمينيا
+AS,ASM,016,ASA,American Samoa,American Samoa,ساموا الأمريكية,Oceania,Polynesia,Pago Pago,USD,United States dollar,$,🇦🇸,199.0,False,False,ساموا الامريكيه
+AQ,ATA,010,,Antarctica,Antarctica,أنتارتيكا,Antarctic,,,,,,🇦🇶,14000000.0,False,False,انتارتيكا
+TF,ATF,260,,French Southern and Antarctic Lands,Territory of the French Southern and Antarctic Lands,أراض فرنسية جنوبية وأنتارتيكية,Antarctic,,Port-aux-Français,EUR,Euro,€,🇹🇫,7747.0,False,False,اراض فرنسيه جنوبيه وانتارتيكيه
+AG,ATG,028,ANT,Antigua and Barbuda,Antigua and Barbuda,أنتيغوا وباربودا,Americas,Caribbean,Saint John's,XCD,Eastern Caribbean dollar,$,🇦🇬,442.0,True,True,انتيغوا وباربودا
+AU,AUS,036,AUS,Australia,Commonwealth of Australia,أستراليا,Oceania,Australia and New Zealand,Canberra,AUD,Australian dollar,$,🇦🇺,7692024.0,True,True,استراليا
+AT,AUT,040,AUT,Austria,Republic of Austria,النمسا,Europe,Central Europe,Vienna,EUR,Euro,€,🇦🇹,83871.0,True,True,النمسا
+AZ,AZE,031,AZE,Azerbaijan,Republic of Azerbaijan,أذربيجان,Asia,Western Asia,Baku,AZN,Azerbaijani manat,₼,🇦🇿,86600.0,True,True,اذربيجان
+BI,BDI,108,BDI,Burundi,Republic of Burundi,بوروندي,Africa,Eastern Africa,Gitega,BIF,Burundian franc,Fr,🇧🇮,27834.0,True,True,بوروندي
+BE,BEL,056,BEL,Belgium,Kingdom of Belgium,بلجيكا,Europe,Western Europe,Brussels,EUR,Euro,€,🇧🇪,30528.0,True,True,بلجيكا
+BJ,BEN,204,BEN,Benin,Republic of Benin,بنين,Africa,Western Africa,Porto-Novo,XOF,West African CFA franc,Fr,🇧🇯,112622.0,True,True,بنين
+BQ,BES,535,,Caribbean Netherlands,"Bonaire, Sint Eustatius and Saba",الجزر الكاريبية الهولندية,Americas,Caribbean,Kralendijk; Oranjestad; The Bottom,USD,United States dollar,$,,328.0,False,False,الجزر الكاريبيه الهولنديه
+BF,BFA,854,BUR,Burkina Faso,Burkina Faso,بوركينا فاسو,Africa,Western Africa,Ouagadougou,XOF,West African CFA franc,Fr,🇧🇫,272967.0,True,True,بوركينا فاسو
+BD,BGD,050,BAN,Bangladesh,People's Republic of Bangladesh,بنغلاديش,Asia,Southern Asia,Dhaka,BDT,Bangladeshi taka,৳,🇧🇩,147570.0,True,True,بنغلاديش
+BG,BGR,100,BUL,Bulgaria,Republic of Bulgaria,بلغاريا,Europe,Southeast Europe,Sofia,EUR,Euro,€,🇧🇬,110879.0,True,True,بلغاريا
+BH,BHR,048,BRN,Bahrain,Kingdom of Bahrain,البحرين,Asia,Western Asia,Manama,BHD,Bahraini dinar,.د.ب,🇧🇭,765.0,True,True,البحرين
+BS,BHS,044,BAH,Bahamas,Commonwealth of the Bahamas,البهاما,Americas,Caribbean,Nassau,BSD,Bahamian dollar,$,🇧🇸,13943.0,True,True,البهاما
+BA,BIH,070,BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,البوسنة والهرسك,Europe,Southeast Europe,Sarajevo,BAM,Bosnia and Herzegovina convertible mark,KM,🇧🇦,51209.0,True,True,البوسنه والهرسك
+BL,BLM,652,,Saint Barthélemy,Collectivity of Saint Barthélemy,سان بارتليمي,Americas,Caribbean,Gustavia,EUR,Euro,€,🇧🇱,21.0,False,False,سان بارتليمي
+BY,BLR,112,BLR,Belarus,Republic of Belarus,بيلاروسيا,Europe,Eastern Europe,Minsk,BYN,Belarusian ruble,Br,🇧🇾,207600.0,True,True,بيلاروسيا
+BZ,BLZ,084,BIZ,Belize,Belize,بليز,Americas,Central America,Belmopan,BZD,Belize dollar,$,🇧🇿,22966.0,True,True,بليز
+BM,BMU,060,BER,Bermuda,Bermuda,برمودا,Americas,North America,Hamilton,BMD,Bermudian dollar,$,🇧🇲,54.0,False,False,برمودا
+BO,BOL,068,BOL,Bolivia,Plurinational State of Bolivia,بوليفيا,Americas,South America,Sucre,BOB,Bolivian boliviano,Bs.,🇧🇴,1098581.0,True,True,بوليفيا
+BR,BRA,076,BRA,Brazil,Federative Republic of Brazil,البرازيل,Americas,South America,Brasília,BRL,Brazilian real,R$,🇧🇷,8515767.0,True,True,البرازيل
+BB,BRB,052,BAR,Barbados,Barbados,باربادوس,Americas,Caribbean,Bridgetown,BBD,Barbadian dollar,$,🇧🇧,430.0,True,True,باربادوس
+BN,BRN,096,BRU,Brunei,"Nation of Brunei, Abode of Peace",بروناي,Asia,South-Eastern Asia,Bandar Seri Begawan,BND,Brunei dollar,$,🇧🇳,5765.0,True,True,بروناي
+BT,BTN,064,BHU,Bhutan,Kingdom of Bhutan,بوتان,Asia,Southern Asia,Thimphu,BTN,Bhutanese ngultrum,Nu.,🇧🇹,38394.0,True,True,بوتان
+BV,BVT,074,,Bouvet Island,Bouvet Island,جزر بوفيه,Antarctic,,,,,,🇧🇻,49.0,False,False,جزر بوفيه
+BW,BWA,072,BOT,Botswana,Republic of Botswana,بوتسوانا,Africa,Southern Africa,Gaborone,BWP,Botswana pula,P,🇧🇼,582000.0,True,True,بوتسوانا
+CF,CAF,140,CAF,Central African Republic,Central African Republic,جمهورية أفريقيا الوسطى,Africa,Middle Africa,Bangui,XAF,Central African CFA franc,Fr,🇨🇫,622984.0,True,True,جمهوريه افريقيا الوسطي
+CA,CAN,124,CAN,Canada,Canada,كندا,Americas,North America,Ottawa,CAD,Canadian dollar,$,🇨🇦,9984670.0,True,True,كندا
+CC,CCK,166,,Cocos (Keeling) Islands,Territory of the Cocos (Keeling) Islands,جزر كوكوس,Oceania,Australia and New Zealand,West Island,AUD,Australian dollar,$,🇨🇨,14.0,False,False,جزر كوكوس
+CH,CHE,756,SUI,Switzerland,Swiss Confederation,سويسرا,Europe,Western Europe,Bern,CHF,Swiss franc,Fr.,🇨🇭,41284.0,True,True,سويسرا
+CL,CHL,152,CHI,Chile,Republic of Chile,تشيلي,Americas,South America,Santiago,CLP,Chilean peso,$,🇨🇱,756102.0,True,True,تشيلي
+CN,CHN,156,CHN,China,People's Republic of China,الصين,Asia,Eastern Asia,Beijing,CNY,Chinese yuan,¥,🇨🇳,9706961.0,True,True,الصين
+CI,CIV,384,CIV,Ivory Coast,Republic of Côte d'Ivoire,ساحل العاج,Africa,Western Africa,Yamoussoukro,XOF,West African CFA franc,Fr,🇨🇮,322463.0,True,True,ساحل العاج
+CM,CMR,120,CMR,Cameroon,Republic of Cameroon,الكاميرون,Africa,Middle Africa,Yaoundé,XAF,Central African CFA franc,Fr,🇨🇲,475442.0,True,True,الكاميرون
+CD,COD,180,COD,DR Congo,Democratic Republic of the Congo,الكونغو,Africa,Middle Africa,Kinshasa,CDF,Congolese franc,FC,🇨🇩,2344858.0,True,True,الكونغو
+CG,COG,178,CGO,Congo,Republic of the Congo,جمهورية الكونغو,Africa,Middle Africa,Brazzaville,XAF,Central African CFA franc,Fr,🇨🇬,342000.0,True,True,جمهوريه الكونغو
+CK,COK,184,COK,Cook Islands,Cook Islands,جزر كوك,Oceania,Polynesia,Avarua,CKD,Cook Islands dollar,$,🇨🇰,236.0,False,False,جزر كوك
+CO,COL,170,COL,Colombia,Republic of Colombia,كولومبيا,Americas,South America,Bogotá,COP,Colombian peso,$,🇨🇴,1141748.0,True,True,كولومبيا
+KM,COM,174,COM,Comoros,Union of the Comoros,جزر القمر,Africa,Eastern Africa,Moroni,KMF,Comorian franc,Fr,🇰🇲,1862.0,True,True,جزر القمر
+CV,CPV,132,CPV,Cape Verde,Republic of Cabo Verde,كابو فيردي,Africa,Western Africa,Praia,CVE,Cape Verdean escudo,Esc,🇨🇻,4033.0,True,True,كابو فيردي
+CR,CRI,188,CRC,Costa Rica,Republic of Costa Rica,كوستاريكا,Americas,Central America,San José,CRC,Costa Rican colón,₡,🇨🇷,51100.0,True,True,كوستاريكا
+CU,CUB,192,CUB,Cuba,Republic of Cuba,كوبا,Americas,Caribbean,Havana,CUP,Cuban peso,$,🇨🇺,109884.0,True,True,كوبا
+CW,CUW,531,,Curaçao,Country of Curaçao,كوراساو,Americas,Caribbean,Willemstad,XCG,Caribbean guilder,Cg,🇨🇼,444.0,False,False,كوراساو
+CX,CXR,162,,Christmas Island,Territory of Christmas Island,جزيرة كريسماس,Oceania,Australia and New Zealand,Flying Fish Cove,AUD,Australian dollar,$,🇨🇽,135.0,False,False,جزيره كريسماس
+KY,CYM,136,CAY,Cayman Islands,Cayman Islands,جزر كايمان,Americas,Caribbean,George Town,KYD,Cayman Islands dollar,$,🇰🇾,264.0,False,False,جزر كايمان
+CY,CYP,196,CYP,Cyprus,Republic of Cyprus,قبرص,Europe,Southern Europe,Nicosia,EUR,Euro,€,🇨🇾,9251.0,True,True,قبرص
+CZ,CZE,203,CZE,Czechia,Czech Republic,التشيك,Europe,Central Europe,Prague,CZK,Czech koruna,Kč,🇨🇿,78865.0,True,True,التشيك
+DE,DEU,276,GER,Germany,Federal Republic of Germany,ألمانيا,Europe,Western Europe,Berlin,EUR,Euro,€,🇩🇪,357114.0,True,True,المانيا
+DJ,DJI,262,DJI,Djibouti,Republic of Djibouti,جيبوتي,Africa,Eastern Africa,Djibouti,DJF,Djiboutian franc,Fr,🇩🇯,23200.0,True,True,جيبوتي
+DM,DMA,212,DMA,Dominica,Commonwealth of Dominica,دومينيكا,Americas,Caribbean,Roseau,XCD,Eastern Caribbean dollar,$,🇩🇲,751.0,True,True,دومينيكا
+DK,DNK,208,DEN,Denmark,Kingdom of Denmark,الدنمارك,Europe,Northern Europe,Copenhagen,DKK,Danish krone,kr,🇩🇰,43094.0,True,True,الدنمارك
+DO,DOM,214,DOM,Dominican Republic,Dominican Republic,جمهورية الدومينيكان,Americas,Caribbean,Santo Domingo,DOP,Dominican peso,$,🇩🇴,48671.0,True,True,جمهوريه الدومينيكان
+DZ,DZA,012,ALG,Algeria,People's Democratic Republic of Algeria,الجزائر,Africa,Northern Africa,Algiers,DZD,Algerian dinar,د.ج,🇩🇿,2381741.0,True,True,الجزاير
+EC,ECU,218,ECU,Ecuador,Republic of Ecuador,الإكوادور,Americas,South America,Quito,USD,United States dollar,$,🇪🇨,276841.0,True,True,الاكوادور
+EG,EGY,818,EGY,Egypt,Arab Republic of Egypt,مصر,Africa,Northern Africa,Cairo,EGP,Egyptian pound,£,🇪🇬,1002450.0,True,True,مصر
+ER,ERI,232,ERI,Eritrea,State of Eritrea,إريتريا,Africa,Eastern Africa,Asmara,ERN,Eritrean nakfa,Nfk,🇪🇷,117600.0,True,True,اريتريا
+EH,ESH,732,,Western Sahara,Sahrawi Arab Democratic Republic,الصحراء الغربية,Africa,Northern Africa,El Aaiún,DZD,Algerian dinar,دج,🇪🇭,266000.0,False,False,الصحراء الغربيه
+ES,ESP,724,ESP,Spain,Kingdom of Spain,إسبانيا,Europe,Southern Europe,Madrid,EUR,Euro,€,🇪🇸,505992.0,True,True,اسبانيا
+EE,EST,233,EST,Estonia,Republic of Estonia,إستونيا,Europe,Northern Europe,Tallinn,EUR,Euro,€,🇪🇪,45227.0,True,True,استونيا
+ET,ETH,231,ETH,Ethiopia,Federal Democratic Republic of Ethiopia,إثيوبيا,Africa,Eastern Africa,Addis Ababa,ETB,Ethiopian birr,Br,🇪🇹,1104300.0,True,True,اثيوبيا
+FI,FIN,246,FIN,Finland,Republic of Finland,فنلندا,Europe,Northern Europe,Helsinki,EUR,Euro,€,🇫🇮,338424.0,True,True,فنلندا
+FJ,FJI,242,FIJ,Fiji,Republic of Fiji,فيجي,Oceania,Melanesia,Suva,FJD,Fijian dollar,$,🇫🇯,18272.0,True,True,فيجي
+FK,FLK,238,,Falkland Islands,Falkland Islands,جزر فوكلاند,Americas,South America,Stanley,FKP,Falkland Islands pound,£,🇫🇰,12173.0,False,False,جزر فوكلاند
+FR,FRA,250,FRA,France,French Republic,فرنسا,Europe,Western Europe,Paris,EUR,Euro,€,🇫🇷,551695.0,True,True,فرنسا
+FO,FRO,234,,Faroe Islands,Faroe Islands,جزر فارو,Europe,Northern Europe,Tórshavn,DKK,Danish krone,kr,🇫🇴,1393.0,False,False,جزر فارو
+FM,FSM,583,FSM,Micronesia,Federated States of Micronesia,ميكرونيسيا,Oceania,Micronesia,Palikir,,,,🇫🇲,702.0,True,True,ميكرونيسيا
+GA,GAB,266,GAB,Gabon,Gabonese Republic,الغابون,Africa,Middle Africa,Libreville,XAF,Central African CFA franc,Fr,🇬🇦,267668.0,True,True,الغابون
+GB,GBR,826,GBR,United Kingdom,United Kingdom of Great Britain and Northern Ireland,المملكة المتحدة,Europe,Northern Europe,London,GBP,British pound,£,🇬🇧,242900.0,True,True,المملكه المتحده
+GE,GEO,268,GEO,Georgia,Georgia,جورجيا,Asia,Western Asia,Tbilisi,GEL,lari,₾,🇬🇪,69700.0,True,True,جورجيا
+GG,GGY,831,,Guernsey,Bailiwick of Guernsey,غيرنزي,Europe,Northern Europe,St. Peter Port,GBP,British pound,£,🇬🇬,78.0,False,False,غيرنزي
+GH,GHA,288,GHA,Ghana,Republic of Ghana,غانا,Africa,Western Africa,Accra,GHS,Ghanaian cedi,₵,🇬🇭,238533.0,True,True,غانا
+GI,GIB,292,,Gibraltar,Gibraltar,جبل طارق,Europe,Southern Europe,Gibraltar,GIP,Gibraltar pound,£,🇬🇮,6.0,False,False,جبل طارق
+GN,GIN,324,GUI,Guinea,Republic of Guinea,غينيا,Africa,Western Africa,Conakry,GNF,Guinean franc,Fr,🇬🇳,245857.0,True,True,غينيا
+GP,GLP,312,,Guadeloupe,Guadeloupe,غوادلوب,Americas,Caribbean,Basse-Terre,EUR,Euro,€,🇬🇵,1628.0,False,False,غوادلوب
+GM,GMB,270,GAM,Gambia,Republic of the Gambia,غامبيا,Africa,Western Africa,Banjul,GMD,dalasi,D,🇬🇲,10689.0,True,True,غامبيا
+GW,GNB,624,GBS,Guinea-Bissau,Republic of Guinea-Bissau,غينيا بيساو,Africa,Western Africa,Bissau,XOF,West African CFA franc,Fr,🇬🇼,36125.0,True,True,غينيا بيساو
+GQ,GNQ,226,GEQ,Equatorial Guinea,Republic of Equatorial Guinea,غينيا الاستوائية,Africa,Middle Africa,Ciudad de la Paz,XAF,Central African CFA franc,Fr,🇬🇶,28051.0,True,True,غينيا الاستواييه
+GR,GRC,300,GRE,Greece,Hellenic Republic,اليونان,Europe,Southern Europe,Athens,EUR,Euro,€,🇬🇷,131990.0,True,True,اليونان
+GD,GRD,308,GRN,Grenada,Grenada,غرينادا,Americas,Caribbean,St. George's,XCD,Eastern Caribbean dollar,$,🇬🇩,344.0,True,True,غرينادا
+GL,GRL,304,,Greenland,Greenland,جرينلاند,Americas,North America,Nuuk,DKK,krone,kr.,🇬🇱,2166086.0,False,False,جرينلاند
+GT,GTM,320,GUA,Guatemala,Republic of Guatemala,غواتيمالا,Americas,Central America,Guatemala City,GTQ,Guatemalan quetzal,Q,🇬🇹,108889.0,True,True,غواتيمالا
+GF,GUF,254,,French Guiana,Guiana,غويانا,Americas,South America,Cayenne,EUR,Euro,€,🇬🇫,83534.0,False,False,غويانا
+GU,GUM,316,GUM,Guam,Guam,غوام,Oceania,Micronesia,Hagåtña,USD,United States dollar,$,🇬🇺,549.0,False,False,غوام
+GY,GUY,328,GUY,Guyana,Co-operative Republic of Guyana,غيانا,Americas,South America,Georgetown,GYD,Guyanese dollar,$,🇬🇾,214969.0,True,True,غيانا
+HK,HKG,344,HKG,Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,هونغ كونغ,Asia,Eastern Asia,City of Victoria,HKD,Hong Kong dollar,$,🇭🇰,1104.0,False,False,هونغ كونغ
+HM,HMD,334,,Heard Island and McDonald Islands,Heard Island and McDonald Islands,جزيرة هيرد وجزر ماكدونالد,Antarctic,,,,,,🇭🇲,412.0,False,False,جزيره هيرد وجزر ماكدونالد
+HN,HND,340,HON,Honduras,Republic of Honduras,هندوراس,Americas,Central America,Tegucigalpa,HNL,Honduran lempira,L,🇭🇳,112492.0,True,True,هندوراس
+HR,HRV,191,CRO,Croatia,Republic of Croatia,كرواتيا,Europe,Southeast Europe,Zagreb,EUR,Euro,€,🇭🇷,56594.0,True,True,كرواتيا
+HT,HTI,332,HAI,Haiti,Republic of Haiti,هايتي,Americas,Caribbean,Port-au-Prince,HTG,Haitian gourde,G,🇭🇹,27750.0,True,True,هايتي
+HU,HUN,348,HUN,Hungary,Hungary,المجر,Europe,Central Europe,Budapest,HUF,Hungarian forint,Ft,🇭🇺,93028.0,True,True,المجر
+ID,IDN,360,INA,Indonesia,Republic of Indonesia,إندونيسيا,Asia,South-Eastern Asia,Jakarta,IDR,Indonesian rupiah,Rp,🇮🇩,1904569.0,True,True,اندونيسيا
+IM,IMN,833,,Isle of Man,Isle of Man,جزيرة مان,Europe,Northern Europe,Douglas,GBP,British pound,£,🇮🇲,572.0,False,False,جزيره مان
+IN,IND,356,IND,India,Republic of India,الهند,Asia,Southern Asia,New Delhi,INR,Indian rupee,₹,🇮🇳,3287590.0,True,True,الهند
+IO,IOT,086,,British Indian Ocean Territory,British Indian Ocean Territory,إقليم المحيط الهندي البريطاني,Africa,Eastern Africa,Diego Garcia,USD,United States dollar,$,🇮🇴,60.0,False,False,اقليم المحيط الهندي البريطاني
+IE,IRL,372,IRL,Ireland,Republic of Ireland,أيرلندا,Europe,Northern Europe,Dublin,EUR,Euro,€,🇮🇪,70273.0,True,True,ايرلندا
+IR,IRN,364,IRI,Iran,Islamic Republic of Iran,إيران,Asia,Southern Asia,Tehran,IRR,Iranian rial,﷼,🇮🇷,1648195.0,True,True,ايران
+IQ,IRQ,368,IRQ,Iraq,Republic of Iraq,العراق,Asia,Western Asia,Baghdad,IQD,Iraqi dinar,ع.د,🇮🇶,438317.0,True,True,العراق
+IS,ISL,352,ISL,Iceland,Iceland,آيسلندا,Europe,Northern Europe,Reykjavik,ISK,Icelandic króna,kr,🇮🇸,103000.0,True,True,ايسلندا
+IL,ISR,376,ISR,Israel,State of Israel,إسرائيل,Asia,Western Asia,Jerusalem,ILS,Israeli new shekel,₪,🇮🇱,20770.0,True,True,اسراييل
+IT,ITA,380,ITA,Italy,Italian Republic,إيطاليا,Europe,Southern Europe,Rome,EUR,Euro,€,🇮🇹,301336.0,True,True,ايطاليا
+JM,JAM,388,JAM,Jamaica,Jamaica,جامايكا,Americas,Caribbean,Kingston,JMD,Jamaican dollar,$,🇯🇲,10991.0,True,True,جامايكا
+JE,JEY,832,,Jersey,Bailiwick of Jersey,جيرزي,Europe,Northern Europe,Saint Helier,GBP,British pound,£,🇯🇪,116.0,False,False,جيرزي
+JO,JOR,400,JOR,Jordan,Hashemite Kingdom of Jordan,الأردن,Asia,Western Asia,Amman,JOD,Jordanian dinar,د.ا,🇯🇴,89342.0,True,True,الاردن
+JP,JPN,392,JPN,Japan,Japan,اليابان,Asia,Eastern Asia,Tokyo,JPY,Japanese yen,¥,🇯🇵,377930.0,True,True,اليابان
+KZ,KAZ,398,KAZ,Kazakhstan,Republic of Kazakhstan,كازاخستان,Asia,Central Asia,Astana,KZT,Kazakhstani tenge,₸,🇰🇿,2724900.0,True,True,كازاخستان
+KE,KEN,404,KEN,Kenya,Republic of Kenya,كينيا,Africa,Eastern Africa,Nairobi,KES,Kenyan shilling,Sh,🇰🇪,580367.0,True,True,كينيا
+KG,KGZ,417,KGZ,Kyrgyzstan,Kyrgyz Republic,قيرغيزستان,Asia,Central Asia,Bishkek,KGS,Kyrgyzstani som,с,🇰🇬,199951.0,True,True,قيرغيزستان
+KH,KHM,116,CAM,Cambodia,Kingdom of Cambodia,كمبوديا,Asia,South-Eastern Asia,Phnom Penh,KHR,Cambodian riel,៛,🇰🇭,181035.0,True,True,كمبوديا
+KI,KIR,296,KIR,Kiribati,Independent and Sovereign Republic of Kiribati,كيريباتي,Oceania,Micronesia,South Tarawa,AUD,Australian dollar,$,🇰🇮,811.0,True,True,كيريباتي
+KN,KNA,659,SKN,Saint Kitts and Nevis,Federation of Saint Christopher and Nevis,سانت كيتس ونيفيس,Americas,Caribbean,Basseterre,XCD,Eastern Caribbean dollar,$,🇰🇳,261.0,True,True,سانت كيتس ونيفيس
+KR,KOR,410,KOR,South Korea,Republic of Korea,كوريا الجنوبية,Asia,Eastern Asia,Seoul,KRW,South Korean won,₩,🇰🇷,100210.0,True,True,كوريا الجنوبيه
+KW,KWT,414,KUW,Kuwait,State of Kuwait,الكويت,Asia,Western Asia,Kuwait City,KWD,Kuwaiti dinar,د.ك,🇰🇼,17818.0,True,True,الكويت
+LA,LAO,418,LAO,Laos,Lao People's Democratic Republic,لاوس,Asia,South-Eastern Asia,Vientiane,LAK,Lao kip,₭,🇱🇦,236800.0,True,True,لاوس
+LB,LBN,422,LBN,Lebanon,Lebanese Republic,لبنان,Asia,Western Asia,Beirut,LBP,Lebanese pound,ل.ل,🇱🇧,10452.0,True,True,لبنان
+LR,LBR,430,LBR,Liberia,Republic of Liberia,ليبيريا,Africa,Western Africa,Monrovia,LRD,Liberian dollar,$,🇱🇷,111369.0,True,True,ليبيريا
+LY,LBY,434,LBA,Libya,State of Libya,ليبيا,Africa,Northern Africa,Tripoli,LYD,Libyan dinar,ل.د,🇱🇾,1759540.0,True,True,ليبيا
+LC,LCA,662,LCA,Saint Lucia,Saint Lucia,سانت لوسيا,Americas,Caribbean,Castries,XCD,Eastern Caribbean dollar,$,🇱🇨,616.0,True,True,سانت لوسيا
+LI,LIE,438,LIE,Liechtenstein,Principality of Liechtenstein,ليختنشتاين,Europe,Western Europe,Vaduz,CHF,Swiss franc,Fr,🇱🇮,160.0,True,True,ليختنشتاين
+LK,LKA,144,SRI,Sri Lanka,Democratic Socialist Republic of Sri Lanka,سريلانكا,Asia,Southern Asia,Colombo,LKR,Sri Lankan rupee,Rs රු,🇱🇰,65610.0,True,True,سريلانكا
+LS,LSO,426,LES,Lesotho,Kingdom of Lesotho,ليسوتو,Africa,Southern Africa,Maseru,LSL,Lesotho loti,L,🇱🇸,30355.0,True,True,ليسوتو
+LT,LTU,440,LTU,Lithuania,Republic of Lithuania,ليتوانيا,Europe,Northern Europe,Vilnius,EUR,Euro,€,🇱🇹,65300.0,True,True,ليتوانيا
+LU,LUX,442,LUX,Luxembourg,Grand Duchy of Luxembourg,لوكسمبورغ,Europe,Western Europe,Luxembourg,EUR,Euro,€,🇱🇺,2586.0,True,True,لوكسمبورغ
+LV,LVA,428,LAT,Latvia,Republic of Latvia,لاتفيا,Europe,Northern Europe,Riga,EUR,Euro,€,🇱🇻,64559.0,True,True,لاتفيا
+MO,MAC,446,,Macau,Macao Special Administrative Region of the People's Republic of China,ماكاو,Asia,Eastern Asia,,MOP,Macanese pataca,P,🇲🇴,30.0,False,False,ماكاو
+MF,MAF,663,,Saint Martin,Saint Martin,سانت مارتن,Americas,Caribbean,Marigot,EUR,Euro,€,🇲🇫,53.0,False,False,سانت مارتن
+MA,MAR,504,MAR,Morocco,Kingdom of Morocco,المغرب,Africa,Northern Africa,Rabat,MAD,Moroccan dirham,د.م.,🇲🇦,446550.0,True,True,المغرب
+MC,MCO,492,MON,Monaco,Principality of Monaco,موناكو,Europe,Western Europe,Monaco,EUR,Euro,€,🇲🇨,2.02,True,True,موناكو
+MD,MDA,498,MDA,Moldova,Republic of Moldova,مولدوڤا,Europe,Eastern Europe,Chișinău,MDL,Moldovan leu,L,🇲🇩,33846.0,True,True,مولدوڤا
+MG,MDG,450,MAD,Madagascar,Republic of Madagascar,مدغشقر,Africa,Eastern Africa,Antananarivo,MGA,Malagasy ariary,Ar,🇲🇬,587041.0,True,True,مدغشقر
+MV,MDV,462,MDV,Maldives,Republic of the Maldives,المالديف,Asia,Southern Asia,Malé,MVR,Maldivian rufiyaa,.ރ,🇲🇻,300.0,True,True,المالديف
+MX,MEX,484,MEX,Mexico,United Mexican States,المسكيك,Americas,North America,Mexico City,MXN,Mexican peso,$,🇲🇽,1964375.0,True,True,المسكيك
+MH,MHL,584,MHL,Marshall Islands,Republic of the Marshall Islands,جزر مارشال,Oceania,Micronesia,Majuro,USD,United States dollar,$,🇲🇭,181.0,True,True,جزر مارشال
+MK,MKD,807,MKD,North Macedonia,Republic of North Macedonia,شمال مقدونيا,Europe,Southeast Europe,Skopje,MKD,denar,den,🇲🇰,25713.0,True,True,شمال مقدونيا
+ML,MLI,466,MLI,Mali,Republic of Mali,مالي,Africa,Western Africa,Bamako,XOF,West African CFA franc,Fr,🇲🇱,1240192.0,True,True,مالي
+MT,MLT,470,MLT,Malta,Republic of Malta,مالطا,Europe,Southern Europe,Valletta,EUR,Euro,€,🇲🇹,316.0,True,True,مالطا
+MM,MMR,104,MYA,Myanmar,Republic of the Union of Myanmar,ميانمار,Asia,South-Eastern Asia,Naypyidaw,MMK,Burmese kyat,Ks,🇲🇲,676578.0,True,True,ميانمار
+ME,MNE,499,MNE,Montenegro,Montenegro,الجبل الاسود,Europe,Southeast Europe,Podgorica,EUR,Euro,€,🇲🇪,13812.0,True,True,الجبل الاسود
+MN,MNG,496,MGL,Mongolia,Mongolia,منغوليا,Asia,Eastern Asia,Ulan Bator,MNT,Mongolian tögrög,₮,🇲🇳,1564110.0,True,True,منغوليا
+MP,MNP,580,,Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,جزر ماريانا الشمالية,Oceania,Micronesia,Saipan,USD,United States dollar,$,🇲🇵,464.0,False,False,جزر ماريانا الشماليه
+MZ,MOZ,508,MOZ,Mozambique,Republic of Mozambique,موزمبيق,Africa,Eastern Africa,Maputo,MZN,Mozambican metical,MT,🇲🇿,801590.0,True,True,موزمبيق
+MR,MRT,478,MTN,Mauritania,Islamic Republic of Mauritania,موريتانيا,Africa,Western Africa,Nouakchott,MRU,Mauritanian ouguiya,UM,🇲🇷,1030700.0,True,True,موريتانيا
+MS,MSR,500,,Montserrat,Montserrat,مونتسرات,Americas,Caribbean,Plymouth,XCD,Eastern Caribbean dollar,$,🇲🇸,102.0,False,False,مونتسرات
+MQ,MTQ,474,,Martinique,Martinique,مارتينيك,Americas,Caribbean,Fort-de-France,EUR,Euro,€,🇲🇶,1128.0,False,False,مارتينيك
+MU,MUS,480,MRI,Mauritius,Republic of Mauritius,موريشيوس,Africa,Eastern Africa,Port Louis,MUR,Mauritian rupee,₨,🇲🇺,2040.0,True,True,موريشيوس
+MW,MWI,454,MAW,Malawi,Republic of Malawi,مالاوي,Africa,Eastern Africa,Lilongwe,MWK,Malawian kwacha,MK,🇲🇼,118484.0,True,True,مالاوي
+MY,MYS,458,MAS,Malaysia,Malaysia,ماليزيا,Asia,South-Eastern Asia,Kuala Lumpur,MYR,Malaysian ringgit,RM,🇲🇾,330803.0,True,True,ماليزيا
+YT,MYT,175,,Mayotte,Department of Mayotte,مايوت,Africa,Eastern Africa,Mamoudzou,EUR,Euro,€,🇾🇹,374.0,False,False,مايوت
+NA,NAM,516,NAM,Namibia,Republic of Namibia,ناميبيا,Africa,Southern Africa,Windhoek,NAD,Namibian dollar,$,🇳🇦,825615.0,True,True,ناميبيا
+NC,NCL,540,,New Caledonia,New Caledonia,كاليدونيا الجديدة,Oceania,Melanesia,Nouméa,XPF,CFP franc,₣,🇳🇨,18575.0,False,False,كاليدونيا الجديده
+NE,NER,562,NIG,Niger,Republic of Niger,النيجر,Africa,Western Africa,Niamey,XOF,West African CFA franc,Fr,🇳🇪,1267000.0,True,True,النيجر
+NF,NFK,574,,Norfolk Island,Territory of Norfolk Island,جزيرة نورفولك,Oceania,Australia and New Zealand,Kingston,AUD,Australian dollar,$,🇳🇫,36.0,False,False,جزيره نورفولك
+NG,NGA,566,NGR,Nigeria,Federal Republic of Nigeria,نيجيريا,Africa,Western Africa,Abuja,NGN,Nigerian naira,₦,🇳🇬,923768.0,True,True,نيجيريا
+NI,NIC,558,NCA,Nicaragua,Republic of Nicaragua,نيكاراغوا,Americas,Central America,Managua,NIO,Nicaraguan córdoba,C$,🇳🇮,130373.0,True,True,نيكاراغوا
+NU,NIU,570,,Niue,Niue,نييوي,Oceania,Polynesia,Alofi,NZD,New Zealand dollar,$,🇳🇺,260.0,False,False,نييوي
+NL,NLD,528,NED,Netherlands,Kingdom of the Netherlands,هولندا,Europe,Western Europe,Amsterdam,EUR,Euro,€,🇳🇱,41850.0,True,True,هولندا
+NO,NOR,578,NOR,Norway,Kingdom of Norway,النرويج,Europe,Northern Europe,Oslo,NOK,Norwegian krone,kr,🇳🇴,323802.0,True,True,النرويج
+NP,NPL,524,NEP,Nepal,Federal Democratic Republic of Nepal,نيبال,Asia,Southern Asia,Kathmandu,NPR,Nepalese rupee,₨,🇳🇵,147181.0,True,True,نيبال
+NR,NRU,520,NRU,Nauru,Republic of Nauru,ناورو,Oceania,Micronesia,Yaren,AUD,Australian dollar,$,🇳🇷,21.0,True,True,ناورو
+NZ,NZL,554,NZL,New Zealand,New Zealand,نيوزيلندا,Oceania,Australia and New Zealand,Wellington,NZD,New Zealand dollar,$,🇳🇿,270467.0,True,True,نيوزيلندا
+OM,OMN,512,OMA,Oman,Sultanate of Oman,عمان,Asia,Western Asia,Muscat,OMR,Omani rial,ر.ع.,🇴🇲,309500.0,True,True,عمان
+PK,PAK,586,PAK,Pakistan,Islamic Republic of Pakistan,باكستان,Asia,Southern Asia,Islamabad,PKR,Pakistani rupee,₨,🇵🇰,881912.0,True,True,باكستان
+PA,PAN,591,PAN,Panama,Republic of Panama,بنما,Americas,Central America,Panama City,PAB,Panamanian balboa,B/.,🇵🇦,75417.0,True,True,بنما
+PN,PCN,612,,Pitcairn Islands,Pitcairn Group of Islands,جزر بيتكيرن,Oceania,Polynesia,Adamstown,NZD,New Zealand dollar,$,🇵🇳,47.0,False,False,جزر بيتكيرن
+PE,PER,604,PER,Peru,Republic of Peru,بيرو,Americas,South America,Lima,PEN,Peruvian sol,S/.,🇵🇪,1285216.0,True,True,بيرو
+PH,PHL,608,PHI,Philippines,Republic of the Philippines,الفلبين,Asia,South-Eastern Asia,Manila,PHP,Philippine peso,₱,🇵🇭,342353.0,True,True,الفلبين
+PW,PLW,585,PLW,Palau,Republic of Palau,بالاو,Oceania,Micronesia,Ngerulmud,USD,United States dollar,$,🇵🇼,459.0,True,True,بالاو
+PG,PNG,598,PNG,Papua New Guinea,Independent State of Papua New Guinea,بابوا غينيا الجديدة,Oceania,Melanesia,Port Moresby,PGK,Papua New Guinean kina,K,🇵🇬,462840.0,True,True,بابوا غينيا الجديده
+PL,POL,616,POL,Poland,Republic of Poland,بولندا,Europe,Central Europe,Warsaw,PLN,Polish złoty,zł,🇵🇱,312679.0,True,True,بولندا
+PR,PRI,630,PUR,Puerto Rico,Commonwealth of Puerto Rico,بويرتوريكو,Americas,Caribbean,San Juan,USD,United States dollar,$,🇵🇷,8870.0,False,False,بويرتوريكو
+KP,PRK,408,PRK,North Korea,Democratic People's Republic of Korea,كوريا الشمالية,Asia,Eastern Asia,Pyongyang,KPW,North Korean won,₩,🇰🇵,120538.0,True,True,كوريا الشماليه
+PT,PRT,620,POR,Portugal,Portuguese Republic,البرتغال,Europe,Southern Europe,Lisbon,EUR,Euro,€,🇵🇹,92090.0,True,True,البرتغال
+PY,PRY,600,PAR,Paraguay,Republic of Paraguay,باراغواي,Americas,South America,Asunción,PYG,Paraguayan guaraní,₲,🇵🇾,406752.0,True,True,باراغواي
+PS,PSE,275,PLE,Palestine,State of Palestine,فلسطين,Asia,Western Asia,Ramallah,EGP,Egyptian pound,E£,🇵🇸,6220.0,False,False,فلسطين
+PF,PYF,258,,French Polynesia,French Polynesia,بولينزيا الفرنسية,Oceania,Polynesia,Papeetē,XPF,CFP franc,₣,🇵🇫,4167.0,False,False,بولينزيا الفرنسيه
+QA,QAT,634,QAT,Qatar,State of Qatar,قطر,Asia,Western Asia,Doha,QAR,Qatari riyal,ر.ق,🇶🇦,11586.0,True,True,قطر
+RE,REU,638,,Réunion,Réunion Island,لا ريونيون,Africa,Eastern Africa,Saint-Denis,EUR,Euro,€,🇷🇪,2511.0,False,False,لا ريونيون
+RO,ROU,642,ROU,Romania,Romania,رومانيا,Europe,Southeast Europe,Bucharest,RON,Romanian leu,lei,🇷🇴,238391.0,True,True,رومانيا
+RU,RUS,643,RUS,Russia,Russian Federation,روسيا,Europe,Eastern Europe,Moscow,RUB,Russian ruble,₽,🇷🇺,17098242.0,True,True,روسيا
+RW,RWA,646,RWA,Rwanda,Republic of Rwanda,رواندا,Africa,Eastern Africa,Kigali,RWF,Rwandan franc,Fr,🇷🇼,26338.0,True,True,رواندا
+SA,SAU,682,KSA,Saudi Arabia,Kingdom of Saudi Arabia,السعودية,Asia,Western Asia,Riyadh,SAR,Saudi riyal,ر.س,🇸🇦,2149690.0,True,True,السعوديه
+SD,SDN,729,SUD,Sudan,Republic of the Sudan,السودان,Africa,Northern Africa,Khartoum,SDG,Sudanese pound,PT,🇸🇩,1886068.0,True,True,السودان
+SN,SEN,686,SEN,Senegal,Republic of Senegal,السنغال,Africa,Western Africa,Dakar,XOF,West African CFA franc,Fr,🇸🇳,196722.0,True,True,السنغال
+SG,SGP,702,SGP,Singapore,Republic of Singapore,سنغافورة,Asia,South-Eastern Asia,Singapore,SGD,Singapore dollar,$,🇸🇬,710.0,True,True,سنغافوره
+GS,SGS,239,,South Georgia,South Georgia and the South Sandwich Islands,جورجيا الجنوبية,Antarctic,,King Edward Point,SHP,Saint Helena pound,£,🇬🇸,3903.0,False,False,جورجيا الجنوبيه
+SH,SHN,654,,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",سانت هيلينا وأسينشين وتريستان دا كونا,Africa,Western Africa,Jamestown,GBP,Pound sterling,£,🇸🇭,394.0,False,False,سانت هيلينا واسينشين وتريستان دا كونا
+SJ,SJM,744,,Svalbard and Jan Mayen,Svalbard og Jan Mayen,سفالبارد ويان ماين,Europe,Northern Europe,Longyearbyen,NOK,krone,kr,🇸🇯,-1.0,False,False,سفالبارد ويان ماين
+SB,SLB,090,SOL,Solomon Islands,Solomon Islands,جزر سليمان,Oceania,Melanesia,Honiara,SBD,Solomon Islands dollar,$,🇸🇧,28896.0,True,True,جزر سليمان
+SL,SLE,694,SLE,Sierra Leone,Republic of Sierra Leone,سيراليون,Africa,Western Africa,Freetown,SLE,Sierra Leonean leone,Le,🇸🇱,71740.0,True,True,سيراليون
+SV,SLV,222,ESA,El Salvador,Republic of El Salvador,السلفادور,Americas,Central America,San Salvador,USD,United States dollar,$,🇸🇻,21041.0,True,True,السلفادور
+SM,SMR,674,SMR,San Marino,Most Serene Republic of San Marino,سان مارينو,Europe,Southern Europe,City of San Marino,EUR,Euro,€,🇸🇲,61.0,True,True,سان مارينو
+SO,SOM,706,SOM,Somalia,Federal Republic of Somalia,الصومال,Africa,Eastern Africa,Mogadishu,SOS,Somali shilling,Sh,🇸🇴,637657.0,True,True,الصومال
+PM,SPM,666,,Saint Pierre and Miquelon,Saint Pierre and Miquelon,سان بيير وميكلون,Americas,North America,Saint-Pierre,EUR,Euro,€,🇵🇲,242.0,False,False,سان بيير وميكلون
+RS,SRB,688,SRB,Serbia,Republic of Serbia,صيربيا,Europe,Southeast Europe,Belgrade,RSD,Serbian dinar,дин.,🇷🇸,88361.0,True,True,صيربيا
+SS,SSD,728,,South Sudan,Republic of South Sudan,جنوب السودان,Africa,Middle Africa,Juba,SSP,South Sudanese pound,£,🇸🇸,619745.0,True,True,جنوب السودان
+ST,STP,678,STP,São Tomé and Príncipe,Democratic Republic of São Tomé and Príncipe,ساو تومي وبرينسيب,Africa,Middle Africa,São Tomé,STN,São Tomé and Príncipe dobra,Db,🇸🇹,964.0,True,True,ساو تومي وبرينسيب
+SR,SUR,740,SUR,Suriname,Republic of Suriname,سورينام,Americas,South America,Paramaribo,SRD,Surinamese dollar,$,🇸🇷,163820.0,True,True,سورينام
+SK,SVK,703,SVK,Slovakia,Slovak Republic,سلوفاكيا,Europe,Central Europe,Bratislava,EUR,Euro,€,🇸🇰,49037.0,True,True,سلوفاكيا
+SI,SVN,705,SLO,Slovenia,Republic of Slovenia,سلوفينيا,Europe,Central Europe,Ljubljana,EUR,Euro,€,🇸🇮,20273.0,True,True,سلوفينيا
+SE,SWE,752,SWE,Sweden,Kingdom of Sweden,السويد,Europe,Northern Europe,Stockholm,SEK,Swedish krona,kr,🇸🇪,450295.0,True,True,السويد
+SZ,SWZ,748,SWZ,Eswatini,Kingdom of Eswatini,إسواتيني,Africa,Southern Africa,Lobamba,SZL,Swazi lilangeni,L,🇸🇿,17364.0,True,True,اسواتيني
+SX,SXM,534,,Sint Maarten,Sint Maarten,سينت مارتن,Americas,Caribbean,Philipsburg,XCG,Caribbean guilder,Cg,🇸🇽,34.0,False,False,سينت مارتن
+SC,SYC,690,SEY,Seychelles,Republic of Seychelles,سيشل,Africa,Eastern Africa,Victoria,SCR,Seychellois rupee,₨,🇸🇨,452.0,True,True,سيشل
+SY,SYR,760,SYR,Syria,Syrian Arab Republic,سوريا,Asia,Western Asia,Damascus,SYP,Syrian pound,£,🇸🇾,185180.0,True,True,سوريا
+TC,TCA,796,,Turks and Caicos Islands,Turks and Caicos Islands,جزر توركس وكايكوس,Americas,Caribbean,Cockburn Town,USD,United States dollar,$,🇹🇨,948.0,False,False,جزر توركس وكايكوس
+TD,TCD,148,CHA,Chad,Republic of Chad,تشاد,Africa,Middle Africa,N'Djamena,XAF,Central African CFA franc,Fr,🇹🇩,1284000.0,True,True,تشاد
+TG,TGO,768,TOG,Togo,Togolese Republic,توغو,Africa,Western Africa,Lomé,XOF,West African CFA franc,Fr,🇹🇬,56785.0,True,True,توغو
+TH,THA,764,THA,Thailand,Kingdom of Thailand,تايلند,Asia,South-Eastern Asia,Bangkok,THB,Thai baht,฿,🇹🇭,513120.0,True,True,تايلند
+TJ,TJK,762,TJK,Tajikistan,Republic of Tajikistan,طاجيكستان,Asia,Central Asia,Dushanbe,TJS,Tajikistani somoni,ЅМ,🇹🇯,143100.0,True,True,طاجيكستان
+TK,TKL,772,,Tokelau,Tokelau,توكيلاو,Oceania,Polynesia,Fakaofo,NZD,New Zealand dollar,$,🇹🇰,12.0,False,False,توكيلاو
+TM,TKM,795,TKM,Turkmenistan,Turkmenistan,تركمانستان,Asia,Central Asia,Ashgabat,TMT,Turkmenistan manat,m,🇹🇲,488100.0,True,True,تركمانستان
+TL,TLS,626,TLS,Timor-Leste,Democratic Republic of Timor-Leste,تيمور الشرقية,Asia,South-Eastern Asia,Dili,USD,United States dollar,$,🇹🇱,14874.0,True,True,تيمور الشرقيه
+TO,TON,776,TGA,Tonga,Kingdom of Tonga,تونغا,Oceania,Polynesia,Nuku'alofa,TOP,Tongan paʻanga,T$,🇹🇴,747.0,True,True,تونغا
+TT,TTO,780,TTO,Trinidad and Tobago,Republic of Trinidad and Tobago,ترينيداد وتوباغو,Americas,Caribbean,Port of Spain,TTD,Trinidad and Tobago dollar,$,🇹🇹,5130.0,True,True,ترينيداد وتوباغو
+TN,TUN,788,TUN,Tunisia,Tunisian Republic,تونس,Africa,Northern Africa,Tunis,TND,Tunisian dinar,د.ت,🇹🇳,163610.0,True,True,تونس
+TR,TUR,792,TUR,Türkiye,Republic of Türkiye,تركيا,Asia,Western Asia,Ankara,TRY,Turkish lira,₺,🇹🇷,783562.0,True,True,تركيا
+TV,TUV,798,TUV,Tuvalu,Tuvalu,توفالو,Oceania,Polynesia,Funafuti,AUD,Australian dollar,$,🇹🇻,26.0,True,True,توفالو
+TW,TWN,158,TPE,Taiwan,Republic of China (Taiwan),تايوان,Asia,Eastern Asia,Taipei,TWD,New Taiwan dollar,$,🇹🇼,36193.0,False,False,تايوان
+TZ,TZA,834,TAN,Tanzania,United Republic of Tanzania,تنزانيا,Africa,Eastern Africa,Dodoma,TZS,Tanzanian shilling,Sh,🇹🇿,945087.0,True,True,تنزانيا
+UG,UGA,800,UGA,Uganda,Republic of Uganda,أوغندا,Africa,Eastern Africa,Kampala,UGX,Ugandan shilling,Sh,🇺🇬,241550.0,True,True,اوغندا
+UA,UKR,804,UKR,Ukraine,Ukraine,أوكرانيا,Europe,Eastern Europe,Kyiv,UAH,Ukrainian hryvnia,₴,🇺🇦,603500.0,True,True,اوكرانيا
+UM,UMI,581,,United States Minor Outlying Islands,United States Minor Outlying Islands,جزر الولايات المتحدة الصغيرة النائية,Americas,North America,,USD,United States dollar,$,🇺🇲,34.2,False,False,جزر الولايات المتحده الصغيره الناييه
+UY,URY,858,URU,Uruguay,Oriental Republic of Uruguay,الأوروغواي,Americas,South America,Montevideo,UYU,Uruguayan peso,$,🇺🇾,181034.0,True,True,الاوروغواي
+US,USA,840,USA,United States,United States of America,الولايات المتحدة,Americas,North America,Washington D.C.,USD,United States dollar,$,🇺🇸,9372610.0,True,True,الولايات المتحده
+UZ,UZB,860,UZB,Uzbekistan,Republic of Uzbekistan,أوزباكستان,Asia,Central Asia,Tashkent,UZS,Uzbekistani soʻm,so'm,🇺🇿,447400.0,True,True,اوزباكستان
+VA,VAT,336,,Vatican City,Vatican City State,مدينة الفاتيكان,Europe,Southern Europe,Vatican City,EUR,Euro,€,🇻🇦,0.44,True,True,مدينه الفاتيكان
+VC,VCT,670,VIN,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,سانت فينسنت والغرينادين,Americas,Caribbean,Kingstown,XCD,Eastern Caribbean dollar,$,🇻🇨,389.0,True,True,سانت فينسنت والغرينادين
+VE,VEN,862,VEN,Venezuela,Bolivarian Republic of Venezuela,فنزويلا,Americas,South America,Caracas,VES,Venezuelan bolívar soberano,Bs.S.,🇻🇪,916445.0,True,True,فنزويلا
+VG,VGB,092,IVB,British Virgin Islands,Virgin Islands,جزر العذراء,Americas,Caribbean,Road Town,USD,United States dollar,$,🇻🇬,151.0,False,False,جزر العذراء
+VI,VIR,850,ISV,United States Virgin Islands,Virgin Islands of the United States,جزر العذراء الامريكية,Americas,Caribbean,Charlotte Amalie,USD,United States dollar,$,🇻🇮,347.0,False,False,جزر العذراء الامريكيه
+VN,VNM,704,VIE,Vietnam,Socialist Republic of Vietnam,فيتنام,Asia,South-Eastern Asia,Hanoi,VND,Vietnamese đồng,₫,🇻🇳,331212.0,True,True,فيتنام
+VU,VUT,548,VAN,Vanuatu,Republic of Vanuatu,فانواتو,Oceania,Melanesia,Port Vila,VUV,Vanuatu vatu,Vt,🇻🇺,12189.0,True,True,فانواتو
+WF,WLF,876,,Wallis and Futuna,Territory of the Wallis and Futuna Islands,واليس وفوتونا,Oceania,Polynesia,Mata-Utu,XPF,CFP franc,₣,🇼🇫,142.0,False,False,واليس وفوتونا
+WS,WSM,882,SAM,Samoa,Independent State of Samoa,ساموا,Oceania,Polynesia,Apia,WST,Samoan tālā,T,🇼🇸,2842.0,True,True,ساموا
+XK,XKX,,KOS,Kosovo,Republic of Kosovo,كوسوفو,Europe,Southeast Europe,Pristina,EUR,Euro,€,🇽🇰,10908.0,,False,كوسوفو
+YE,YEM,887,YEM,Yemen,Republic of Yemen,اليمن,Asia,Western Asia,Sana'a,YER,Yemeni rial,﷼,🇾🇪,527968.0,True,True,اليمن
+ZA,ZAF,710,RSA,South Africa,Republic of South Africa,جنوب أفريقيا,Africa,Southern Africa,Pretoria; Bloemfontein; Cape Town,ZAR,South African rand,R,🇿🇦,1221037.0,True,True,جنوب افريقيا
+ZM,ZMB,894,ZAM,Zambia,Republic of Zambia,زامبيا,Africa,Eastern Africa,Lusaka,ZMW,Zambian kwacha,ZK,🇿🇲,752612.0,True,True,زامبيا
+ZW,ZWE,716,ZIM,Zimbabwe,Republic of Zimbabwe,زيمبابوي,Africa,Eastern Africa,Harare,BWP,Botswana pula,P,🇿🇼,390757.0,True,True,زيمبابوي

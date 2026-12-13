@@ -1,0 +1,86 @@
+dataset,column,dtype,description,source
+olympic_medals.csv,games_year,int64,Year of the Summer Games,Wikipedia
+olympic_medals.csv,games_label,str,Human readable Games name,Derived
+olympic_medals.csv,games_date_utc,str,"Reference instant inside the Games year, UTC",Derived
+olympic_medals.csv,team_raw,str,"Team name exactly as scraped, including markers and footnotes",Wikipedia
+olympic_medals.csv,team_name,str,Team name after removing markers/footnotes,Cleaned
+olympic_medals.csv,host_marker,bool,True when the row carried the host-nation marker (*),Wikipedia
+olympic_medals.csv,rank_official,float64,Official rank shown by Wikipedia (ties share a rank),Wikipedia
+olympic_medals.csv,gold,int64,Gold medals,Wikipedia
+olympic_medals.csv,silver,int64,Silver medals,Wikipedia
+olympic_medals.csv,bronze,int64,Bronze medals,Wikipedia
+olympic_medals.csv,total_medals,int64,Gold + silver + bronze (computed),Derived
+olympic_medals.csv,total_reported,int64,Total as printed in the table,Wikipedia
+olympic_medals.csv,total_discrepancy,int64,Reported total minus computed total,Derived
+olympic_medals.csv,mapped_cca3,str,ISO3 of the current country mapped to the historical team,Mapping
+olympic_medals.csv,mapped_country,str,Country name of the mapped team,Mapping
+olympic_medals.csv,mapping_type,str,current / renamed / successor / multinational / defunct / unmapped,Mapping
+olympic_medals.csv,country_name,str,Country name from the country dimension,Countries metadata
+olympic_medals.csv,region,str,World region,Countries metadata
+olympic_medals.csv,subregion,str,Subregion,Countries metadata
+olympic_medals.csv,flag_emoji,str,Flag emoji,Countries metadata
+olympic_medals.csv,population_year,float64,Population of the country in the Games year,World Bank
+olympic_medals.csv,gdp_year,float64,GDP of the country in the Games year (current US$),World Bank
+olympic_medals.csv,has_current_country,bool,False for historical/multinational teams with no current country,Derived
+olympic_medals.csv,layout,str,Wikipedia table layout used (rank_nation / rank_noc),Scraper
+olympic_medals.csv,source_file,str,Raw cached Wikipedia page this row came from,Provenance
+countries.csv,cca2,str,ISO2 country code,Countries metadata
+countries.csv,cca3,str,ISO3 country code,Countries metadata
+countries.csv,ccn3,float64,Dataset column - see README and reports,Derived
+countries.csv,cioc,str,Dataset column - see README and reports,Derived
+countries.csv,name_common,str,Common country name,Countries metadata
+countries.csv,name_official,str,Dataset column - see README and reports,Derived
+countries.csv,name_ar,str,Arabic common name (for search),Countries metadata
+countries.csv,region,str,World region,Countries metadata
+countries.csv,subregion,str,Subregion,Countries metadata
+countries.csv,capital,str,Capital city,Countries metadata
+countries.csv,currency_code,str,Currency code,Countries metadata
+countries.csv,currency_name,str,Dataset column - see README and reports,Derived
+countries.csv,currency_symbol,str,Dataset column - see README and reports,Derived
+countries.csv,flag_emoji,str,Flag emoji,Countries metadata
+countries.csv,area_km2,float64,Dataset column - see README and reports,Derived
+countries.csv,independent,object,Dataset column - see README and reports,Derived
+countries.csv,un_member,bool,Dataset column - see README and reports,Derived
+countries.csv,name_ar_normalized,str,Dataset column - see README and reports,Derived
+countries.csv,region_name,str,Dataset column - see README and reports,Derived
+countries.csv,income_level,str,World Bank income level,World Bank country API
+countries.csv,capital_city,str,Dataset column - see README and reports,Derived
+indicators_country_year.csv,cca3,str,ISO3 country code,Countries metadata
+indicators_country_year.csv,wb_country_name,str,Dataset column - see README and reports,Derived
+indicators_country_year.csv,year,int64,Indicator year,World Bank
+indicators_country_year.csv,gdp,float64,"GDP, current US$",World Bank NY.GDP.MKTP.CD
+indicators_country_year.csv,population,float64,"Population, total",World Bank SP.POP.TOTL
+indicators_country_year.csv,indicator_date_utc,str,"31 December of the indicator year, UTC",Derived
+efficiency_ranking.csv,games_year,int64,Year of the Summer Games,Wikipedia
+efficiency_ranking.csv,cca3,str,ISO3 country code,Countries metadata
+efficiency_ranking.csv,country_name,str,Country name from the country dimension,Countries metadata
+efficiency_ranking.csv,region,str,World region,Countries metadata
+efficiency_ranking.csv,subregion,str,Subregion,Countries metadata
+efficiency_ranking.csv,flag_emoji,str,Flag emoji,Countries metadata
+efficiency_ranking.csv,gold,int64,Gold medals,Wikipedia
+efficiency_ranking.csv,silver,int64,Silver medals,Wikipedia
+efficiency_ranking.csv,bronze,int64,Bronze medals,Wikipedia
+efficiency_ranking.csv,total,int64,Dataset column - see README and reports,Derived
+efficiency_ranking.csv,team_rows,int64,Distinct original team rows aggregated into this country-Games row,Derived
+efficiency_ranking.csv,historical_team_rows,int64,Aggregated rows that came from a historical/successor team,Derived
+efficiency_ranking.csv,total_reported_sum,int64,Dataset column - see README and reports,Derived
+efficiency_ranking.csv,population_year,float64,Population of the country in the Games year,World Bank
+efficiency_ranking.csv,gdp_year,float64,GDP of the country in the Games year (current US$),World Bank
+efficiency_ranking.csv,medals_per_million,float64,Total medals / (population / 1e6),Derived
+efficiency_ranking.csv,medals_per_billion_gdp,float64,Total medals / (GDP / 1e9),Derived
+efficiency_ranking.csv,rank_per_million,float64,Rank inside the Games by medals per million,Derived
+efficiency_ranking.csv,rank_per_billion_gdp,float64,Rank inside the Games by medals per billion GDP,Derived
+team_mapping.csv,team_name,str,Team name after removing markers/footnotes,Cleaned
+team_mapping.csv,team_raw_example,str,Dataset column - see README and reports,Derived
+team_mapping.csv,n_rows,int64,Dataset column - see README and reports,Derived
+team_mapping.csv,games_years_seen,str,Dataset column - see README and reports,Derived
+team_mapping.csv,mapped_cca3,str,ISO3 of the current country mapped to the historical team,Mapping
+team_mapping.csv,mapped_country,str,Country name of the mapped team,Mapping
+team_mapping.csv,mapping_type,str,current / renamed / successor / multinational / defunct / unmapped,Mapping
+team_mapping.csv,mapping_method,str,exact_name / curated_alias / fuzzy / fuzzy_rejected / unmapped,Mapping
+team_mapping.csv,confidence,float64,Mapping confidence 0-100,Mapping
+team_mapping.csv,reviewed,bool,True when a human reviewed the mapping decision,Mapping
+team_mapping.csv,note,str,Reason for the mapping decision,Mapping
+team_mapping.csv,fuzzy_candidate,str,Closest country name by string similarity,Mapping
+team_mapping.csv,fuzzy_score,float64,Similarity score 0-100 for the fuzzy candidate,Mapping
+team_mapping.csv,fuzzy_decision,str,accepted / not_needed / reviewed_unmapped / rejected_after_review / rejected_below_threshold,Mapping

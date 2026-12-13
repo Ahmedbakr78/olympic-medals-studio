@@ -1,0 +1,135 @@
+[
+ {
+  "check": "total_equals_gold_silver_bronze",
+  "description": "total = gold + silver + bronze for every medal row",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "max |difference| = 0"
+ },
+ {
+  "check": "no_negative_medal_counts",
+  "description": "no medal count is negative",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "unique_games_team",
+  "description": "each Games appears once per team",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "all_summer_games_present",
+  "description": "at least 25 Summer Games present",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "30 Games: 1896-2024"
+ },
+ {
+  "check": "games_years_in_window",
+  "description": "Games years within 1896-2024",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "games_dates_valid_utc",
+  "description": "every Games date parses as UTC",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "explicit format %Y-%m-%dT%H:%M:%SZ"
+ },
+ {
+  "check": "mapping_unique_per_team",
+  "description": "one mapping row per historical team name",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "mapping_reviewed",
+  "description": "every mapping decision is reviewed",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "mapped_codes_exist",
+  "description": "every mapped country code exists in the country dimension",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "156 mapped teams, 10 unmapped"
+ },
+ {
+  "check": "country_codes_unique",
+  "description": "ISO3 code is unique in the country dimension",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "indicators_unique_country_year",
+  "description": "one indicator row per country-year",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "indicators_positive",
+  "description": "population and GDP are positive when present",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "manifest_hashes_match",
+  "description": "raw files match MANIFEST.csv hashes",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "35 raw files re-hashed"
+ },
+ {
+  "check": "medal_rows_reconcile",
+  "description": "Wikipedia raw rows = kept + rejected",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "raw=1461, kept=1431, rejected=30"
+ },
+ {
+  "check": "indicator_rows_reconcile",
+  "description": "World Bank raw rows = kept + rejected",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "raw=35112, kept=28644, rejected=6468"
+ },
+ {
+  "check": "country_rows_reconcile",
+  "description": "country raw rows = kept + rejected",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "raw=250, kept=250, rejected=0"
+ },
+ {
+  "check": "host_markers_removed",
+  "description": "no host/footnote markers left in team names",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "30 host rows flagged"
+ },
+ {
+  "check": "required_fields_present",
+  "description": "required medal fields are never null",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": null
+ },
+ {
+  "check": "merge_right_keys_unique",
+  "description": "every merge's right key is unique (cardinality checked)",
+  "passed": true,
+  "failing_rows": 0,
+  "detail": "4 merges checked"
+ }
+]

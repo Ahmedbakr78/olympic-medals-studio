@@ -1,0 +1,247 @@
+{
+  "data/raw/wikipedia/wikipedia_robots_20261213.txt": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/robots.txt",
+    "retrieved_at_utc": "2026-12-13T14:12:05Z",
+    "rows": 712,
+    "notes": "robots.txt evidence"
+  },
+  "data/raw/wikipedia/wikipedia_1896_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:06Z",
+    "rows": 12,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1900_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1900_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:07Z",
+    "rows": 20,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1904_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1904_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:08Z",
+    "rows": 9,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1908_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1908_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:08Z",
+    "rows": 20,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1912_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:09Z",
+    "rows": 20,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1920_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1920_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:10Z",
+    "rows": 23,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1924_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1924_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:12Z",
+    "rows": 28,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1928_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:12Z",
+    "rows": 34,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1932_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1932_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:13Z",
+    "rows": 29,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1936_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1936_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:14Z",
+    "rows": 33,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1948_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1948_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:15Z",
+    "rows": 39,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1952_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1952_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:17Z",
+    "rows": 44,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1956_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:17Z",
+    "rows": 39,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1960_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1960_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:18Z",
+    "rows": 45,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1964_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1964_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:19Z",
+    "rows": 42,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1968_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1968_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:21Z",
+    "rows": 45,
+    "notes": "medal table rows parsed (rank_nation)"
+  },
+  "data/raw/wikipedia/wikipedia_1972_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1972_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:22Z",
+    "rows": 49,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1976_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:22Z",
+    "rows": 42,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1980_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:23Z",
+    "rows": 37,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1984_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:25Z",
+    "rows": 48,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1988_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:26Z",
+    "rows": 53,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1992_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:27Z",
+    "rows": 65,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_1996_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:28Z",
+    "rows": 80,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2000_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2000_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:29Z",
+    "rows": 81,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2004_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2004_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:30Z",
+    "rows": 75,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2008_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:31Z",
+    "rows": 88,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2012_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:32Z",
+    "rows": 87,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2016_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:33Z",
+    "rows": 87,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2020_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2020_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:34Z",
+    "rows": 94,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/wikipedia/wikipedia_2024_20261213.html": {
+    "source": "wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table",
+    "retrieved_at_utc": "2026-12-13T14:12:35Z",
+    "rows": 93,
+    "notes": "medal table rows parsed (rank_noc)"
+  },
+  "data/raw/countries/countries_countries_20261213.json": {
+    "source": "countries",
+    "source_url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+    "retrieved_at_utc": "2026-12-13T14:12:36Z",
+    "rows": 250,
+    "notes": "country metadata records"
+  },
+  "data/raw/worldbank/worldbank_population_20261213.zip": {
+    "source": "worldbank",
+    "source_url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "retrieved_at_utc": "2026-12-13T14:12:37Z",
+    "rows": 17556,
+    "notes": "bulk CSV rows melted to country-year (SP.POP.TOTL)"
+  },
+  "data/raw/worldbank/worldbank_gdp_20261213.zip": {
+    "source": "worldbank",
+    "source_url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv",
+    "retrieved_at_utc": "2026-12-13T14:12:37Z",
+    "rows": 17556,
+    "notes": "bulk CSV rows melted to country-year (NY.GDP.MKTP.CD)"
+  },
+  "data/raw/worldbank/worldbank_country_metadata_20261213.json": {
+    "source": "worldbank",
+    "source_url": "https://api.worldbank.org/v2/country?format=json",
+    "retrieved_at_utc": "2026-12-13T14:12:41Z",
+    "rows": 296,
+    "notes": "country metadata API, paginated"
+  }
+}

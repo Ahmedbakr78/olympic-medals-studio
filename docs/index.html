@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olympic Medals Studio · 30 Games, 3 sources, 1 tidy dataset</title>
+  <meta name="description" content="A data-wrangling project: Olympic medal tables from Wikipedia, country metadata and World Bank population/GDP, joined into one traceable dataset with 19 automated checks.">
+  <meta name="theme-color" content="#f7f6f2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230f6b53'/%3E%3Ccircle cx='16' cy='13' r='5' fill='none' stroke='%23f6d365' stroke-width='2.5'/%3E%3Cpath d='M12 17l-2 8 6-3 6 3-2-8' fill='none' stroke='%23f6d365' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4.2"/><path d="M9.4 12.6 7 21l5-2.6L17 21l-2.4-8.4"/></svg>
+      </span>
+      <span><strong>Olympic Medals Studio</strong><small>Egypt · 1896–2024</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#question">Question</a>
+      <a href="#sources">Sources</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#results">Results</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#reproduce">Run it</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+      </button>
+      <a class="btn btn-ghost" href="https://github.com/Ahmedbakr78/olympic-medals-studio" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Data Wrangling · course project · 2026</p>
+      <h1>30 Summer Games.<br>3 messy sources.<br><span class="accent">1 tidy, traceable dataset.</span></h1>
+      <p class="lead">Which countries win more Olympic medals than their population and wealth would suggest? We scraped every Summer Games medal table, joined country metadata and World Bank indicators, and kept every rejection, hash and merge count on the record.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/Ahmedbakr78/olympic-medals-studio" target="_blank" rel="noopener">Read the README</a>
+        <a class="btn" href="#results">See the results</a>
+      </div>
+      <div class="hero-meta">
+        <span class="pill">Python 3.14</span><span class="pill">pandas 3.1</span><span class="pill">Flask</span><span class="pill">MIT</span>
+      </div>
+    </div>
+    <div class="hero-panel" aria-label="Project at a glance">
+      <div class="rings" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <dl class="stat-grid">
+        <div><dt>Medal rows</dt><dd>1,431</dd></div>
+        <div><dt>Summer Games</dt><dd>30</dd></div>
+        <div><dt>Team names</dt><dd>166</dd></div>
+        <div><dt>Countries</dt><dd>250</dd></div>
+        <div><dt>Checks passed</dt><dd>19/19</dd></div>
+        <div><dt>Raw files hashed</dt><dd>35</dd></div>
+      </dl>
+      <p class="panel-note">Data snapshot · 2026-12-13 · every number rebuilt by <code>./run.sh</code></p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="question">
+    <div class="section-head">
+      <p class="eyebrow">01 · The question</p>
+      <h2>Size and wealth are not the whole story.</h2>
+    </div>
+    <div class="two-col">
+      <div class="card prose">
+        <p>The project measures medal efficiency: <strong>medals per million people</strong> and <strong>medals per billion dollars of GDP</strong>, Games by Games, using the population and GDP of the Games year rather than today's values.</p>
+        <p>Egypt is the case study: 41 medals across 12 Games, including the 1960 United Arab Republic team, which is mapped to Egypt with a reviewed note while keeping its original name.</p>
+        <p>Three questions drive every table: who over-performs their size, who over-performs their wealth, and what does the data <em>not</em> let us say?</p>
+      </div>
+      <aside class="card case-card">
+        <p class="eyebrow">Personal twist</p>
+        <h3>Egypt as the case study</h3>
+        <p class="case-big">41 <span>medals</span></p>
+        <div class="medal-split"><span class="g">9 gold</span><span class="s">12 silver</span><span class="b">20 bronze</span></div>
+        <p class="small">Best Games: 2020 (6 medals). The twist parameter lives in <code>config.yaml</code>, so another team can point the project at a different country.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap section" id="sources">
+    <div class="section-head">
+      <p class="eyebrow">02 · Three heterogeneous sources</p>
+      <h2>Every source is messy in its own way.</h2>
+    </div>
+    <div class="source-grid">
+      <article class="card source-card">
+        <div class="source-top"><span class="source-icon">W</span><span class="tag">web scrape</span></div>
+        <h3>Wikipedia medal tables</h3>
+        <p class="small muted">One page per Summer Games · 30 pages · robots.txt respected · 1s delay · cached once</p>
+        <ul class="defects">
+          <li>Two different header layouts</li>
+          <li>Rowspan cells for tied ranks</li>
+          <li>Host markers, daggers and footnotes</li>
+          <li>Teams renamed across history</li>
+        </ul>
+      </article>
+      <article class="card source-card">
+        <div class="source-top"><span class="source-icon">C</span><span class="tag">API / JSON</span></div>
+        <h3>Country metadata</h3>
+        <p class="small muted">REST Countries equivalent · ISO codes · nested name fields · region and subregion</p>
+        <ul class="defects">
+          <li>The course API was retired mid-project</li>
+          <li>Nested <code>name</code> objects</li>
+          <li>Kosovo stored as <code>UNK</code></li>
+          <li>Territories that never compete</li>
+        </ul>
+      </article>
+      <article class="card source-card">
+        <div class="source-top"><span class="source-icon">B</span><span class="tag">bulk CSV + API</span></div>
+        <h3>World Bank indicators</h3>
+        <p class="small muted">Population and GDP · one column per year · paginated country API</p>
+        <ul class="defects">
+          <li>Metadata lines before the header</li>
+          <li>Regional aggregates mixed with countries</li>
+          <li>Blank cells for missing years</li>
+          <li>Nothing before 1960</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">The REST Countries v3.1 endpoint was retired during the semester. Following the project's “dead source” rule, we switched to the equivalent upstream dataset, kept the same field shape, and documented it in the source evaluation.</p>
+  </section>
+
+  <section class="wrap section" id="pipeline">
+    <div class="section-head">
+      <p class="eyebrow">03 · The pipeline</p>
+      <h2>Six stages, one command.</h2>
+    </div>
+    <div class="flow" role="img" aria-label="Pipeline diagram: fetch, clean, map, transform, integrate, analyse, validate, publish">
+      <div class="flow-step"><span class="flow-num">1</span><strong>Fetch</strong><small>cached, polite, retried</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="flow-num">2</span><strong>Clean</strong><small>layouts, markers, rejects</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="flow-num">3</span><strong>Map</strong><small>166 names reviewed</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="flow-num">4</span><strong>Transform</strong><small>tidy reshape, UTC</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="flow-num">5</span><strong>Integrate</strong><small>4 checked merges</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="flow-num">6</span><strong>Validate</strong><small>19 checks, hard gate</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step flow-step--end"><span class="flow-num">7</span><strong>Publish</strong><small>figures, reports, app</small></div>
+    </div>
+    <div class="principles">
+      <div class="card principle"><h4>Raw is sacred</h4><p>Dated snapshots, never edited, every file hashed in <code>MANIFEST.csv</code> and re-hashed on every run.</p></div>
+      <div class="card principle"><h4>Rejected is not deleted</h4><p>Every dropped row is saved with a <code>reject_reason</code>; raw rows reconcile with final plus rejected.</p></div>
+      <div class="card principle"><h4>Traceable rows</h4><p>Any final row can be followed back to its raw HTML, its mapping decision and its indicator join.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="numbers">
+    <div class="section-head">
+      <p class="eyebrow">04 · By the numbers</p>
+      <h2>What the pipeline actually produced.</h2>
+    </div>
+    <div class="table-card card">
+      <table>
+        <thead><tr><th>Source</th><th class="num">Raw rows</th><th class="num">Rejected</th><th class="num">Kept / used</th></tr></thead>
+        <tbody>
+          <tr><td>Wikipedia medal tables (30 Games)</td><td class="num">1,461</td><td class="num">30 summary rows</td><td class="num">1,431 medal rows</td></tr>
+          <tr><td>Country metadata</td><td class="num">250</td><td class="num">0</td><td class="num">250 countries</td></tr>
+          <tr><td>World Bank population (country-year cells)</td><td class="num">17,556</td><td class="num">3,234 aggregates</td><td class="num">14,322</td></tr>
+          <tr><td>World Bank GDP (country-year cells)</td><td class="num">17,556</td><td class="num">3,234 aggregates</td><td class="num">14,322</td></tr>
+          <tr><td>Indicator table after reshaping</td><td class="num">–</td><td class="num">–</td><td class="num">14,292 country-years</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Reconciliation: <strong>1,461 = 1,431 + 30</strong> for Wikipedia and <strong>17,556 = 14,322 + 3,234</strong> per World Bank indicator.</p>
+  </section>
+
+  <section class="wrap section" id="results">
+    <div class="section-head">
+      <p class="eyebrow">05 · Results</p>
+      <h2>Six figures, each with a finding.</h2>
+    </div>
+    <div class="finding-grid">
+      <div class="card finding"><span class="finding-num">2024</span><h4>United States leads the medal table</h4><p>126 medals. Across 87 medal-winning countries, GDP and medals have a rank correlation of 0.65.</p></div>
+      <div class="card finding"><span class="finding-num">#1</span><h4>Grenada tops medals per million</h4><p>17.06 medals per million people in 2024, ahead of Dominica (15.10). Small populations move the ranking.</p></div>
+      <div class="card finding"><span class="finding-num">EGY</span><h4>Egypt: 41 medals in 12 Games</h4><p>Best Games 2020 with 6 medals. The 1960 United Arab Republic row is mapped to Egypt and kept under its original name.</p></div>
+    </div>
+    <div class="figure-grid">
+      <figure class="card figure"><img src="figures/fig4_egypt_medals.png" alt="Egypt medals across all Games"><figcaption><strong>Egypt across all Games</strong>Gold, silver and bronze stacked for each Games with a medal.</figcaption></figure>
+      <figure class="card figure"><img src="figures/fig2_medals_vs_gdp.png" alt="Medals against GDP 2024 on a log scale"><figcaption><strong>Medals vs GDP, 2024</strong>Log x-axis because GDP spans several orders of magnitude.</figcaption></figure>
+      <figure class="card figure"><img src="figures/fig3_top15_per_million.png" alt="Top 15 countries by medals per million people"><figcaption><strong>Top 15 per million, 2024</strong>Medals adjusted for population size.</figcaption></figure>
+      <figure class="card figure"><img src="figures/fig1_missing_before_after.png" alt="Missing values before and after cleaning"><figcaption><strong>Missingness before/after</strong>Naive exact-name matching leaves 16% of rows without a country code; after cleaning 3% remain.</figcaption></figure>
+      <figure class="card figure"><img src="figures/fig5_total_before_after.png" alt="Total medals before and after cleaning"><figcaption><strong>Main numeric column</strong>Raw summary rows inflate the tail; real team totals stay.</figcaption></figure>
+      <figure class="card figure"><img src="figures/fig6_main_merge.png" alt="Rows matched in the main merge versus one source only"><figcaption><strong>Main merge</strong>1,060 medal rows matched indicators; most indicator rows have no medal.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap section" id="dashboard">
+    <div class="section-head">
+      <p class="eyebrow">06 · The dashboard</p>
+      <h2>A local app over the published data.</h2>
+      <p class="lead small-lead">Flask + vanilla JS, no external assets. 14 views, light/dark, a mobile drawer, a command palette and 28 settings.</p>
+    </div>
+    <div class="shot-grid">
+      <figure class="card shot wide"><img src="assets/app-overview.jpeg" alt="Dashboard overview in light mode"><figcaption><strong>Overview</strong> KPIs, medals over time and the 2024 efficiency leaders.</figcaption></figure>
+      <figure class="card shot"><img src="assets/app-medals.jpeg" alt="Medals explorer"><figcaption><strong>Medals explorer</strong> Filters, sorting and CSV export.</figcaption></figure>
+      <figure class="card shot"><img src="assets/app-efficiency-dark.jpeg" alt="Efficiency lab in dark mode"><figcaption><strong>Efficiency lab</strong> Dark theme, metric switch and top-N builder.</figcaption></figure>
+      <figure class="card shot"><img src="assets/app-mapping-dark.jpeg" alt="Team mapping explorer"><figcaption><strong>Team mapping</strong> Every historical name with its reviewed decision.</figcaption></figure>
+    </div>
+    <div class="chips">
+      <span class="pill">14 views</span><span class="pill">Light / dark / system</span><span class="pill">6 accents</span><span class="pill">Mobile sidebar</span><span class="pill">⌘K palette</span><span class="pill">No visible scrollbars</span><span class="pill">69 inline icons</span><span class="pill">Arabic search</span>
+    </div>
+  </section>
+
+  <section class="wrap section" id="quality">
+    <div class="section-head">
+      <p class="eyebrow">07 · Quality</p>
+      <h2>Nothing is taken on trust.</h2>
+    </div>
+    <div class="quality-grid">
+      <div class="card quality"><span class="quality-big">19/19</span><h4>Validation checks</h4><p>Arithmetic, uniqueness, dates, mapping, indicator positivity, merge cardinality, manifest hashes and row reconciliation. The pipeline refuses to publish if one fails.</p></div>
+      <div class="card quality"><span class="quality-big">35</span><h4>Hashed raw files</h4><p>Every snapshot is re-hashed against the manifest at every run. The defense re-hashes two files independently.</p></div>
+      <div class="card quality"><span class="quality-big">26</span><h4>Unit tests</h4><p>Dates, Arabic normalisation, team-name normalisation, robots rules, both table layouts and integer parsing.</p></div>
+      <div class="card quality"><span class="quality-big">1:1</span><h4>Fresh-copy rebuild</h4><p>A copy with no generated outputs rebuilt the six final datasets byte-for-byte identical.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="reproduce">
+    <div class="section-head">
+      <p class="eyebrow">08 · Run it yourself</p>
+      <h2>One command, offline-first.</h2>
+    </div>
+    <div class="two-col">
+      <div class="card code-card">
+        <div class="code-head"><span>terminal</span><span class="tag">bash</span></div>
+        <pre><code>python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+./run.sh          # full pipeline from saved raw data
+./serve.sh        # dashboard on 127.0.0.1:9341
+
+./run.sh --stage figures   # re-run one stage
+.venv/bin/python -m unittest discover -s tests -t .</code></pre>
+      </div>
+      <div class="card prose">
+        <h3>Reproducible by construction</h3>
+        <ul class="tick-list">
+          <li>Raw snapshots are dated and never edited.</li>
+          <li>Every page is cached once; later runs never touch the live site.</li>
+          <li>HTTP timeouts, retries and backoff are configured, not hard-coded.</li>
+          <li>Every threshold (fuzzy match, validation window) lives in <code>config.yaml</code>.</li>
+          <li>The README, reports and six figures are generated by the pipeline.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="team">
+    <div class="section-head">
+      <p class="eyebrow">09 · Team</p>
+      <h2>Six roles, one pipeline.</h2>
+    </div>
+    <div class="team-grid">
+      <div class="card team"><span class="team-avatar">1</span><h4>Files &amp; profiling</h4><p>Source evaluation, raw snapshots, manifest, quality report.</p></div>
+      <div class="card team"><span class="team-avatar">2</span><h4>API &amp; integration</h4><p>Pagination, retries, merges and the integration report.</p></div>
+      <div class="card team"><span class="team-avatar">3</span><h4>Scraping &amp; text</h4><p>Ethical scraper, two layouts, historical mapping, Arabic text.</p></div>
+      <div class="card team"><span class="team-avatar">4</span><h4>Cleaning</h4><p>Missing-value policy, deduplication, changelog, rejected rows.</p></div>
+      <div class="card team"><span class="team-avatar">5</span><h4>Dates &amp; transformation</h4><p>UTC dates, reshaping, aggregation, analysis and six figures.</p></div>
+      <div class="card team"><span class="team-avatar">6</span><h4>Validation &amp; publishing</h4><p>19 checks, logging, config, one-command pipeline, README, app.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Olympic Medals Studio</strong>
+      <p class="small muted">Data Wrangling course project · Egypt case study · <span id="year">2026</span></p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Ahmedbakr78/olympic-medals-studio" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/Ahmedbakr78/olympic-medals-studio/blob/main/README.md" target="_blank" rel="noopener">README</a>
+      <a href="https://github.com/Ahmedbakr78/olympic-medals-studio/tree/main/reports" target="_blank" rel="noopener">Reports</a>
+      <a href="https://github.com/Ahmedbakr78/olympic-medals-studio/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var saved = null;
+    try { saved = localStorage.getItem("oms.site.theme"); } catch (e) {}
+    if (saved) root.setAttribute("data-theme", saved);
+    var button = document.getElementById("theme-toggle");
+    button.addEventListener("click", function () {
+      var current = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = current === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("oms.site.theme", next); } catch (e) {}
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
