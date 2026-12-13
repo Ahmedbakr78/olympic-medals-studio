@@ -1,8 +1,8 @@
 """Stage 2a - parse Wikipedia medal tables with one function per layout.
 
 Layouts observed across the 30 Summer Games pages:
-  * rank_nation : Rank | Nation | Gold | Silver | Bronze | Total   (older pages)
-  * rank_noc    : Rank | NOC    | Gold | Silver | Bronze | Total   (most pages)
+  * rank_nation : Rank | Nation | Gold | Silver | Bronze | Total   (8 older Games, 1896-1968)
+  * rank_noc    : Rank | NOC    | Gold | Silver | Bronze | Total   (the other 22 Games)
 
 Both functions return the exact same columns. Host markers (*), medal-change
 markers (double dagger), daggers and bracketed footnotes are stripped from the
@@ -54,30 +54,33 @@ def _main_table(soup: BeautifulSoup) -> tuple[Tag, str] | None:
     return None
 
 
-def _parse_frame(table: Tag, year: int, source_file: str, layout: str) -> list[dict[str, Any]]:
+def _expand(table: Tag) -> pd.DataFrame:
+    """HTML grid -> DataFrame, with rowspan cells (tied ranks) repeated on every row."""
     try:
         frame = pd.read_html(StringIO(str(table)))[0]
     except ValueError:
-        return []
+        return pd.DataFrame()
     frame.columns = [str(c).strip() for c in frame.columns]
-    lower = {c.lower(): c for c in frame.columns}
+    return frame
 
+
+def _rows(frame: pd.DataFrame, team_col: str, rank_col: str, year: int, source_file: str,
+          layout: str) -> list[dict[str, Any]]:
     def col(*prefixes: str) -> str | None:
         for name in frame.columns:
             if name.lower().startswith(prefixes):
                 return name
         return None
 
-    team_col = col("nation", "noc", "team", "country")
     gold_col, silver_col = col("gold"), col("silver")
-    bronze_col, total_col, rank_col = col("bronze"), col("total"), col("rank")
-    if not all([team_col, gold_col, silver_col, bronze_col, total_col]):
+    bronze_col, total_col = col("bronze"), col("total")
+    if not all([gold_col, silver_col, bronze_col, total_col]):
         return []
 
     rows = []
     for _, r in frame.iterrows():
         team_raw = "" if pd.isna(r[team_col]) else str(r[team_col]).strip()
-        rank_raw = "" if rank_col is None or pd.isna(r[rank_col]) else str(r[rank_col]).strip()
+        rank_raw = "" if pd.isna(r[rank_col]) else str(r[rank_col]).strip()
         if not team_raw and not rank_raw:
             continue
         medals = {k: _to_int(r[c]) for k, c in
@@ -106,13 +109,21 @@ def _parse_frame(table: Tag, year: int, source_file: str, layout: str) -> list[d
 
 
 def parse_rank_nation_table(table: Tag, year: int, source_file: str) -> list[dict[str, Any]]:
-    """Layout A: Rank | Nation | Gold | Silver | Bronze | Total."""
-    return _parse_frame(table, year, source_file, "rank_nation")
+    """Layout A: Rank | Nation | Gold | Silver | Bronze | Total (8 Games between 1896 and 1968)."""
+    frame = _expand(table)
+    if not {"Rank", "Nation"} <= set(frame.columns):
+        return []
+    return _rows(frame, team_col="Nation", rank_col="Rank", year=year, source_file=source_file,
+                 layout="rank_nation")
 
 
 def parse_rank_noc_table(table: Tag, year: int, source_file: str) -> list[dict[str, Any]]:
-    """Layout B: Rank | NOC | Gold | Silver | Bronze | Total."""
-    return _parse_frame(table, year, source_file, "rank_noc")
+    """Layout B: Rank | NOC | Gold | Silver | Bronze | Total (the other 22 Games, including all since 1972)."""
+    frame = _expand(table)
+    if not {"Rank", "NOC"} <= set(frame.columns):
+        return []
+    return _rows(frame, team_col="NOC", rank_col="Rank", year=year, source_file=source_file,
+                 layout="rank_noc")
 
 
 PARSERS = {"rank_nation": parse_rank_nation_table, "rank_noc": parse_rank_noc_table}
