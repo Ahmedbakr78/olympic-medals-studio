@@ -53,6 +53,7 @@ ALIASES: dict[str, tuple[str | None, str, str]] = {
     "Unified Team": ("RUS", "successor", "1992 combined ex-USSR team; mapped to Russia for continuity, documented."),
     "United Arab Republic": ("EGY", "successor", "Egypt-Syria union (1958-1961); Egypt is the continuing state."),
     "United Team of Germany": ("DEU", "successor", "Combined FRG/GDR team 1956-1964 (code EUA)."),
+    "Virgin Islands": ("VIR", "renamed", "IOC name of the US Virgin Islands (ISV), not the British Virgin Islands."),
     "West Germany": ("DEU", "successor", "Federal Republic of Germany; reunited in 1990."),
     "Yugoslavia": (None, "defunct", "SFR Yugoslavia has seven successors; left unmapped by policy."),
 }
@@ -67,18 +68,22 @@ def normalize_name(value: str) -> str:
     return re.sub(r"\s+", " ", text).strip().casefold()
 
 
-def _country_lookup(countries: pd.DataFrame) -> dict[str, str]:
-    lookup: dict[str, str] = {}
+def _country_lookup(countries: pd.DataFrame, logger: logging.Logger) -> dict[str, str]:
+    """Normalised name/IOC code -> ISO3. A key that hits two codes is logged and not matched."""
+    hits: dict[str, set[str]] = {}
     for _, row in countries.iterrows():
         for value in (row.get("name_common"), row.get("name_official"), row.get("cioc")):
             if isinstance(value, str) and value.strip():
-                lookup.setdefault(normalize_name(value), row["cca3"])
-    return lookup
+                hits.setdefault(normalize_name(value), set()).add(row["cca3"])
+    for key, codes in sorted(hits.items()):
+        if len(codes) > 1:
+            logger.warning("ambiguous country name %r -> %s; not used for exact matching", key, sorted(codes))
+    return {key: next(iter(codes)) for key, codes in hits.items() if len(codes) == 1}
 
 
 def build_team_mapping(medals: pd.DataFrame, countries: pd.DataFrame,
                        cfg: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
-    lookup = _country_lookup(countries)
+    lookup = _country_lookup(countries, logger)
     common_names = list(dict.fromkeys(countries["name_common"].dropna()))
     threshold = cfg["cleaning"]["fuzzy_match_threshold"]
 
@@ -104,7 +109,7 @@ def build_team_mapping(medals: pd.DataFrame, countries: pd.DataFrame,
             mapped = lookup[normalize_name(team)]
             mtype, method, confidence, reviewed = "current", "exact_name", 100.0, True
         elif best_score >= threshold:
-            mapped = lookup[normalize_name(best_name)]
+            mapped = lookup.get(normalize_name(best_name))
             mtype, method, confidence, reviewed = "current", "fuzzy", round(best_score, 1), False
             note = f"fuzzy candidate: {best_name}"
         else:
