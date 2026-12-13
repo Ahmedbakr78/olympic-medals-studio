@@ -12,13 +12,13 @@ Exact-name matching left 16% of rows without a country code; after cleaning only
 
 ![Medals against GDP, 2024 (log scale)](figures/fig2_medals_vs_gdp.png)
 
-Across 87 medal-winning countries in 2024, GDP and medals have a rank correlation of 0.65: richer countries tend to win more, but the spread is wide - United States leads the medal table while several smaller economies sit far above the trend line. The x-axis is logarithmic because GDP spans several orders of magnitude, so equal horizontal distances are equal percentage differences.
+Across 87 medal-winning countries in 2024, GDP and medals have a rank correlation of 0.65, so richer countries tend to win more but the spread is wide. The GDP axis is logarithmic because values span several orders of magnitude.
 
-## Top 15 countries by medals per million people, 2024
+## Top 15 countries by medals per million people, 2024 (3+ medals)
 
-![Top 15 countries by medals per million people, 2024](figures/fig3_top15_per_million.png)
+![Top 15 countries by medals per million people, 2024 (3+ medals)](figures/fig3_top15_per_million.png)
 
-Grenada leads 2024 with 17.06 medals per million people, ahead of Dominica (15.10).
+New Zealand leads 2024 with 3.78 medals per million people, ahead of Bahrain (2.52). Only countries with at least 3 medals and a comparable team history are ranked.
 
 ## Egypt medals at every Summer Games
 
@@ -36,4 +36,4 @@ Raw rows include the tournament summary rows (maximum 1,080 medals); after clean
 
 ![Rows matched in the main merge versus one source only](figures/fig6_main_merge.png)
 
-1,060 medal rows matched a population/GDP row; 371 medal rows had no indicator (mostly pre-1960 Games) and 13,236 indicator rows had no medal.
+1,060 medal rows matched a population/GDP row; 371 medal rows had no indicator (mostly pre-1960 Games). In Games years, 2,625 indicator rows had no medal.

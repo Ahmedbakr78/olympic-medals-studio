@@ -16,6 +16,10 @@ PALETTE = {"gold": "#e0a800", "silver": "#9aa4b2", "bronze": "#b87333",
            "dark": "#0f172a", "light": "#e2e8f0"}
 
 
+# a single medal would let a very small country top the per-capita ranking
+MIN_MEDALS_PER_CAPITA_RANK = 3
+
+
 def _style() -> None:
     plt.rcParams.update({
         "figure.dpi": 130,
@@ -103,38 +107,41 @@ def make_figures(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logge
     ax.set_xlabel("GDP (current US$, log scale)")
     ax.set_ylabel("Total medals")
     corr = recent_eff[["gdp_year", "total"]].rank().corr().iloc[0, 1]
-    for _, row in recent_eff.nlargest(3, "total").iterrows():
+    leaders = pd.concat([recent_eff.nlargest(3, "total"), recent_eff[recent_eff["cca3"] == "FRA"]])
+    offsets = {"United States": (-58, -2), "China": (-30, 2), "United Kingdom": (8, -3), "France": (-38, -3)}
+    for _, row in leaders.drop_duplicates("cca3").iterrows():
         ax.annotate(row["country_name"], (row["gdp_year"], row["total"]), fontsize=7,
-                    xytext=(4, 3), textcoords="offset points")
+                    xytext=offsets.get(row["country_name"], (4, 3)), textcoords="offset points")
     eg = recent_eff[recent_eff["cca3"] == case_code]
     if len(eg):
         row = eg.iloc[0]
         ax.annotate(case_label, (row["gdp_year"], row["total"]), fontsize=8, fontweight="bold",
-                    color=PALETTE["accent"], xytext=(6, 4), textcoords="offset points")
+                    color=PALETTE["accent"], xytext=(-40, 62), textcoords="offset points",
+                    arrowprops={"arrowstyle": "-", "color": PALETTE["accent"]})
     figures.append({"file": _save(ax.figure, cfg, "fig2_medals_vs_gdp.png", logger),
                     "title": f"Medals against GDP, {recent} (log scale)",
                     "finding": (f"Across {len(recent_eff)} medal-winning countries in {recent}, GDP and medals have a rank "
-                                f"correlation of {corr:.2f}: richer countries tend to win more, but the spread is wide - "
-                                f"{recent_eff.nlargest(1, 'total')['country_name'].iloc[0]} leads the medal table while several "
-                                "smaller economies sit far above the trend line. The x-axis is logarithmic because GDP spans "
-                                "several orders of magnitude, so equal horizontal distances are equal percentage differences.")})
+                                f"correlation of {corr:.2f}, so richer countries tend to win more but the spread is wide. "
+                                "The GDP axis is logarithmic because values span several orders of magnitude.")})
 
     # 3. top 15 countries by medals per million people
     recent_eff = eff[(eff["games_year"] == recent) & eff["efficiency_comparable"].astype(bool)
-                     & eff["medals_per_million"].notna() & (eff["total"] > 0)]
+                     & eff["medals_per_million"].notna() & (eff["total"] >= MIN_MEDALS_PER_CAPITA_RANK)]
     top = recent_eff.nlargest(15, "medals_per_million").sort_values("medals_per_million")
     ax = top.set_index("country_name")["medals_per_million"].plot.barh(figsize=(8, 5), color=PALETTE["accent"])
-    ax.set_title(f"Top 15 countries by medals per million people, {recent}")
+    ax.set_title(f"Top 15 by medals per million people, {recent} ({MIN_MEDALS_PER_CAPITA_RANK}+ medals)")
     ax.set_xlabel("Medals per million people")
     ax.set_ylabel("")
     for i, (value, total) in enumerate(zip(top["medals_per_million"], top["total"])):
-        ax.text(value, i, f" {value:.2f} ({int(total)} medals)", va="center", fontsize=7)
+        ax.text(value, i, f" {value:.2f} ({int(total)} {'medal' if total == 1 else 'medals'})", va="center", fontsize=7)
+    ax.set_xlim(0, top["medals_per_million"].max() * 1.22)
     figures.append({"file": _save(ax.figure, cfg, "fig3_top15_per_million.png", logger),
-                    "title": f"Top 15 countries by medals per million people, {recent}",
+                    "title": f"Top 15 countries by medals per million people, {recent} ({MIN_MEDALS_PER_CAPITA_RANK}+ medals)",
                     "finding": (f"{top.iloc[-1]['country_name']} leads {recent} with "
                                 f"{top.iloc[-1]['medals_per_million']:.2f} medals per million people, "
-                                f"ahead of {top.iloc[-2]['country_name']} "
-                                f"({top.iloc[-2]['medals_per_million']:.2f}).")})
+                                f"ahead of {top.iloc[-2]['country_name']} ({top.iloc[-2]['medals_per_million']:.2f}). "
+                                f"Only countries with at least {MIN_MEDALS_PER_CAPITA_RANK} medals and a comparable "
+                                "team history are ranked.")})
 
     # 4. Egypt's medals across all Games, with a zero bar where there was no medal
     games = sorted(int(year) for year in cfg["sources"]["wikipedia"]["pages"])
@@ -184,14 +191,16 @@ def make_figures(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logge
 
     # 6. main merge: matched vs one-side-only
     stats = next(s for s in ctx["merge_stats"] if s["merge"] == "medals_to_indicators")
-    right_only_rows = len(ctx["indicators"]) - stats["matched_keys"]
+    indicators = ctx["indicators"]
+    in_games_years = indicators["year"].isin(medals["games_year"].unique())
+    right_only_rows = int(in_games_years.sum()) - stats["matched_keys"]
     merge_plot = pd.Series({"Matched medals+indicators": stats["matched_rows"],
                             "Medals only (no indicator)": stats["unmatched_left_rows"],
-                            "Indicators only (no medals)": right_only_rows})
+                            "Indicator country-years in Games\nyears, no medals": right_only_rows})
     ax = merge_plot.plot.barh(figsize=(8, 3.6), color=[PALETTE["primary"], PALETTE["accent"], PALETTE["muted"]])
-    ax.set_xscale("log")
     ax.set_title("Main merge (medals x population/GDP): matched vs one-sided rows")
-    ax.set_xlabel("Rows (log scale)")
+    ax.set_xlabel("Rows")
+    ax.set_xlim(0, merge_plot.max() * 1.15)
     ax.set_ylabel("")
     for i, value in enumerate(merge_plot):
         ax.text(max(value, 1), i, f" {int(value):,}", va="center", fontsize=8)
@@ -199,6 +208,6 @@ def make_figures(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logge
                     "title": "Rows matched in the main merge versus one source only",
                     "finding": (f"{stats['matched_rows']:,} medal rows matched a population/GDP row; "
                                 f"{stats['unmatched_left_rows']:,} medal rows had no indicator "
-                                f"(mostly pre-1960 Games) and {right_only_rows:,} indicator rows had no medal.")})
+                                f"(mostly pre-1960 Games). In Games years, {right_only_rows:,} indicator rows had no medal.")})
 
     return figures
