@@ -129,6 +129,7 @@ class PoliteClient:
         elapsed = time.monotonic() - self._last_request
         remaining = self.http["min_delay_seconds"] - elapsed
         if remaining > 0:
+            self.logger.info("waiting %.2f s before the next request (min_delay_seconds)", remaining)
             time.sleep(remaining)
         self._last_request = time.monotonic()
 
