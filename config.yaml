@@ -80,7 +80,7 @@ http:
   retries: 3
   backoff_factor: 1.5
   min_delay_seconds: 1.0
-  user_agent: "DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: dw-team@example.edu)"
+  user_agent: "DWProject-OlympicMedals/1.0 (academic data-wrangling project; contact: https://github.com/Ahmedbakr78/olympic-medals-studio)"
 
 cleaning:
   # A medal count above this is treated as a scraping artefact and rejected.
