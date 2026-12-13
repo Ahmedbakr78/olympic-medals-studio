@@ -1,5 +1,5 @@
 """One-command pipeline: fetch -> clean -> map -> transform -> integrate -> analyse
--> manifest/validate -> figures -> publish."""
+-> validate (raw hashes) -> figures -> publish."""
 from __future__ import annotations
 
 import argparse
@@ -20,7 +20,7 @@ from .fetch_wikipedia import fetch_wikipedia
 from .fetch_worldbank import fetch_worldbank
 from .figures import make_figures
 from .integrate import integrate
-from .provenance import raw_latest, verify_manifest, write_manifest
+from .provenance import raw_latest, verify_manifest
 from .publish import (publish_app_data, publish_datasets, publish_readme, publish_reports,
                       write_validation_report)
 from .team_mapping import build_team_mapping
@@ -124,7 +124,6 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
     if stop_after == "analyze":
         return
 
-    manifest = write_manifest(cfg)
     manifest_check = verify_manifest(cfg)
     validation = run_validation({
         "cfg": cfg, "medals": integrated["medals"], "medals_raw": pd.concat([medals_kept, medals_rej]),
