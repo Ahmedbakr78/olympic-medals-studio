@@ -268,6 +268,32 @@ flowchart TD
 Every merge records key uniqueness, matched keys, left-only keys, right-only keys and row counts before/after
 in [`reports/integration_report.md`](reports/integration_report.md).
 
+## Run sequence
+
+```mermaid
+sequenceDiagram
+  autonumber
+  actor Dev as Developer
+  participant Run as run.sh
+  participant Pipe as src/pipeline.py
+  participant Raw as Raw snapshots
+  participant Val as validation.py
+  participant Pub as publish.py
+  Dev->>Run: ./run.sh
+  Run->>Pipe: python -m src.pipeline
+  Pipe->>Raw: read dated snapshots and cached pages (no network)
+  Pipe->>Pipe: clean → map → transform → integrate → analyse
+  Pipe->>Val: 19 checks + re-hash MANIFEST.csv
+  alt every check passes
+    Val-->>Pipe: PASS
+    Pipe->>Pub: 6 figures · reports · README · app data
+    Pub-->>Dev: exit 0
+  else any check fails
+    Val-->>Pipe: FAIL
+    Pipe-->>Dev: exit 1, nothing published
+  end
+```
+
 ## Validation
 
 **@@VALIDATION_PASSED@@ / @@VALIDATION_TOTAL@@ checks passed** - the pipeline refuses to publish if any check fails.
