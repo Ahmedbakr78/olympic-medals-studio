@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 data/sample/
+.env
+.ipynb_checkpoints/
+venv/
+env/
