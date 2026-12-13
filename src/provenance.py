@@ -32,7 +32,7 @@ def raw_dir(cfg: dict[str, Any], source: str) -> Path:
 
 
 def raw_latest(cfg: dict[str, Any], source: str, key: str, ext: str) -> Path | None:
-    files = sorted(raw_dir(cfg, source).glob(f"{source}_{key}_*.{ext}"))
+    files = sorted(f for f in raw_dir(cfg, source).glob(f"{source}_{key}_*.{ext}") if " " not in f.name)
     return files[-1] if files else None
 
 

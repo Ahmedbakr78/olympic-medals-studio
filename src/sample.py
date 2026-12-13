@@ -5,6 +5,7 @@ Writes only to data/sample/ (git-ignored). The raw snapshots and MANIFEST.csv ar
 from __future__ import annotations
 
 import logging
+from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
@@ -13,6 +14,7 @@ from bs4 import BeautifulSoup
 from .clean_wikipedia import _main_table
 from .common import ROOT, PoliteClient, write_json
 from .fetch_wikipedia import _robots_allows
+from .staging import staging_dir
 
 SAMPLE_DIR = ROOT / "data" / "sample"
 
@@ -27,16 +29,22 @@ def _trim_table(html: str, n: int) -> str:
 
 
 def run_sample(cfg: dict[str, Any], logger: logging.Logger, n: int) -> None:
+    """All three downloads succeed, or data/sample/ is left as it was."""
+    with staging_dir() as staging:
+        _download(cfg, logger, n, staging / SAMPLE_DIR.relative_to(ROOT))
+
+
+def _download(cfg: dict[str, Any], logger: logging.Logger, n: int, out_dir: Path) -> None:
     client = PoliteClient(cfg, logger)
     sources = cfg["sources"]
-    SAMPLE_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     logger.info("sample download: %s records per source into data/sample/ (User-Agent: %s)",
                 n, cfg["http"]["user_agent"])
 
     # World Bank country API: ask the server for n records
     url = f"{sources['worldbank']['country_api_url']}?format=json&per_page={n}&page=1"
     records = client.get(url).json()[1]
-    write_json(SAMPLE_DIR / "worldbank_countries.json", records)
+    write_json(out_dir / "worldbank_countries.json", records)
     logger.info("sample worldbank: %s records", len(records))
 
     # one Wikipedia page, after checking robots.txt
@@ -46,12 +54,12 @@ def run_sample(cfg: dict[str, Any], logger: logging.Logger, n: int) -> None:
     if not _robots_allows(robots, urlparse(url).path):
         raise PermissionError(f"robots.txt disallows {url}")
     page = client.get(url).text
-    (SAMPLE_DIR / f"wikipedia_{year}.html").write_text(_trim_table(page, n), encoding="utf-8")
+    (out_dir / f"wikipedia_{year}.html").write_text(_trim_table(page, n), encoding="utf-8", newline="\n")
     logger.info("sample wikipedia: header + %s table rows of %s", n, year)
 
     # country metadata is one static file: download, then keep n records and the configured fields
     fields = sources["countries"]["fields"].split(",")
     payload = client.get(sources["countries"]["url"]).json()
     sample = [{key: record.get(key) for key in fields} for record in payload[:n]]
-    write_json(SAMPLE_DIR / "countries.json", sample)
+    write_json(out_dir / "countries.json", sample)
     logger.info("sample countries: %s of %s records", len(sample), len(payload))

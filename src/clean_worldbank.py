@@ -117,6 +117,6 @@ def clean_worldbank(cfg: dict[str, Any], logger: logging.Logger) -> tuple[pd.Dat
     kept_df = pd.concat(all_kept, ignore_index=True)
     rej_df = pd.concat(all_rejected, ignore_index=True)
     ROOT.joinpath(cfg["paths"]["interim"]).mkdir(parents=True, exist_ok=True)
-    with open(ROOT / cfg["paths"]["interim"] / "worldbank_metadata.json", "w", encoding="utf-8") as fh:
+    with open(ROOT / cfg["paths"]["interim"] / "worldbank_metadata.json", "w", encoding="utf-8", newline="\n") as fh:
         json.dump(meta_out, fh, indent=2)
     return kept_df, rej_df, meta_out

@@ -43,7 +43,7 @@ def md_table(df: pd.DataFrame, max_rows: int = 40) -> str:
 
 def _write_csv(df: pd.DataFrame, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(path, index=False, encoding="utf-8")
+    df.to_csv(path, index=False, encoding="utf-8", lineterminator="\n")
 
 
 def _snapshot_stamp(cfg: dict[str, Any]) -> str:
@@ -65,7 +65,7 @@ def _json_safe(value: Any) -> Any:
 
 def _write_json(path: Path, payload: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as fh:
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(_json_safe(payload), fh, ensure_ascii=False, indent=1, allow_nan=False, default=str)
 
 
@@ -277,7 +277,7 @@ def publish_app_data(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], fig
         "reports": [{"file": k, "title": v} for k, v in REPORT_TITLES.items()],
     }
     _write_json(app_dir / "summary.json", summary)
-    logger.info("app data written to %s", cfg["paths"]["app_data"])
+    logger.info("app data written")
 
 
 # --------------------------------------------------------------------------------------
@@ -298,7 +298,7 @@ def write_validation_report(validation: pd.DataFrame, cfg: dict[str, Any]) -> No
 
 {md_table(validation[['check', 'description', 'passed', 'failing_rows', 'detail']], max_rows=50)}
 """
-    (reports / "validation_report.md").write_text(body, encoding="utf-8")
+    (reports / "validation_report.md").write_text(body, encoding="utf-8", newline="\n")
 
 
 def publish_reports(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], validation: pd.DataFrame,
@@ -358,7 +358,7 @@ Scores are 1 (weak) to 5 (strong).
 
 Raw snapshots: **{len(manifest)} files** ({count_files.to_dict()}), each with a SHA-256 hash in `data/raw/MANIFEST.csv`.
 """
-    (reports / "source_evaluation.md").write_text(source_md, encoding="utf-8")
+    (reports / "source_evaluation.md").write_text(source_md, encoding="utf-8", newline="\n")
 
     # ---------------- data quality ----------------
     medal_cols = ["gold", "silver", "bronze", "total_medals", "rank_official", "mapped_cca3",
@@ -459,7 +459,7 @@ The highest-scoring names where fuzzy was the deciding factor:
 
 ![Main numeric column before and after cleaning](figures/fig5_total_before_after.png)
 """
-    (reports / "data_quality_report.md").write_text(quality_md, encoding="utf-8")
+    (reports / "data_quality_report.md").write_text(quality_md, encoding="utf-8", newline="\n")
 
     # ---------------- cleaning changelog ----------------
     raw_medals = ctx["medals_raw"]
@@ -553,7 +553,7 @@ and Games, and flags rows that include a historical successor team.
 
 {len(no_medal_countries)} countries: {', '.join(no_medal_countries.head(20))}{'...' if len(no_medal_countries) > 20 else ''}
 """
-    (reports / "integration_report.md").write_text(integ_md, encoding="utf-8")
+    (reports / "integration_report.md").write_text(integ_md, encoding="utf-8", newline="\n")
 
     # ---------------- validation report ----------------
     write_validation_report(validation, cfg)
@@ -563,7 +563,7 @@ and Games, and flags rows that include a historical successor team.
         f"## {fig['title']}\n\n![{fig['title']}](figures/{fig['file']})\n\n{fig['finding']}" for fig in figures)
     (reports / "visualization_notes.md").write_text(
         "# Visualization notes\n\nAll six figures are produced by the pipeline with pandas plotting "
-        "and saved to `reports/figures/`.\n\n" + notes + "\n", encoding="utf-8")
+        "and saved to `reports/figures/`.\n\n" + notes + "\n", encoding="utf-8", newline="\n")
     logger.info("reports written")
 
 
@@ -599,5 +599,5 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
     template = (ROOT / "src" / "readme_template.md").read_text(encoding="utf-8")
     for key, value in tokens.items():
         template = template.replace(f"@@{key}@@", str(value))
-    (ROOT / "README.md").write_text(template, encoding="utf-8")
+    (ROOT / cfg["paths"].get("readme", "README.md")).write_text(template, encoding="utf-8", newline="\n")
     logger.info("README written from template (%s tokens)", len(tokens))

@@ -4,6 +4,11 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 data/sample/
+.staging-*/
+logs/last_failed_validation.md
+# iCloud / Finder duplicate copies
+* [2-9]
+* [2-9].*
 .env
 .ipynb_checkpoints/
 venv/

@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import pandas as pd
+import requests
 
 from .analyze import analyze
 from .clean_countries import clean_countries
@@ -22,7 +23,8 @@ from .figures import make_figures
 from .integrate import integrate
 from .provenance import raw_latest, verify_manifest
 from .sample import run_sample
-from .publish import (publish_app_data, publish_datasets, publish_readme, publish_reports,
+from .staging import staged_outputs
+from .publish import (md_table, publish_app_data, publish_datasets, publish_readme, publish_reports,
                       write_validation_report)
 from .team_mapping import build_team_mapping
 from .transform import transform_indicators, transform_medals
@@ -34,7 +36,7 @@ STAGES = ["fetch", "clean", "mapping", "transform", "integrate", "analyze", "val
 
 def _save(df: pd.DataFrame, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(path, index=False, encoding="utf-8")
+    df.to_csv(path, index=False, encoding="utf-8", lineterminator="\n")
 
 
 def _raw_ready(cfg: dict[str, Any]) -> bool:
@@ -61,27 +63,75 @@ def _fetch(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> None:
     fetch_worldbank(cfg, client, logger)
 
 
-def _finalise_validation(validation: pd.DataFrame, cfg: dict[str, Any], logger: logging.Logger) -> None:
-    """Save the checks, write the report and stop the run if anything failed."""
-    _save(validation, ROOT / cfg["paths"]["interim"] / "validation.csv")
-    write_validation_report(validation, cfg)
+FAILURE_REPORT = "last_failed_validation.md"  # in logs/, git-ignored
+
+
+def _stop(failed: pd.DataFrame, rows: dict[str, pd.DataFrame], cfg: dict[str, Any], logger: logging.Logger) -> None:
+    """Report failed checks on the console, in the log and in logs/last_failed_validation.md, then exit 1.
+
+    The caller's staged outputs are thrown away, so no published file changes.
+    """
+    logger.error("RUN STOPPED - validation failed: %s check(s): %s", len(failed), ", ".join(failed["check"]))
+    body = ["# Last failed validation", ""]
+    for _, check in failed.iterrows():
+        name = check["check"]
+        logger.error("  FAILED %s: %s (%s rows) %s", name, check["description"], check["failing_rows"], check["detail"])
+        body += [f"## {name}", "", f"{check['description']} - {check['failing_rows']} failing. {check['detail']}", ""]
+        table = rows.get(name)
+        if table is not None and len(table):
+            for line in table.head(15).to_string(index=False).splitlines():
+                logger.error("    %s", line)
+            if len(table) > 15:
+                logger.error("    ... %s more in logs/%s", len(table) - 15, FAILURE_REPORT)
+            body += [md_table(table, max_rows=200), ""]
+    path = ROOT / cfg["paths"]["logs"] / FAILURE_REPORT
+    path.write_text("\n".join(body), encoding="utf-8")
+    logger.error("No output was changed (data, reports, figures, app data and README are as before).")
+    logger.error("Details: logs/%s", FAILURE_REPORT)
+    raise SystemExit(1)
+
+
+def _check_raw(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> None:
+    """Re-hash the raw files before anything is parsed, so a damaged file cannot crash a later step."""
+    if not (ROOT / cfg["paths"]["raw"] / "MANIFEST.csv").exists():
+        if download:
+            return
+        raise SystemExit("data/raw/MANIFEST.csv is missing. Restore it with: git checkout -- data/raw")
+    manifest = verify_manifest(cfg)
+    changed = manifest["exists"] & ~manifest["hash_ok"]
+    missing = ~manifest["exists"] & (not download)
+    bad = manifest[changed | missing]
+    if not len(bad):
+        return
+    table = pd.DataFrame({"file": bad["file"], "problem": ["changed since download" if e else "missing"
+                                                          for e in bad["exists"]]})
+    failed = pd.DataFrame([{"check": "manifest_hashes_match", "description": "raw files match MANIFEST.csv hashes",
+                            "failing_rows": len(bad), "detail": "restore with: git checkout -- data/raw"}])
+    _stop(failed, {"manifest_hashes_match": table}, cfg, logger)
+
+
+def _finalise_validation(validation: pd.DataFrame, cfg: dict[str, Any], out: dict[str, Any],
+                         logger: logging.Logger) -> None:
+    """Stop the run if any check failed; otherwise save the checks and the report."""
     failed = validation[~validation["passed"]]
     if len(failed):
-        logger.error("validation failed: %s check(s): %s", len(failed), ", ".join(failed["check"]))
-        raise SystemExit(1)
+        _stop(failed, validation.attrs.get("failing_rows", {}), cfg, logger)
+    _save(validation, ROOT / out["paths"]["interim"] / "validation.csv")
+    write_validation_report(validation, out)
+    (ROOT / cfg["paths"]["logs"] / FAILURE_REPORT).unlink(missing_ok=True)
     logger.info("validation gate passed (%s checks)", len(validation))
 
 
-def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> None:
-    interim = ROOT / cfg["paths"]["interim"]
-    rejected = ROOT / cfg["paths"]["rejected"]
-    final = ROOT / cfg["paths"]["final"]
+def run_full(cfg: dict[str, Any], out: dict[str, Any], logger: logging.Logger, download: bool) -> None:
+    interim = ROOT / out["paths"]["interim"]
+    rejected = ROOT / out["paths"]["rejected"]
 
-    _fetch(cfg, logger, download)
+    _check_raw(cfg, logger, download)
+    _fetch(out, logger, download)
 
     medals_kept, medals_rej = clean_wikipedia(cfg, logger)
     countries, countries_rej = clean_countries(cfg, logger)
-    wb_kept, wb_rej, wb_meta = clean_worldbank(cfg, logger)
+    wb_kept, wb_rej, wb_meta = clean_worldbank(out, logger)
     wb_countries = clean_wb_country_metadata(cfg, logger)
     medals_kept, medals_rej, countries, countries_rej, wb_countries = map(
         blank_to_na, (medals_kept, medals_rej, countries, countries_rej, wb_countries))
@@ -105,7 +155,7 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> Non
     integrated, merge_stats = integrate(medals_t, mapping, countries, indicators, wb_countries, logger)
     _save(integrated["medals"], interim / "medals_integrated.csv")
     _save(integrated["countries"], interim / "countries_enriched.csv")
-    (interim / "merge_stats.json").write_text(json.dumps(merge_stats, indent=2), encoding="utf-8")
+    (interim / "merge_stats.json").write_text(json.dumps(merge_stats, indent=2), encoding="utf-8", newline="\n")
 
     results = analyze(integrated["medals"], cfg, logger)
     _save(results["efficiency_ranking"], interim / "efficiency_ranking.csv")
@@ -119,7 +169,7 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> Non
         "indicators": indicators, "wb_kept": wb_kept, "wb_rejected": wb_rej,
         "merge_stats": merge_stats, "manifest_check": manifest_check,
     }, logger)
-    _finalise_validation(validation, cfg, logger)
+    _finalise_validation(validation, cfg, out, logger)
 
     ctx = {
         "medals": integrated["medals"], "medals_raw": pd.concat([medals_kept, medals_rej]),
@@ -129,12 +179,12 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> Non
         "merge_stats": merge_stats, "efficiency_ranking": results["efficiency_ranking"],
         "egypt_by_games": results["egypt_by_games"], "cfg": cfg,
     }
-    figures = make_figures(ctx, cfg, logger)
+    figures = make_figures(ctx, out, logger)
 
-    datasets = publish_datasets(ctx, cfg, logger)
-    publish_app_data(ctx, datasets, figures, validation, cfg, logger)
-    publish_reports(ctx, datasets, validation, figures, cfg, logger)
-    publish_readme(ctx, datasets, validation, figures, cfg, logger)
+    datasets = publish_datasets(ctx, out, logger)
+    publish_app_data(ctx, datasets, figures, validation, out, logger)
+    publish_reports(ctx, datasets, validation, figures, out, logger)
+    publish_readme(ctx, datasets, validation, figures, out, logger)
     logger.info("pipeline finished: %s final medal rows, %s/%s checks passed",
                 len(datasets["olympic_medals.csv"]), int(validation["passed"].sum()), len(validation))
 
@@ -163,25 +213,37 @@ def load_late_ctx(cfg: dict[str, Any], logger: logging.Logger) -> dict[str, Any]
     }
 
 
-def run_late(cfg: dict[str, Any], logger: logging.Logger, stage: str) -> None:
+def run_late(cfg: dict[str, Any], out: dict[str, Any], logger: logging.Logger, stage: str) -> None:
     """Re-run one late stage from the saved tables, then refresh every output that depends on it."""
+    _check_raw(cfg, logger, False)
     ctx = load_late_ctx(cfg, logger)
     app_dir = ROOT / cfg["paths"]["app_data"]
     if stage == "validate":
         validation = run_validation({**ctx, "manifest_check": verify_manifest(cfg)}, logger)
-        _finalise_validation(validation, cfg, logger)
+        _finalise_validation(validation, cfg, out, logger)
     else:
         validation = pd.read_csv(ROOT / cfg["paths"]["interim"] / "validation.csv", keep_default_na=False)
     fig_path = app_dir / "figures.json"
     if stage == "figures" or not fig_path.exists():
-        figures = make_figures(ctx, cfg, logger)
+        figures = make_figures(ctx, out, logger)
     else:
         figures = json.loads(fig_path.read_text(encoding="utf-8"))
-    datasets = publish_datasets(ctx, cfg, logger)
-    publish_app_data(ctx, datasets, figures, validation, cfg, logger)
-    publish_reports(ctx, datasets, validation, figures, cfg, logger)
-    publish_readme(ctx, datasets, validation, figures, cfg, logger)
+    datasets = publish_datasets(ctx, out, logger)
+    publish_app_data(ctx, datasets, figures, validation, out, logger)
+    publish_reports(ctx, datasets, validation, figures, out, logger)
+    publish_readme(ctx, datasets, validation, figures, out, logger)
     logger.info("late stage finished: %s", stage)
+
+
+def _positive(text: str) -> int:
+    value = int(text) if text.lstrip("-").isdigit() else 0
+    if value < 1:
+        raise argparse.ArgumentTypeError(f"expected a whole number of 1 or more, got {text!r}")
+    return value
+
+
+NETWORK_HINT = ("Check the internet connection (or the HTTPS_PROXY / HTTP_PROXY settings). "
+                "A normal run without --download or --sample needs no network.")
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -190,7 +252,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--stage", choices=["all"] + STAGES, default="all",
                         help="validate/figures/publish reuse the saved tables; any earlier stage "
                              "recomputes from raw. Every stage carries through to the final outputs")
-    parser.add_argument("--sample", type=int, nargs="?", const=10, metavar="N",
+    parser.add_argument("--sample", type=_positive, nargs="?", const=10, metavar="N",
                         help="only download N records per source (default 10) into data/sample/ and exit")
     args = parser.parse_args(argv)
     cfg = load_config()
@@ -200,13 +262,24 @@ def main(argv: list[str] | None = None) -> None:
     try:
         if args.sample is not None:
             run_sample(cfg, logger, args.sample)
-        elif args.stage in LATE_STAGES and (ROOT / cfg["paths"]["final"] / "olympic_medals.csv").exists():
-            run_late(cfg, logger, args.stage)
+            return
+        with staged_outputs(cfg) as out:
+            if args.stage in LATE_STAGES and (ROOT / cfg["paths"]["final"] / "olympic_medals.csv").exists():
+                run_late(cfg, out, logger, args.stage)
+            else:
+                run_full(cfg, out, logger, args.download)
+    except KeyboardInterrupt:
+        logger.error("Stopped by Ctrl-C. No output was changed.")
+        raise SystemExit(130)
+    except Exception as error:
+        logger.error("pipeline failed", exc_info=True, extra={"file_only": True})
+        if isinstance(error, requests.RequestException):
+            logger.error("RUN STOPPED - a download failed (%s). %s", type(error).__name__, NETWORK_HINT)
         else:
-            run_full(cfg, logger, args.download)
-    except Exception:
-        logger.exception("pipeline failed")
-        raise
+            logger.error("RUN STOPPED - %s: %s", type(error).__name__, error)
+            logger.error("The full traceback is at the end of logs/pipeline.log.")
+        logger.error("No output was changed.")
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

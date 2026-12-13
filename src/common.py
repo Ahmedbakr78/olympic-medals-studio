@@ -19,8 +19,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def load_config(path: str | Path = ROOT / "config.yaml") -> dict[str, Any]:
-    with open(path, "r", encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+    """Read config.yaml; a typo in it ends with a readable message instead of a traceback."""
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            cfg = yaml.safe_load(fh)
+        threshold = cfg["cleaning"]["fuzzy_match_threshold"]
+        if isinstance(threshold, bool) or not isinstance(threshold, (int, float)) or not 0 <= threshold <= 100:
+            raise ValueError(f"cleaning.fuzzy_match_threshold must be a number from 0 to 100, got {threshold!r}")
+    except (OSError, UnicodeError, yaml.YAMLError, ValueError, KeyError, TypeError) as error:
+        raise SystemExit(f"ERROR: cannot use {path}: {type(error).__name__}: {error}\n"
+                         "Fix the setting (or restore the file with: git checkout -- config.yaml) and run again.")
+    return cfg
 
 
 # Identifier columns that must stay text: "004" is not 4, and Namibia's "NA" is not missing.
@@ -73,6 +82,7 @@ def setup_logging(cfg: dict[str, Any], name: str = "pipeline") -> logging.Logger
     fh.setFormatter(fmt)
     sh = logging.StreamHandler()
     sh.setFormatter(fmt)
+    sh.addFilter(lambda record: not getattr(record, "file_only", False))  # tracebacks stay in the log
     logger.addHandler(fh)
     logger.addHandler(sh)
     logger.propagate = False
@@ -90,7 +100,7 @@ def sha256_file(path: str | Path) -> str:
 def write_json(path: str | Path, payload: Any) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as fh:
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(payload, fh, ensure_ascii=False, indent=2, default=str)
 
 

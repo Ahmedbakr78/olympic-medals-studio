@@ -9,8 +9,9 @@ import pandas as pd
 from .clean_wikipedia import count_raw_table_rows
 
 
-def _check(name: str, description: str, failing: int, detail: str = "") -> dict[str, Any]:
-    return {"check": name, "description": description, "passed": failing == 0,
+def _check(name: str, description: str, failing: int, detail: str = "",
+           rows: pd.DataFrame | None = None) -> dict[str, Any]:
+    return {"rows": rows if failing else None, "check": name, "description": description, "passed": failing == 0,
             "failing_rows": int(failing), "detail": detail}
 
 
@@ -26,13 +27,17 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     bad_total = int((medals["total_reported"] != medals["total_calc"]).sum())
     checks.append(_check("total_equals_gold_silver_bronze",
                          "total = gold + silver + bronze for every medal row", bad_total,
-                         f"max |difference| = {int((medals['total_reported'] - medals['total_calc']).abs().max())}"))
-    negative = int((medals[["gold", "silver", "bronze", "total_reported"]] < 0).any(axis=1).sum())
-    checks.append(_check("no_negative_medal_counts", "no medal count is negative", negative))
+                         f"max |difference| = {int((medals['total_reported'] - medals['total_calc']).abs().max())}",
+                         medals.loc[medals["total_reported"] != medals["total_calc"],
+                                    ["games_year", "team_name", "gold", "silver", "bronze", "total_reported"]]))
+    negative = (medals[["gold", "silver", "bronze", "total_reported"]] < 0).any(axis=1)
+    checks.append(_check("no_negative_medal_counts", "no medal count is negative", int(negative.sum()),
+                         rows=medals.loc[negative, ["games_year", "team_name", "gold", "silver", "bronze"]]))
 
     # 3 one row per Games and team
-    dup = int(medals.duplicated(subset=["games_year", "team_name"]).sum())
-    checks.append(_check("unique_games_team", "each Games appears once per team", dup))
+    dup = medals.duplicated(subset=["games_year", "team_name"])
+    checks.append(_check("unique_games_team", "each Games appears once per team", int(dup.sum()),
+                         rows=medals.loc[dup, ["games_year", "team_name"]]))
 
     # 4-5 Games coverage and window
     n_games = medals["games_year"].nunique()
@@ -40,8 +45,9 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     checks.append(_check("all_summer_games_present", f"at least {expected} Summer Games present",
                          max(0, expected - n_games), f"{n_games} Games: {medals['games_year'].min()}-{medals['games_year'].max()}"))
     lo, hi = cfg["project"]["twist"]["games_window"]
-    outside = int((~medals["games_year"].between(lo, hi)).sum())
-    checks.append(_check("games_years_in_window", f"Games years within {lo}-{hi}", outside))
+    outside = ~medals["games_year"].between(lo, hi)
+    checks.append(_check("games_years_in_window", f"Games years within {lo}-{hi}", int(outside.sum()),
+                         rows=medals.loc[outside, ["games_year", "team_name"]]))
 
     # 6 UTC dates parse
     parsed = pd.to_datetime(medals["games_date_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True, errors="coerce")
@@ -51,8 +57,10 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     # 7-9 mapping
     map_dup = int(mapping.duplicated(subset=["team_name"]).sum())
     checks.append(_check("mapping_unique_per_team", "one mapping row per historical team name", map_dup))
-    unreviewed = int((~mapping["reviewed"].astype(bool)).sum())
-    checks.append(_check("mapping_reviewed", "every mapping decision is reviewed", unreviewed))
+    unreviewed = ~mapping["reviewed"].astype(bool)
+    columns = [c for c in ("team_name", "fuzzy_candidate", "fuzzy_score", "note") if c in mapping]
+    checks.append(_check("mapping_reviewed", "every mapping decision is reviewed", int(unreviewed.sum()),
+                         rows=mapping.loc[unreviewed, columns]))
     mapped = mapping[mapping["mapped_cca3"].notna()]
     missing_codes = int((~mapped["mapped_cca3"].isin(set(countries["cca3"]))).sum())
     checks.append(_check("mapped_codes_exist", "every mapped country code exists in the country dimension",
@@ -73,7 +81,8 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     else:
         bad_hash = int((~manifest["hash_ok"] | ~manifest["exists"]).sum())
         checks.append(_check("manifest_hashes_match", "raw files match MANIFEST.csv hashes", bad_hash,
-                             f"{len(manifest)} raw files re-hashed"))
+                             f"{len(manifest)} raw files re-hashed",
+                             manifest.loc[~manifest["hash_ok"] | ~manifest["exists"], ["file", "exists", "hash_ok"]]))
 
     # 13-15 row reconciliation (raw data rows = final + rejected)
     if manifest is not None:
@@ -109,7 +118,9 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     checks.append(_check("merge_right_keys_unique", "every merge's right key is unique (cardinality checked)",
                          bad_merge, f"{len(ctx['merge_stats'])} merges checked"))
 
-    report = pd.DataFrame(checks)
+    failing_rows = {c["check"]: c["rows"] for c in checks if c["rows"] is not None}
+    report = pd.DataFrame([{k: v for k, v in c.items() if k != "rows"} for c in checks])
+    report.attrs["failing_rows"] = failing_rows
     logger.info("validation: %s/%s checks passed", int(report['passed'].sum()), len(report))
     for _, row in report[~report["passed"]].iterrows():
         logger.warning("validation FAILED: %s (%s rows) %s", row["check"], row["failing_rows"], row["detail"])
