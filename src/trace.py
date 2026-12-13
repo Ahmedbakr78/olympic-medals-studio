@@ -7,8 +7,10 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import random
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -97,25 +99,36 @@ def trace(row: pd.Series, mapping: pd.DataFrame, indicators: pd.DataFrame,
     return "\n".join(out)
 
 
+def _count(text: str) -> int:
+    if not text.isdigit() or int(text) < 1:
+        raise argparse.ArgumentTypeError(f"expected a whole number of 1 or more, got {text!r}")
+    return int(text)
+
+
 def main(argv: list[str] | None = None) -> None:
+    if hasattr(sys.stdout, "reconfigure"):  # Arabic and symbols on a Windows console or pipe
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Trace final rows back to raw data")
     parser.add_argument("--games", type=int)
     parser.add_argument("--team")
-    parser.add_argument("--random", type=int, default=0)
+    parser.add_argument("--random", type=_count, default=0)
     parser.add_argument("--seed", type=int, help="seed for --random (default: a new seed each time, printed)")
     args = parser.parse_args(argv)
     cfg = load_config()
-    medals = read_table(ROOT / cfg["paths"]["final"] / "olympic_medals.csv")
-    mapping = read_table(ROOT / cfg["paths"]["final"] / "team_mapping.csv")
-    indicators = read_table(ROOT / cfg["paths"]["final"] / "indicators_country_year.csv")
-    manifest = pd.read_csv(ROOT / cfg["paths"]["raw"] / "MANIFEST.csv")
-    changelog = pd.read_csv(ROOT / cfg["paths"]["reports"] / "cleaning_changelog.csv")
+    try:
+        medals = read_table(ROOT / cfg["paths"]["final"] / "olympic_medals.csv")
+        mapping = read_table(ROOT / cfg["paths"]["final"] / "team_mapping.csv")
+        indicators = read_table(ROOT / cfg["paths"]["final"] / "indicators_country_year.csv")
+        manifest = pd.read_csv(ROOT / cfg["paths"]["raw"] / "MANIFEST.csv")
+        changelog = pd.read_csv(ROOT / cfg["paths"]["reports"] / "cleaning_changelog.csv")
+    except FileNotFoundError as error:
+        raise SystemExit(f"ERROR: {error.filename} is missing. Run ./run.sh (Windows: run.bat) first.")
 
     selected = medals.copy()
     if args.games:
         selected = selected[selected["games_year"] == args.games]
     if args.team:
-        selected = selected[selected["team_name"].str.contains(args.team, case=False, na=False)]
+        selected = selected[selected["team_name"].str.contains(args.team, case=False, na=False, regex=False)]
     if args.random:
         seed = args.seed if args.seed is not None else random.randrange(10**6)
         rng = random.Random(seed)
@@ -125,6 +138,16 @@ def main(argv: list[str] | None = None) -> None:
         selected = selected.head(5)
     else:
         selected = selected.head(1)
+
+    if not len(selected):
+        wanted = " ".join(str(part) for part in (args.games, args.team) if part)
+        message = f"ERROR: no medal row matches {wanted!r}."
+        close = difflib.get_close_matches(args.team or "", sorted(medals["team_name"].unique()), n=3)
+        if close:
+            message += f" Did you mean: {', '.join(close)}?"
+        if args.games and args.games not in set(medals["games_year"]):
+            message += f" There were no Summer Games in {args.games} in this dataset."
+        raise SystemExit(message)
 
     for _, row in selected.iterrows():
         print(trace(row, mapping, indicators, manifest, changelog))
