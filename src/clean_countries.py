@@ -30,9 +30,14 @@ def clean_countries(cfg: dict[str, Any], logger: logging.Logger) -> tuple[pd.Dat
         raise FileNotFoundError("country metadata snapshot missing - run the fetch stage first")
     with open(raw, "r", encoding="utf-8") as fh:
         payload = json.load(fh)
+    # keep only the fields listed in config.yaml (sources.countries.fields)
+    fields = [f.strip() for f in cfg["sources"]["countries"]["fields"].split(",")]
+    projected = [{key: record[key] for key in fields if key in record} for record in payload]
+    before, after = (len(json.dumps(data, ensure_ascii=False).encode()) for data in (payload, projected))
+    logger.info("countries field projection: %s fields, %s -> %s bytes", len(fields), f"{before:,}", f"{after:,}")
 
     rows = []
-    for record in payload:
+    for record in projected:
         name = record.get("name") or {}
         currencies = record.get("currencies") or {}
         cur_code = next(iter(currencies), "")

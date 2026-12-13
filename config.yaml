@@ -65,7 +65,7 @@ sources:
   # the upstream open dataset REST Countries was built from, same nested shape.
   countries:
     url: "https://raw.githubusercontent.com/mledoze/countries/master/countries.json"
-    fields: "name,cca2,cca3,ccn3,cioc,region,subregion,capital,currencies,flag,area,independent,unMember"
+    fields: "name,cca2,cca3,ccn3,cioc,region,subregion,capital,currencies,flag,area,independent,unMember,translations"
     dead_source_url: "https://restcountries.com/v3.1/all"
   worldbank:
     base_indicator_url: "https://api.worldbank.org/v2/en/indicator"

@@ -16,8 +16,8 @@ def fetch_countries(cfg: dict[str, Any], client: PoliteClient, logger: logging.L
 
     The course link was restcountries.com/v3.1; that API was retired mid-project
     and now demands a key. We use the equivalent upstream open dataset instead
-    (see reports/source_evaluation.md). Only the fields the project needs are
-    kept later, in clean_countries.py.
+    (see reports/source_evaluation.md). The fields listed in config.yaml are
+    projected later, in clean_countries.py.
     """
     path = raw_latest(cfg, SOURCE, "countries", "json")
     if path is None:
