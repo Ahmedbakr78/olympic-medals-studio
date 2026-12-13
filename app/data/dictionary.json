@@ -191,7 +191,7 @@
  {
   "dataset": "countries.csv",
   "column": "ccn3",
-  "dtype": "float64",
+  "dtype": "str",
   "description": "Dataset column - see README and reports",
   "source": "Derived"
  },
@@ -449,6 +449,13 @@
  },
  {
   "dataset": "efficiency_ranking.csv",
+  "column": "efficiency_comparable",
+  "dtype": "bool",
+  "description": "False when the row includes a successor or defunct team; no efficiency metric then",
+  "source": "Derived"
+ },
+ {
+  "dataset": "efficiency_ranking.csv",
   "column": "total_reported_sum",
   "dtype": "int64",
   "description": "Dataset column - see README and reports",
@@ -472,14 +479,14 @@
   "dataset": "efficiency_ranking.csv",
   "column": "medals_per_million",
   "dtype": "float64",
-  "description": "Total medals / (population / 1e6)",
+  "description": "Total medals / (population / 1e6); blank when not comparable",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "medals_per_billion_gdp",
   "dtype": "float64",
-  "description": "Total medals / (GDP / 1e9)",
+  "description": "Total medals / (GDP / 1e9); blank when not comparable",
   "source": "Derived"
  },
  {
@@ -591,7 +598,7 @@
   "dataset": "team_mapping.csv",
   "column": "fuzzy_decision",
   "dtype": "str",
-  "description": "accepted / not_needed / reviewed_unmapped / rejected_after_review / rejected_below_threshold",
+  "description": "accepted / not_needed / reviewed_unmapped / rejected_after_review / below_threshold_needs_review",
   "source": "Mapping"
  }
 ]

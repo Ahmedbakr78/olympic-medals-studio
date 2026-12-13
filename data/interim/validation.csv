@@ -12,7 +12,7 @@ country_codes_unique,ISO3 code is unique in the country dimension,True,0,
 indicators_unique_country_year,one indicator row per country-year,True,0,
 indicators_positive,population and GDP are positive when present,True,0,
 manifest_hashes_match,raw files match MANIFEST.csv hashes,True,0,35 raw files re-hashed
-medal_rows_reconcile,Wikipedia raw rows = kept + rejected,True,0,"raw=1461, kept=1431, rejected=30"
+medal_rows_reconcile,Wikipedia raw rows = kept + rejected,True,0,"raw <tr> rows=1461, pages without table=0, kept=1431, rejected=30"
 indicator_rows_reconcile,World Bank raw rows = kept + rejected,True,0,"raw=35112, kept=28644, rejected=6468"
 country_rows_reconcile,country raw rows = kept + rejected,True,0,"raw=250, kept=250, rejected=0"
 host_markers_removed,no host/footnote markers left in team names,True,0,30 host rows flagged

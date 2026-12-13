@@ -29,7 +29,8 @@ Scores are 1 (weak) to 5 (strong).
   nested `name` object, `cca2/cca3/ccn3` codes, region, subregion, capital, currencies and flag emoji.
 - **Defects:** nested name fields, no population for some records (we take population from the World Bank),
   Kosovo stored as `UNK` (normalised to `XKX`), and some territories that never compete at the Olympics.
-- Only the fields the project needs are projected after loading.
+- The replacement is one static file, so it cannot be asked for only some fields (the retired API could, with
+  `?fields=`). The fields listed in `config.yaml` (`sources.countries.fields`) are projected after loading.
 
 ## World Bank
 - **Reliability:** official, well maintained, free.

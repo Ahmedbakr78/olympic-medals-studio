@@ -203,7 +203,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Egypt,Egypt,False,16.0,2,1,2,5,5,0,EGY,Egypt,current,Egypt,Africa,Northern Africa,🇪🇬,,,True,rank_noc,wikipedia_1936_20261213.html
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Canada,Canada,False,17.0,1,3,5,9,9,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,,,True,rank_noc,wikipedia_1936_20261213.html
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Norway,Norway,False,18.0,1,3,2,6,6,0,NOR,Norway,current,Norway,Europe,Northern Europe,🇳🇴,,,True,rank_noc,wikipedia_1936_20261213.html
-1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Turkey,Turkey,False,19.0,1,0,1,2,2,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_noc,wikipedia_1936_20261213.html
+1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Turkey,Turkey,False,19.0,1,0,1,2,2,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_noc,wikipedia_1936_20261213.html
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,India,India,False,20.0,1,0,0,1,1,0,IND,India,current,India,Asia,Southern Asia,🇮🇳,,,True,rank_noc,wikipedia_1936_20261213.html
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,New Zealand,New Zealand,False,20.0,1,0,0,1,1,0,NZL,New Zealand,current,New Zealand,Oceania,Australia and New Zealand,🇳🇿,,,True,rank_noc,wikipedia_1936_20261213.html
 1936,1936 Summer Olympics,1936-07-01T00:00:00Z,Poland,Poland,False,22.0,0,4,5,9,9,0,POL,Poland,current,Poland,Europe,Central Europe,🇵🇱,,,True,rank_noc,wikipedia_1936_20261213.html
@@ -223,7 +223,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Finland,Finland,False,4.0,10,8,6,24,24,0,FIN,Finland,current,Finland,Europe,Northern Europe,🇫🇮,,,True,rank_nation,wikipedia_1948_20261213.html
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Hungary,Hungary,False,5.0,10,5,13,28,28,0,HUN,Hungary,current,Hungary,Europe,Central Europe,🇭🇺,,,True,rank_nation,wikipedia_1948_20261213.html
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Italy,Italy,False,6.0,9,12,10,31,31,0,ITA,Italy,current,Italy,Europe,Southern Europe,🇮🇹,,,True,rank_nation,wikipedia_1948_20261213.html
-1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Turkey,Turkey,False,7.0,6,4,2,12,12,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_nation,wikipedia_1948_20261213.html
+1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Turkey,Turkey,False,7.0,6,4,2,12,12,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_nation,wikipedia_1948_20261213.html
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Czechoslovakia,Czechoslovakia,False,8.0,6,2,3,11,11,0,,,defunct,,,,,,,False,rank_nation,wikipedia_1948_20261213.html
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Switzerland,Switzerland,False,9.0,5,12,6,23,23,0,CHE,Switzerland,current,Switzerland,Europe,Western Europe,🇨🇭,,,True,rank_nation,wikipedia_1948_20261213.html
 1948,1948 Summer Olympics,1948-07-01T00:00:00Z,Denmark,Denmark,False,10.0,5,8,9,22,22,0,DNK,Denmark,current,Denmark,Europe,Northern Europe,🇩🇰,,,True,rank_nation,wikipedia_1948_20261213.html
@@ -270,7 +270,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Jamaica,Jamaica,False,13.0,2,3,0,5,5,0,JAM,Jamaica,current,Jamaica,Americas,Caribbean,🇯🇲,,,True,rank_noc,wikipedia_1952_20261213.html
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Belgium,Belgium,False,14.0,2,2,0,4,4,0,BEL,Belgium,current,Belgium,Europe,Western Europe,🇧🇪,,,True,rank_noc,wikipedia_1952_20261213.html
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Denmark,Denmark,False,15.0,2,1,3,6,6,0,DNK,Denmark,current,Denmark,Europe,Northern Europe,🇩🇰,,,True,rank_noc,wikipedia_1952_20261213.html
-1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Turkey,Turkey,False,16.0,2,0,1,3,3,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_noc,wikipedia_1952_20261213.html
+1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Turkey,Turkey,False,16.0,2,0,1,3,3,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_noc,wikipedia_1952_20261213.html
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Japan,Japan,False,17.0,1,6,2,9,9,0,JPN,Japan,current,Japan,Asia,Eastern Asia,🇯🇵,,,True,rank_noc,wikipedia_1952_20261213.html
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Great Britain,Great Britain,False,18.0,1,2,8,11,11,0,GBR,United Kingdom,renamed,United Kingdom,Europe,Northern Europe,🇬🇧,,,True,rank_noc,wikipedia_1952_20261213.html
 1952,1952 Summer Olympics,1952-07-01T00:00:00Z,Argentina,Argentina,False,19.0,1,2,2,5,5,0,ARG,Argentina,current,Argentina,Americas,South America,🇦🇷,,,True,rank_noc,wikipedia_1952_20261213.html
@@ -309,7 +309,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Romania,Romania,False,9.0,5,3,5,13,13,0,ROU,Romania,current,Romania,Europe,Southeast Europe,🇷🇴,,,True,rank_nation,wikipedia_1956_20261213.html
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Japan,Japan,False,10.0,4,10,5,19,19,0,JPN,Japan,current,Japan,Asia,Eastern Asia,🇯🇵,,,True,rank_nation,wikipedia_1956_20261213.html
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,France,France,False,11.0,4,4,6,14,14,0,FRA,France,current,France,Europe,Western Europe,🇫🇷,,,True,rank_nation,wikipedia_1956_20261213.html
-1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Turkey,Turkey,False,12.0,3,2,2,7,7,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_nation,wikipedia_1956_20261213.html
+1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Turkey,Turkey,False,12.0,3,2,2,7,7,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,,,True,rank_nation,wikipedia_1956_20261213.html
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Finland,Finland,False,13.0,3,1,11,15,15,0,FIN,Finland,current,Finland,Europe,Northern Europe,🇫🇮,,,True,rank_nation,wikipedia_1956_20261213.html
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Iran,Iran,False,14.0,2,2,1,5,5,0,IRN,Iran,current,Iran,Asia,Southern Asia,🇮🇷,,,True,rank_nation,wikipedia_1956_20261213.html
 1956,1956 Summer Olympics,1956-07-01T00:00:00Z,Canada,Canada,False,15.0,2,1,3,6,6,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,,,True,rank_nation,wikipedia_1956_20261213.html
@@ -341,7 +341,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Italy*,Italy,True,3.0,13,10,13,36,36,0,ITA,Italy,current,Italy,Europe,Southern Europe,🇮🇹,50199700.0,42012422612.3955,True,rank_noc,wikipedia_1960_20261213.html
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,United Team of Germany,United Team of Germany,False,4.0,12,19,11,42,42,0,DEU,Germany,successor,Germany,Europe,Western Europe,🇩🇪,72814900.0,84619845881.2608,True,rank_noc,wikipedia_1960_20261213.html
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Australia,Australia,False,5.0,8,8,6,22,22,0,AUS,Australia,current,Australia,Oceania,Australia and New Zealand,🇦🇺,10276477.0,18635682981.7093,True,rank_noc,wikipedia_1960_20261213.html
-1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Turkey,Turkey,False,6.0,7,2,0,9,9,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,28329898.0,7566666666.66667,True,rank_noc,wikipedia_1960_20261213.html
+1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Turkey,Turkey,False,6.0,7,2,0,9,9,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,28329898.0,7566666666.66667,True,rank_noc,wikipedia_1960_20261213.html
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Hungary,Hungary,False,7.0,6,8,7,21,21,0,HUN,Hungary,current,Hungary,Europe,Central Europe,🇭🇺,9983512.0,,True,rank_noc,wikipedia_1960_20261213.html
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Japan,Japan,False,8.0,4,7,7,18,18,0,JPN,Japan,current,Japan,Asia,Eastern Asia,🇯🇵,93216000.0,48417804544.9319,True,rank_noc,wikipedia_1960_20261213.html
 1960,1960 Summer Olympics,1960-07-01T00:00:00Z,Poland,Poland,False,9.0,4,6,11,21,21,0,POL,Poland,current,Poland,Europe,Central Europe,🇵🇱,29637450.0,,True,rank_noc,wikipedia_1960_20261213.html
@@ -395,7 +395,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,New Zealand,New Zealand,False,12.0,3,0,2,5,5,0,NZL,New Zealand,current,New Zealand,Oceania,Australia and New Zealand,🇳🇿,2585400.0,7340766415.01868,True,rank_noc,wikipedia_1964_20261213.html
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Romania,Romania,False,14.0,2,4,6,12,12,0,ROU,Romania,current,Romania,Europe,Southeast Europe,🇷🇴,18919126.0,,True,rank_noc,wikipedia_1964_20261213.html
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Netherlands,Netherlands,False,15.0,2,4,4,10,10,0,NLD,Netherlands,current,Netherlands,Europe,Western Europe,🇳🇱,12127120.0,20232048552.8327,True,rank_noc,wikipedia_1964_20261213.html
-1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Turkey,Turkey,False,16.0,2,3,1,6,6,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,31543072.0,11177777777.7778,True,rank_noc,wikipedia_1964_20261213.html
+1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Turkey,Turkey,False,16.0,2,3,1,6,6,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,31543072.0,11177777777.7778,True,rank_noc,wikipedia_1964_20261213.html
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Sweden,Sweden,False,17.0,2,2,4,8,8,0,SWE,Sweden,current,Sweden,Europe,Northern Europe,🇸🇪,7661354.0,22685490195.3119,True,rank_noc,wikipedia_1964_20261213.html
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Denmark,Denmark,False,18.0,2,1,3,6,6,0,DNK,Denmark,current,Denmark,Europe,Northern Europe,🇩🇰,4722072.0,9677401337.17309,True,rank_noc,wikipedia_1964_20261213.html
 1964,1964 Summer Olympics,1964-07-01T00:00:00Z,Yugoslavia,Yugoslavia,False,19.0,2,1,2,5,5,0,,,defunct,,,,,,,False,rank_noc,wikipedia_1964_20261213.html
@@ -441,7 +441,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Bulgaria,Bulgaria,False,18.0,2,4,3,9,9,0,BGR,Bulgaria,current,Bulgaria,Europe,Southeast Europe,🇧🇬,8369603.0,,True,rank_nation,wikipedia_1968_20261213.html
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Iran,Iran,False,19.0,2,1,2,5,5,0,IRN,Iran,current,Iran,Asia,Southern Asia,🇮🇷,27437391.0,8623172959.89803,True,rank_nation,wikipedia_1968_20261213.html
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Sweden,Sweden,False,20.0,2,1,1,4,4,0,SWE,Sweden,current,Sweden,Europe,Northern Europe,🇸🇪,7912273.0,31277871668.8452,True,rank_nation,wikipedia_1968_20261213.html
-1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Turkey,Turkey,False,21.0,2,0,0,2,2,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,34921684.0,17500000000.0,True,rank_nation,wikipedia_1968_20261213.html
+1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Turkey,Turkey,False,21.0,2,0,0,2,2,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,34921684.0,17500000000.0,True,rank_nation,wikipedia_1968_20261213.html
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Denmark,Denmark,False,22.0,1,4,3,8,8,0,DNK,Denmark,current,Denmark,Europe,Northern Europe,🇩🇰,4864883.0,13505574133.3333,True,rank_nation,wikipedia_1968_20261213.html
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Canada,Canada,False,23.0,1,3,1,5,5,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,20744000.0,72048833006.1602,True,rank_nation,wikipedia_1968_20261213.html
 1968,1968 Summer Olympics,1968-07-01T00:00:00Z,Finland,Finland,False,24.0,1,2,1,4,4,0,FIN,Finland,current,Finland,Europe,Northern Europe,🇫🇮,4626469.0,8916565040.54632,True,rank_nation,wikipedia_1968_20261213.html
@@ -504,7 +504,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Pakistan,Pakistan,False,33.0,0,1,0,1,1,0,PAK,Pakistan,current,Pakistan,Asia,Southern Asia,🇵🇰,63583194.0,9415016359.56604,True,rank_noc,wikipedia_1972_20261213.html
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,South Korea,South Korea,False,33.0,0,1,0,1,1,0,KOR,South Korea,renamed,South Korea,Asia,Eastern Asia,🇰🇷,33505406.0,10990490569.7259,True,rank_noc,wikipedia_1972_20261213.html
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Tunisia,Tunisia,False,33.0,0,1,0,1,1,0,TUN,Tunisia,current,Tunisia,Africa,Northern Africa,🇹🇳,5396557.0,2237556148.51085,True,rank_noc,wikipedia_1972_20261213.html
-1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Turkey,Turkey,False,33.0,0,1,0,1,1,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,38430221.0,20650000000.0,True,rank_noc,wikipedia_1972_20261213.html
+1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Turkey,Turkey,False,33.0,0,1,0,1,1,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,38430221.0,20650000000.0,True,rank_noc,wikipedia_1972_20261213.html
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Brazil,Brazil,False,41.0,0,0,2,2,2,0,BRA,Brazil,current,Brazil,Americas,South America,🇧🇷,100146797.0,58434858374.8696,True,rank_noc,wikipedia_1972_20261213.html
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Ethiopia,Ethiopia,False,41.0,0,0,2,2,2,0,ETH,Ethiopia,current,Ethiopia,Africa,Eastern Africa,🇪🇹,29374608.0,3520252938.26087,True,rank_noc,wikipedia_1972_20261213.html
 1972,1972 Summer Olympics,1972-07-01T00:00:00Z,Ghana,Ghana,False,43.0,0,0,1,1,1,0,GHA,Ghana,current,Ghana,Africa,Western Africa,🇬🇭,9438187.0,2112293279.98507,True,rank_noc,wikipedia_1972_20261213.html
@@ -629,7 +629,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Peru,Peru,False,33.0,0,1,0,1,1,0,PER,Peru,current,Peru,Americas,South America,🇵🇪,19174716.0,17600400384.5073,True,rank_noc,wikipedia_1984_20261213.html
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Syria,Syria,False,33.0,0,1,0,1,1,0,SYR,Syria,current,Syria,Asia,Western Asia,🇸🇾,10258398.0,17503078174.0039,True,rank_noc,wikipedia_1984_20261213.html
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Thailand,Thailand,False,33.0,0,1,0,1,1,0,THA,Thailand,current,Thailand,Asia,South-Eastern Asia,🇹🇭,49351708.0,41797647775.6238,True,rank_noc,wikipedia_1984_20261213.html
-1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Turkey,Turkey,False,40.0,0,0,3,3,3,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,49574069.0,59937602179.8365,True,rank_noc,wikipedia_1984_20261213.html
+1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Turkey,Turkey,False,40.0,0,0,3,3,3,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,49574069.0,59937602179.8365,True,rank_noc,wikipedia_1984_20261213.html
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Venezuela,Venezuela,False,40.0,0,0,3,3,3,0,VEN,Venezuela,current,Venezuela,Americas,South America,🇻🇪,17008841.0,59867743467.9335,True,rank_noc,wikipedia_1984_20261213.html
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Algeria,Algeria,False,42.0,0,0,2,2,2,0,DZA,Algeria,current,Algeria,Africa,Northern Africa,🇩🇿,21271969.0,53698548293.0745,True,rank_noc,wikipedia_1984_20261213.html
 1984,1984 Summer Olympics,1984-07-01T00:00:00Z,Cameroon,Cameroon,False,43.0,0,0,1,1,1,0,CMR,Cameroon,current,Cameroon,Africa,Middle Africa,🇨🇲,9475078.0,7311938026.36713,True,rank_noc,wikipedia_1984_20261213.html
@@ -663,7 +663,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Brazil,Brazil,False,24.0,1,2,3,6,6,0,BRA,Brazil,current,Brazil,Americas,South America,🇧🇷,143826357.0,307881930752.268,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Finland,Finland,False,25.0,1,1,2,4,4,0,FIN,Finland,current,Finland,Europe,Northern Europe,🇫🇮,4946481.0,109039090262.971,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Spain,Spain,False,25.0,1,1,2,4,4,0,ESP,Spain,current,Spain,Europe,Southern Europe,🇪🇸,38766939.0,375891716897.586,True,rank_noc,wikipedia_1988_20261213.html
-1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Turkey,Turkey,False,27.0,1,1,0,2,2,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,53909626.0,90875175808.7201,True,rank_noc,wikipedia_1988_20261213.html
+1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Turkey,Turkey,False,27.0,1,1,0,2,2,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,53909626.0,90875175808.7201,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Morocco,Morocco,False,28.0,1,0,2,3,3,0,MAR,Morocco,current,Morocco,Africa,Northern Africa,🇲🇦,23500524.0,25705296183.5037,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Austria,Austria,False,29.0,1,0,0,1,1,0,AUT,Austria,current,Austria,Europe,Central Europe,🇦🇹,7585317.0,132817124707.456,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Portugal,Portugal,False,29.0,1,0,0,1,1,0,PRT,Portugal,current,Portugal,Europe,Southern Europe,🇵🇹,10019610.0,56347250696.3788,True,rank_noc,wikipedia_1988_20261213.html
@@ -679,7 +679,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Netherlands Antilles,Netherlands Antilles,False,36.0,0,1,0,1,1,0,,,defunct,,,,,,,False,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Peru,Peru,False,36.0,0,1,0,1,1,0,PER,Peru,current,Peru,Americas,South America,🇵🇪,21054702.0,15439408447.2,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Senegal,Senegal,False,36.0,0,1,0,1,1,0,SEN,Senegal,current,Senegal,Africa,Western Africa,🇸🇳,7289618.0,6418419388.63499,True,rank_noc,wikipedia_1988_20261213.html
-1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Virgin Islands,Virgin Islands,False,36.0,0,1,0,1,1,0,VGB,British Virgin Islands,current,British Virgin Islands,Americas,Caribbean,🇻🇬,14680.0,,True,rank_noc,wikipedia_1988_20261213.html
+1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Virgin Islands,Virgin Islands,False,36.0,0,1,0,1,1,0,VIR,United States Virgin Islands,renamed,United States Virgin Islands,Americas,Caribbean,🇻🇮,100952.0,,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Belgium,Belgium,False,44.0,0,0,2,2,2,0,BEL,Belgium,current,Belgium,Europe,Western Europe,🇧🇪,9901664.0,162299103675.261,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Mexico,Mexico,False,44.0,0,0,2,2,2,0,MEX,Mexico,current,Mexico,Americas,North America,🇲🇽,79695531.0,181611150496.787,True,rank_noc,wikipedia_1988_20261213.html
 1988,1988 Summer Olympics,1988-07-01T00:00:00Z,Colombia,Colombia,False,46.0,0,0,1,1,1,0,COL,Colombia,current,Colombia,Americas,South America,🇨🇴,31130524.0,39212550050.4223,True,rank_noc,wikipedia_1988_20261213.html
@@ -711,7 +711,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Netherlands,Netherlands,False,20.0,2,6,7,15,15,0,NLD,Netherlands,current,Netherlands,Europe,Western Europe,🇳🇱,15184166.0,363497050125.313,True,rank_noc,wikipedia_1992_20261213.html
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Kenya,Kenya,False,21.0,2,4,2,8,8,0,KEN,Kenya,current,Kenya,Africa,Eastern Africa,🇰🇪,24382460.0,8209120763.04955,True,rank_noc,wikipedia_1992_20261213.html
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Norway,Norway,False,22.0,2,4,1,7,7,0,NOR,Norway,current,Norway,Europe,Northern Europe,🇳🇴,4286401.0,129998873602.06,True,rank_noc,wikipedia_1992_20261213.html
-1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Turkey,Turkey,False,23.0,2,2,2,6,6,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,57990118.0,159104772991.851,True,rank_noc,wikipedia_1992_20261213.html
+1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Turkey,Turkey,False,23.0,2,2,2,6,6,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,57990118.0,159104772991.851,True,rank_noc,wikipedia_1992_20261213.html
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Indonesia,Indonesia,False,24.0,2,2,1,5,5,0,IDN,Indonesia,current,Indonesia,Asia,South-Eastern Asia,🇮🇩,190043744.0,128026966579.964,True,rank_noc,wikipedia_1992_20261213.html
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Brazil,Brazil,False,25.0,2,1,0,3,3,0,BRA,Brazil,current,Brazil,Americas,South America,🇧🇷,154275079.0,328191909882.232,True,rank_noc,wikipedia_1992_20261213.html
 1992,1992 Summer Olympics,1992-07-01T00:00:00Z,Greece,Greece,False,26.0,2,0,0,2,2,0,GRC,Greece,current,Greece,Europe,Southern Europe,🇬🇷,10399061.0,114608178405.434,True,rank_noc,wikipedia_1992_20261213.html
@@ -772,7 +772,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Czech Republic,Czech Republic,False,17.0,4,3,4,11,11,0,CZE,Czechia,current,Czechia,Europe,Central Europe,🇨🇿,10315241.0,67804105329.8557,True,rank_noc,wikipedia_1996_20261213.html
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Switzerland,Switzerland,False,18.0,4,3,0,7,7,0,CHE,Switzerland,current,Switzerland,Europe,Western Europe,🇨🇭,7071850.0,345373647249.191,True,rank_noc,wikipedia_1996_20261213.html
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Denmark,Denmark,False,19.0,4,1,1,6,6,0,DNK,Denmark,current,Denmark,Europe,Northern Europe,🇩🇰,5263074.0,187481157845.724,True,rank_noc,wikipedia_1996_20261213.html
-1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Turkey,Turkey,False,19.0,4,1,1,6,6,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,61951134.0,250366965174.129,True,rank_noc,wikipedia_1996_20261213.html
+1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Turkey,Turkey,False,19.0,4,1,1,6,6,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,61951134.0,250366965174.129,True,rank_noc,wikipedia_1996_20261213.html
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Canada,Canada,False,21.0,3,11,8,22,22,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,29610218.0,630607994132.747,True,rank_noc,wikipedia_1996_20261213.html
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Bulgaria,Bulgaria,False,22.0,3,7,5,15,15,0,BGR,Bulgaria,current,Bulgaria,Europe,Southeast Europe,🇧🇬,8362826.0,12295588923.8007,True,rank_noc,wikipedia_1996_20261213.html
 1996,1996 Summer Olympics,1996-07-01T00:00:00Z,Japan,Japan,False,23.0,3,6,5,14,14,0,JPN,Japan,current,Japan,Asia,Eastern Asia,🇯🇵,125757000.0,5021441618840.38,True,rank_noc,wikipedia_1996_20261213.html
@@ -857,7 +857,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Belarus,Belarus,False,23.0,3,3,11,17,17,0,BLR,Belarus,current,Belarus,Europe,Eastern Europe,🇧🇾,9979610.0,12736856827.9847,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Canada,Canada,False,24.0,3,3,8,14,14,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,30685730.0,744773415931.587,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Spain,Spain,False,25.0,3,3,5,11,11,0,ESP,Spain,current,Spain,Europe,Southern Europe,🇪🇸,40567864.0,598102854756.08,True,rank_noc,wikipedia_2000_20261213.html
-2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Turkey‡,Turkey,False,26.0,3,0,2,5,5,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,65425961.0,274748463178.502,True,rank_noc,wikipedia_2000_20261213.html
+2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Turkey‡,Turkey,False,26.0,3,0,2,5,5,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,65425961.0,274748463178.502,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Iran,Iran,False,27.0,3,0,1,4,4,0,IRN,Iran,current,Iran,Asia,Southern Asia,🇮🇷,66418659.0,109591707802.216,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Czech Republic,Czech Republic,False,28.0,2,3,3,8,8,0,CZE,Czechia,current,Czechia,Europe,Central Europe,🇨🇿,10255063.0,62175642238.0847,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Kenya,Kenya,False,29.0,2,3,2,7,7,0,KEN,Kenya,current,Kenya,Africa,Eastern Africa,🇰🇪,30642890.0,12705350097.8044,True,rank_noc,wikipedia_2000_20261213.html
@@ -910,7 +910,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Israel,Israel,False,71.0,0,0,1,1,1,0,ISR,Israel,current,Israel,Asia,Western Asia,🇮🇱,6289000.0,136409902631.643,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Kuwait,Kuwait,False,71.0,0,0,1,1,1,0,KWT,Kuwait,current,Kuwait,Asia,Western Asia,🇰🇼,1954709.0,37718743480.0751,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Kyrgyzstan,Kyrgyzstan,False,71.0,0,0,1,1,1,0,KGZ,Kyrgyzstan,current,Kyrgyzstan,Asia,Central Asia,🇰🇬,4898362.0,1369688498.06778,True,rank_noc,wikipedia_2000_20261213.html
-2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Macedonia,Macedonia,False,71.0,0,0,1,1,1,0,MKD,North Macedonia,renamed,North Macedonia,Europe,Southeast Europe,🇲🇰,2026350.0,3772859034.20508,True,rank_noc,wikipedia_2000_20261213.html
+2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Macedonia,Macedonia,False,71.0,0,0,1,1,1,0,MKD,North Macedonia,current,North Macedonia,Europe,Southeast Europe,🇲🇰,2026350.0,3772859034.20508,True,rank_noc,wikipedia_2000_20261213.html
 2000,2000 Summer Olympics,2000-07-01T00:00:00Z,Qatar,Qatar,False,71.0,0,0,1,1,1,0,QAT,Qatar,current,Qatar,Asia,Western Asia,🇶🇦,644989.0,17759890109.8901,True,rank_noc,wikipedia_2000_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,United States‡,United States,False,1.0,36,39,26,101,101,0,USA,United States,current,United States,Americas,North America,🇺🇸,292805298.0,12217196000000.0,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,China,China,False,2.0,32,17,14,63,63,0,CHN,China,current,China,Asia,Eastern Asia,🇨🇳,1296075000.0,1984196551300.44,True,rank_noc,wikipedia_2004_20261213.html
@@ -933,7 +933,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Sweden,Sweden,False,19.0,4,2,1,7,7,0,SWE,Sweden,current,Sweden,Europe,Northern Europe,🇸🇪,8993531.0,384545442175.019,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Spain‡,Spain,False,20.0,3,11,6,20,20,0,ESP,Spain,current,Spain,Europe,Southern Europe,🇪🇸,42921895.0,1069829382514.67,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Canada,Canada,False,21.0,3,6,3,12,12,0,CAN,Canada,current,Canada,Americas,North America,🇨🇦,31938807.0,1026691006917.76,True,rank_noc,wikipedia_2004_20261213.html
-2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Turkey‡,Turkey,False,22.0,3,3,4,10,10,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,68592617.0,410156784495.948,True,rank_noc,wikipedia_2004_20261213.html
+2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Turkey‡,Turkey,False,22.0,3,3,4,10,10,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,68592617.0,410156784495.948,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Poland,Poland,False,23.0,3,2,5,10,10,0,POL,Poland,current,Poland,Europe,Central Europe,🇵🇱,38182222.0,256268656145.134,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,New Zealand,New Zealand,False,24.0,3,2,0,5,5,0,NZL,New Zealand,current,New Zealand,Oceania,Australia and New Zealand,🇳🇿,4087500.0,103905210084.034,True,rank_noc,wikipedia_2004_20261213.html
 2004,2004 Summer Olympics,2004-07-01T00:00:00Z,Thailand,Thailand,False,25.0,3,1,4,8,8,0,THA,Thailand,current,Thailand,Asia,South-Eastern Asia,🇹🇭,65452047.0,172895685154.658,True,rank_noc,wikipedia_2004_20261213.html
@@ -1028,7 +1028,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Azerbaijan‡,Azerbaijan,False,40.0,1,1,4,6,6,0,AZE,Azerbaijan,current,Azerbaijan,Asia,Western Asia,🇦🇿,8763400.0,48851293785.4483,True,rank_noc,wikipedia_2008_20261213.html
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Indonesia‡,Indonesia,False,40.0,1,1,4,6,6,0,IDN,Indonesia,current,Indonesia,Asia,South-Eastern Asia,🇮🇩,240157903.0,510228634992.258,True,rank_noc,wikipedia_2008_20261213.html
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Bulgaria,Bulgaria,False,42.0,1,1,3,5,5,0,BGR,Bulgaria,current,Bulgaria,Europe,Southeast Europe,🇧🇬,7492561.0,54483464293.1671,True,rank_noc,wikipedia_2008_20261213.html
-2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Turkey‡,Turkey,False,42.0,1,1,3,5,5,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,71051678.0,775415944332.866,True,rank_noc,wikipedia_2008_20261213.html
+2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Turkey‡,Turkey,False,42.0,1,1,3,5,5,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,71051678.0,775415944332.866,True,rank_noc,wikipedia_2008_20261213.html
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Chinese Taipei‡,Chinese Taipei,False,44.0,1,1,2,4,4,0,TWN,Taiwan,renamed,Taiwan,Asia,Eastern Asia,🇹🇼,,,True,rank_noc,wikipedia_2008_20261213.html
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Finland,Finland,False,44.0,1,1,2,4,4,0,FIN,Finland,current,Finland,Europe,Northern Europe,🇫🇮,5313399.0,285698662071.094,True,rank_noc,wikipedia_2008_20261213.html
 2008,2008 Summer Olympics,2008-07-01T00:00:00Z,Latvia,Latvia,False,46.0,1,1,1,3,3,0,LVA,Latvia,current,Latvia,Europe,Northern Europe,🇱🇻,2177322.0,34135200994.0067,True,rank_noc,wikipedia_2008_20261213.html
@@ -1118,7 +1118,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Serbia,Serbia,False,42.0,1,1,2,4,4,0,SRB,Serbia,current,Serbia,Europe,Southeast Europe,🇷🇸,7201497.0,45103269969.4112,True,rank_noc,wikipedia_2012_20261213.html
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Slovenia,Slovenia,False,42.0,1,1,2,4,4,0,SVN,Slovenia,current,Slovenia,Europe,Central Europe,🇸🇮,2057159.0,46167053954.3367,True,rank_noc,wikipedia_2012_20261213.html
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Trinidad and Tobago‡,Trinidad and Tobago,False,42.0,1,1,2,4,4,0,TTO,Trinidad and Tobago,current,Trinidad and Tobago,Americas,Caribbean,🇹🇹,1335194.0,27147349937.4689,True,rank_noc,wikipedia_2012_20261213.html
-2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Turkey‡,Turkey,False,46.0,1,1,1,3,3,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,75175827.0,885327622479.052,True,rank_noc,wikipedia_2012_20261213.html
+2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Turkey‡,Turkey,False,46.0,1,1,1,3,3,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,75175827.0,885327622479.052,True,rank_noc,wikipedia_2012_20261213.html
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Dominican Republic,Dominican Republic,False,47.0,1,1,0,2,2,0,DOM,Dominican Republic,current,Dominican Republic,Americas,Caribbean,🇩🇴,10070411.0,60561635555.6383,True,rank_noc,wikipedia_2012_20261213.html
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Chinese Taipei‡,Chinese Taipei,False,48.0,1,0,1,2,2,0,TWN,Taiwan,renamed,Taiwan,Asia,Eastern Asia,🇹🇼,,,True,rank_noc,wikipedia_2012_20261213.html
 2012,2012 Summer Olympics,2012-07-01T00:00:00Z,Latvia,Latvia,False,48.0,1,0,1,2,2,0,LVA,Latvia,current,Latvia,Europe,Northern Europe,🇱🇻,2034319.0,27116149948.6683,True,rank_noc,wikipedia_2012_20261213.html
@@ -1199,7 +1199,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Georgia,Georgia,False,38.0,2,1,4,7,7,0,GEO,Georgia,current,Georgia,Asia,Western Asia,🇬🇪,3727505.0,15444548901.9637,True,rank_noc,wikipedia_2016_20261213.html
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Azerbaijan,Azerbaijan,False,39.0,1,7,10,18,18,0,AZE,Azerbaijan,current,Azerbaijan,Asia,Western Asia,🇦🇿,9757812.0,37866996882.9157,True,rank_noc,wikipedia_2016_20261213.html
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Belarus,Belarus,False,40.0,1,4,4,9,9,0,BLR,Belarus,current,Belarus,Europe,Eastern Europe,🇧🇾,9469379.0,47723545321.259,True,rank_noc,wikipedia_2016_20261213.html
-2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Turkey,Turkey,False,41.0,1,3,4,8,8,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,79277962.0,870818016909.84,True,rank_noc,wikipedia_2016_20261213.html
+2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Turkey,Turkey,False,41.0,1,3,4,8,8,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,79277962.0,870818016909.84,True,rank_noc,wikipedia_2016_20261213.html
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Armenia,Armenia,False,42.0,1,3,0,4,4,0,ARM,Armenia,current,Armenia,Asia,Western Asia,🇦🇲,2992300.0,10546136235.5219,True,rank_noc,wikipedia_2016_20261213.html
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Czech Republic,Czech Republic,False,43.0,1,2,7,10,10,0,CZE,Czechia,current,Czechia,Europe,Central Europe,🇨🇿,10566332.0,198160659303.939,True,rank_noc,wikipedia_2016_20261213.html
 2016,2016 Summer Olympics,2016-07-01T00:00:00Z,Ethiopia,Ethiopia,False,44.0,1,2,5,8,8,0,ETH,Ethiopia,current,Ethiopia,Africa,Eastern Africa,🇪🇹,106718162.0,68475871209.607,True,rank_noc,wikipedia_2016_20261213.html
@@ -1279,7 +1279,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Uzbekistan,Uzbekistan,False,32.0,3,0,2,5,5,0,UZB,Uzbekistan,current,Uzbekistan,Asia,Central Asia,🇺🇿,33586372.0,70127127133.2164,True,rank_noc,wikipedia_2020_20261213.html
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Georgia,Georgia,False,33.0,2,5,1,8,8,0,GEO,Georgia,current,Georgia,Asia,Western Asia,🇬🇪,3722716.0,16010869215.68,True,rank_noc,wikipedia_2020_20261213.html
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Chinese Taipei,Chinese Taipei,False,34.0,2,4,6,12,12,0,TWN,Taiwan,renamed,Taiwan,Asia,Eastern Asia,🇹🇼,,,True,rank_noc,wikipedia_2020_20261213.html
-2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Turkey,Turkey,False,35.0,2,2,9,13,13,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,83384680.0,733628247119.077,True,rank_noc,wikipedia_2020_20261213.html
+2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Turkey,Turkey,False,35.0,2,2,9,13,13,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,83384680.0,733628247119.077,True,rank_noc,wikipedia_2020_20261213.html
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Greece,Greece,False,36.0,2,1,1,4,4,0,GRC,Greece,current,Greece,Europe,Southern Europe,🇬🇷,10698599.0,191362985554.861,True,rank_noc,wikipedia_2020_20261213.html
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Uganda,Uganda,False,36.0,2,1,1,4,4,0,UGA,Uganda,current,Uganda,Africa,Eastern Africa,🇺🇬,44457152.0,37600368241.6657,True,rank_noc,wikipedia_2020_20261213.html
 2020,2020 Summer Olympics,2020-07-01T00:00:00Z,Ecuador,Ecuador,False,38.0,2,1,0,3,3,0,ECU,Ecuador,current,Ecuador,Americas,South America,🇪🇨,17546065.0,95865473000.0,True,rank_noc,wikipedia_2020_20261213.html
@@ -1401,7 +1401,7 @@ games_year,games_label,games_date_utc,team_raw,team_name,host_marker,rank_offici
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Morocco,Morocco,False,60.0,1,0,1,2,2,0,MAR,Morocco,current,Morocco,Africa,Northern Africa,🇲🇦,38081173.0,160610994054.734,True,rank_noc,wikipedia_2024_20261213.html
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Dominica,Dominica,False,62.0,1,0,0,1,1,0,DMA,Dominica,current,Dominica,Americas,Caribbean,🇩🇲,66205.0,688881481.481481,True,rank_noc,wikipedia_2024_20261213.html
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Pakistan,Pakistan,False,62.0,1,0,0,1,1,0,PAK,Pakistan,current,Pakistan,Asia,Southern Asia,🇵🇰,251269164.0,371747087751.306,True,rank_noc,wikipedia_2024_20261213.html
-2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Turkey,Turkey,False,64.0,0,3,5,8,8,0,TUR,Türkiye,renamed,Türkiye,Asia,Western Asia,🇹🇷,85518661.0,1359123768774.12,True,rank_noc,wikipedia_2024_20261213.html
+2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Turkey,Turkey,False,64.0,0,3,5,8,8,0,TUR,Türkiye,current,Türkiye,Asia,Western Asia,🇹🇷,85518661.0,1359123768774.12,True,rank_noc,wikipedia_2024_20261213.html
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Mexico,Mexico,False,65.0,0,3,2,5,5,0,MEX,Mexico,current,Mexico,Americas,North America,🇲🇽,130861007.0,1830489311088.89,True,rank_noc,wikipedia_2024_20261213.html
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Armenia,Armenia,False,66.0,0,3,1,4,4,0,ARM,Armenia,current,Armenia,Asia,Western Asia,🇦🇲,3033500.0,25955275380.0321,True,rank_noc,wikipedia_2024_20261213.html
 2024,2024 Summer Olympics,2024-07-01T00:00:00Z,Colombia,Colombia,False,66.0,0,3,1,4,4,0,COL,Colombia,current,Colombia,Americas,South America,🇨🇴,52886363.0,420504033143.211,True,rank_noc,wikipedia_2024_20261213.html

@@ -11,14 +11,14 @@
   "description": "no medal count is negative",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "unique_games_team",
   "description": "each Games appears once per team",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "all_summer_games_present",
@@ -32,7 +32,7 @@
   "description": "Games years within 1896-2024",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "games_dates_valid_utc",
@@ -46,14 +46,14 @@
   "description": "one mapping row per historical team name",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "mapping_reviewed",
   "description": "every mapping decision is reviewed",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "mapped_codes_exist",
@@ -67,21 +67,21 @@
   "description": "ISO3 code is unique in the country dimension",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "indicators_unique_country_year",
   "description": "one indicator row per country-year",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "indicators_positive",
   "description": "population and GDP are positive when present",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "manifest_hashes_match",
@@ -95,7 +95,7 @@
   "description": "Wikipedia raw rows = kept + rejected",
   "passed": true,
   "failing_rows": 0,
-  "detail": "raw=1461, kept=1431, rejected=30"
+  "detail": "raw <tr> rows=1461, pages without table=0, kept=1431, rejected=30"
  },
  {
   "check": "indicator_rows_reconcile",
@@ -123,7 +123,7 @@
   "description": "required medal fields are never null",
   "passed": true,
   "failing_rows": 0,
-  "detail": null
+  "detail": ""
  },
  {
   "check": "merge_right_keys_unique",

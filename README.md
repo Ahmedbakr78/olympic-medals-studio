@@ -129,10 +129,9 @@ Raw rows reconcile with final plus rejected rows: **1,461 = 1,431 + 30** for Wik
    metrics; medal rows without population/GDP are kept. Pre-1960 Games have no indicators.
 6. **Aggregates removed:** World Bank regional totals are identified through the country API and moved to
    rejected (not filtered away).
-7. **No fuzzy guesswork in the final mapping:** fuzzy matching exists with an 88% threshold, and a best
-   candidate is logged for every one of the 166 historical names. No fuzzy match was accepted;
-   the one candidate above the threshold (Australasia → Australia, 90%) was reviewed and overruled because the
-   team also represents New Zealand.
+7. **Fuzzy matching is bounded and visible:** it has a 75% threshold (`config.yaml`), and a best
+   candidate is logged for every one of the 166 historical names. It decided Macedonia, Turkey;
+   the curated table overrules it where needed (Australasia → Australia scores 90% but also represents New Zealand).
 8. **Explicit UTC dates:** Games years become `YYYY-07-01T00:00:00Z` reference instants; annual indicators
    become 31 December UTC; invalid dates are logged.
 
@@ -156,6 +155,8 @@ Each has a one-to-two sentence finding in [`reports/visualization_notes.md`](rep
   calendar year, not exact date. The 2020 Games were held in 2021 but keep their official edition year (2020).
 - Historical teams mapped to successors create continuity choices (e.g. Soviet Union → Russia). The mapping is
   documented and flagged; efficiency aggregates can mix teams that competed separately.
+- Country-Games rows that include a successor or defunct team have `efficiency_comparable = False` and get no
+  per-capita or per-GDP metric, because today's population and GDP do not describe the historical team.
 - Wikipedia tables may omit teams with no medals, so the dataset is medallists only - it cannot tell participation.
 - Medal reallocations (doping) are taken as the current Wikipedia state; `‡` markers flag changed totals.
 - 10 teams have no current country and are excluded from country rankings but kept in the medal table.
@@ -420,4 +421,4 @@ Released under the [AGPL-3.0 License](LICENSE).
 }}
 ```
 
-<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T16:04:17Z</sub></div>
+<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T14:12:41Z</sub></div>

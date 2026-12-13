@@ -2,7 +2,7 @@
  {
   "cca2": "AW",
   "cca3": "ABW",
-  "ccn3": 533.0,
+  "ccn3": "533",
   "cioc": "ARU",
   "name_common": "Aruba",
   "name_official": "Aruba",
@@ -25,7 +25,7 @@
  {
   "cca2": "AF",
   "cca3": "AFG",
-  "ccn3": 4.0,
+  "ccn3": "004",
   "cioc": "AFG",
   "name_common": "Afghanistan",
   "name_official": "Islamic Republic of Afghanistan",
@@ -48,7 +48,7 @@
  {
   "cca2": "AO",
   "cca3": "AGO",
-  "ccn3": 24.0,
+  "ccn3": "024",
   "cioc": "ANG",
   "name_common": "Angola",
   "name_official": "Republic of Angola",
@@ -71,7 +71,7 @@
  {
   "cca2": "AI",
   "cca3": "AIA",
-  "ccn3": 660.0,
+  "ccn3": "660",
   "cioc": null,
   "name_common": "Anguilla",
   "name_official": "Anguilla",
@@ -94,7 +94,7 @@
  {
   "cca2": "AX",
   "cca3": "ALA",
-  "ccn3": 248.0,
+  "ccn3": "248",
   "cioc": null,
   "name_common": "Åland Islands",
   "name_official": "Åland Islands",
@@ -117,7 +117,7 @@
  {
   "cca2": "AL",
   "cca3": "ALB",
-  "ccn3": 8.0,
+  "ccn3": "008",
   "cioc": "ALB",
   "name_common": "Albania",
   "name_official": "Republic of Albania",
@@ -140,7 +140,7 @@
  {
   "cca2": "AD",
   "cca3": "AND",
-  "ccn3": 20.0,
+  "ccn3": "020",
   "cioc": "AND",
   "name_common": "Andorra",
   "name_official": "Principality of Andorra",
@@ -163,7 +163,7 @@
  {
   "cca2": "AE",
   "cca3": "ARE",
-  "ccn3": 784.0,
+  "ccn3": "784",
   "cioc": "UAE",
   "name_common": "United Arab Emirates",
   "name_official": "United Arab Emirates",
@@ -186,7 +186,7 @@
  {
   "cca2": "AR",
   "cca3": "ARG",
-  "ccn3": 32.0,
+  "ccn3": "032",
   "cioc": "ARG",
   "name_common": "Argentina",
   "name_official": "Argentine Republic",
@@ -209,7 +209,7 @@
  {
   "cca2": "AM",
   "cca3": "ARM",
-  "ccn3": 51.0,
+  "ccn3": "051",
   "cioc": "ARM",
   "name_common": "Armenia",
   "name_official": "Republic of Armenia",
@@ -232,7 +232,7 @@
  {
   "cca2": "AS",
   "cca3": "ASM",
-  "ccn3": 16.0,
+  "ccn3": "016",
   "cioc": "ASA",
   "name_common": "American Samoa",
   "name_official": "American Samoa",
@@ -255,7 +255,7 @@
  {
   "cca2": "AQ",
   "cca3": "ATA",
-  "ccn3": 10.0,
+  "ccn3": "010",
   "cioc": null,
   "name_common": "Antarctica",
   "name_official": "Antarctica",
@@ -278,7 +278,7 @@
  {
   "cca2": "TF",
   "cca3": "ATF",
-  "ccn3": 260.0,
+  "ccn3": "260",
   "cioc": null,
   "name_common": "French Southern and Antarctic Lands",
   "name_official": "Territory of the French Southern and Antarctic Lands",
@@ -301,7 +301,7 @@
  {
   "cca2": "AG",
   "cca3": "ATG",
-  "ccn3": 28.0,
+  "ccn3": "028",
   "cioc": "ANT",
   "name_common": "Antigua and Barbuda",
   "name_official": "Antigua and Barbuda",
@@ -324,7 +324,7 @@
  {
   "cca2": "AU",
   "cca3": "AUS",
-  "ccn3": 36.0,
+  "ccn3": "036",
   "cioc": "AUS",
   "name_common": "Australia",
   "name_official": "Commonwealth of Australia",
@@ -347,7 +347,7 @@
  {
   "cca2": "AT",
   "cca3": "AUT",
-  "ccn3": 40.0,
+  "ccn3": "040",
   "cioc": "AUT",
   "name_common": "Austria",
   "name_official": "Republic of Austria",
@@ -370,7 +370,7 @@
  {
   "cca2": "AZ",
   "cca3": "AZE",
-  "ccn3": 31.0,
+  "ccn3": "031",
   "cioc": "AZE",
   "name_common": "Azerbaijan",
   "name_official": "Republic of Azerbaijan",
@@ -393,7 +393,7 @@
  {
   "cca2": "BI",
   "cca3": "BDI",
-  "ccn3": 108.0,
+  "ccn3": "108",
   "cioc": "BDI",
   "name_common": "Burundi",
   "name_official": "Republic of Burundi",
@@ -416,7 +416,7 @@
  {
   "cca2": "BE",
   "cca3": "BEL",
-  "ccn3": 56.0,
+  "ccn3": "056",
   "cioc": "BEL",
   "name_common": "Belgium",
   "name_official": "Kingdom of Belgium",
@@ -439,7 +439,7 @@
  {
   "cca2": "BJ",
   "cca3": "BEN",
-  "ccn3": 204.0,
+  "ccn3": "204",
   "cioc": "BEN",
   "name_common": "Benin",
   "name_official": "Republic of Benin",
@@ -462,7 +462,7 @@
  {
   "cca2": "BQ",
   "cca3": "BES",
-  "ccn3": 535.0,
+  "ccn3": "535",
   "cioc": null,
   "name_common": "Caribbean Netherlands",
   "name_official": "Bonaire, Sint Eustatius and Saba",
@@ -485,7 +485,7 @@
  {
   "cca2": "BF",
   "cca3": "BFA",
-  "ccn3": 854.0,
+  "ccn3": "854",
   "cioc": "BUR",
   "name_common": "Burkina Faso",
   "name_official": "Burkina Faso",
@@ -508,7 +508,7 @@
  {
   "cca2": "BD",
   "cca3": "BGD",
-  "ccn3": 50.0,
+  "ccn3": "050",
   "cioc": "BAN",
   "name_common": "Bangladesh",
   "name_official": "People's Republic of Bangladesh",
@@ -531,7 +531,7 @@
  {
   "cca2": "BG",
   "cca3": "BGR",
-  "ccn3": 100.0,
+  "ccn3": "100",
   "cioc": "BUL",
   "name_common": "Bulgaria",
   "name_official": "Republic of Bulgaria",
@@ -554,7 +554,7 @@
  {
   "cca2": "BH",
   "cca3": "BHR",
-  "ccn3": 48.0,
+  "ccn3": "048",
   "cioc": "BRN",
   "name_common": "Bahrain",
   "name_official": "Kingdom of Bahrain",
@@ -577,7 +577,7 @@
  {
   "cca2": "BS",
   "cca3": "BHS",
-  "ccn3": 44.0,
+  "ccn3": "044",
   "cioc": "BAH",
   "name_common": "Bahamas",
   "name_official": "Commonwealth of the Bahamas",
@@ -600,7 +600,7 @@
  {
   "cca2": "BA",
   "cca3": "BIH",
-  "ccn3": 70.0,
+  "ccn3": "070",
   "cioc": "BIH",
   "name_common": "Bosnia and Herzegovina",
   "name_official": "Bosnia and Herzegovina",
@@ -623,7 +623,7 @@
  {
   "cca2": "BL",
   "cca3": "BLM",
-  "ccn3": 652.0,
+  "ccn3": "652",
   "cioc": null,
   "name_common": "Saint Barthélemy",
   "name_official": "Collectivity of Saint Barthélemy",
@@ -646,7 +646,7 @@
  {
   "cca2": "BY",
   "cca3": "BLR",
-  "ccn3": 112.0,
+  "ccn3": "112",
   "cioc": "BLR",
   "name_common": "Belarus",
   "name_official": "Republic of Belarus",
@@ -669,7 +669,7 @@
  {
   "cca2": "BZ",
   "cca3": "BLZ",
-  "ccn3": 84.0,
+  "ccn3": "084",
   "cioc": "BIZ",
   "name_common": "Belize",
   "name_official": "Belize",
@@ -692,7 +692,7 @@
  {
   "cca2": "BM",
   "cca3": "BMU",
-  "ccn3": 60.0,
+  "ccn3": "060",
   "cioc": "BER",
   "name_common": "Bermuda",
   "name_official": "Bermuda",
@@ -715,7 +715,7 @@
  {
   "cca2": "BO",
   "cca3": "BOL",
-  "ccn3": 68.0,
+  "ccn3": "068",
   "cioc": "BOL",
   "name_common": "Bolivia",
   "name_official": "Plurinational State of Bolivia",
@@ -738,7 +738,7 @@
  {
   "cca2": "BR",
   "cca3": "BRA",
-  "ccn3": 76.0,
+  "ccn3": "076",
   "cioc": "BRA",
   "name_common": "Brazil",
   "name_official": "Federative Republic of Brazil",
@@ -761,7 +761,7 @@
  {
   "cca2": "BB",
   "cca3": "BRB",
-  "ccn3": 52.0,
+  "ccn3": "052",
   "cioc": "BAR",
   "name_common": "Barbados",
   "name_official": "Barbados",
@@ -784,7 +784,7 @@
  {
   "cca2": "BN",
   "cca3": "BRN",
-  "ccn3": 96.0,
+  "ccn3": "096",
   "cioc": "BRU",
   "name_common": "Brunei",
   "name_official": "Nation of Brunei, Abode of Peace",
@@ -807,7 +807,7 @@
  {
   "cca2": "BT",
   "cca3": "BTN",
-  "ccn3": 64.0,
+  "ccn3": "064",
   "cioc": "BHU",
   "name_common": "Bhutan",
   "name_official": "Kingdom of Bhutan",
@@ -830,7 +830,7 @@
  {
   "cca2": "BV",
   "cca3": "BVT",
-  "ccn3": 74.0,
+  "ccn3": "074",
   "cioc": null,
   "name_common": "Bouvet Island",
   "name_official": "Bouvet Island",
@@ -853,7 +853,7 @@
  {
   "cca2": "BW",
   "cca3": "BWA",
-  "ccn3": 72.0,
+  "ccn3": "072",
   "cioc": "BOT",
   "name_common": "Botswana",
   "name_official": "Republic of Botswana",
@@ -876,7 +876,7 @@
  {
   "cca2": "CF",
   "cca3": "CAF",
-  "ccn3": 140.0,
+  "ccn3": "140",
   "cioc": "CAF",
   "name_common": "Central African Republic",
   "name_official": "Central African Republic",
@@ -899,7 +899,7 @@
  {
   "cca2": "CA",
   "cca3": "CAN",
-  "ccn3": 124.0,
+  "ccn3": "124",
   "cioc": "CAN",
   "name_common": "Canada",
   "name_official": "Canada",
@@ -922,7 +922,7 @@
  {
   "cca2": "CC",
   "cca3": "CCK",
-  "ccn3": 166.0,
+  "ccn3": "166",
   "cioc": null,
   "name_common": "Cocos (Keeling) Islands",
   "name_official": "Territory of the Cocos (Keeling) Islands",
@@ -945,7 +945,7 @@
  {
   "cca2": "CH",
   "cca3": "CHE",
-  "ccn3": 756.0,
+  "ccn3": "756",
   "cioc": "SUI",
   "name_common": "Switzerland",
   "name_official": "Swiss Confederation",
@@ -968,7 +968,7 @@
  {
   "cca2": "CL",
   "cca3": "CHL",
-  "ccn3": 152.0,
+  "ccn3": "152",
   "cioc": "CHI",
   "name_common": "Chile",
   "name_official": "Republic of Chile",
@@ -991,7 +991,7 @@
  {
   "cca2": "CN",
   "cca3": "CHN",
-  "ccn3": 156.0,
+  "ccn3": "156",
   "cioc": "CHN",
   "name_common": "China",
   "name_official": "People's Republic of China",
@@ -1014,7 +1014,7 @@
  {
   "cca2": "CI",
   "cca3": "CIV",
-  "ccn3": 384.0,
+  "ccn3": "384",
   "cioc": "CIV",
   "name_common": "Ivory Coast",
   "name_official": "Republic of Côte d'Ivoire",
@@ -1037,7 +1037,7 @@
  {
   "cca2": "CM",
   "cca3": "CMR",
-  "ccn3": 120.0,
+  "ccn3": "120",
   "cioc": "CMR",
   "name_common": "Cameroon",
   "name_official": "Republic of Cameroon",
@@ -1060,7 +1060,7 @@
  {
   "cca2": "CD",
   "cca3": "COD",
-  "ccn3": 180.0,
+  "ccn3": "180",
   "cioc": "COD",
   "name_common": "DR Congo",
   "name_official": "Democratic Republic of the Congo",
@@ -1083,7 +1083,7 @@
  {
   "cca2": "CG",
   "cca3": "COG",
-  "ccn3": 178.0,
+  "ccn3": "178",
   "cioc": "CGO",
   "name_common": "Congo",
   "name_official": "Republic of the Congo",
@@ -1106,7 +1106,7 @@
  {
   "cca2": "CK",
   "cca3": "COK",
-  "ccn3": 184.0,
+  "ccn3": "184",
   "cioc": "COK",
   "name_common": "Cook Islands",
   "name_official": "Cook Islands",
@@ -1129,7 +1129,7 @@
  {
   "cca2": "CO",
   "cca3": "COL",
-  "ccn3": 170.0,
+  "ccn3": "170",
   "cioc": "COL",
   "name_common": "Colombia",
   "name_official": "Republic of Colombia",
@@ -1152,7 +1152,7 @@
  {
   "cca2": "KM",
   "cca3": "COM",
-  "ccn3": 174.0,
+  "ccn3": "174",
   "cioc": "COM",
   "name_common": "Comoros",
   "name_official": "Union of the Comoros",
@@ -1175,7 +1175,7 @@
  {
   "cca2": "CV",
   "cca3": "CPV",
-  "ccn3": 132.0,
+  "ccn3": "132",
   "cioc": "CPV",
   "name_common": "Cape Verde",
   "name_official": "Republic of Cabo Verde",
@@ -1198,7 +1198,7 @@
  {
   "cca2": "CR",
   "cca3": "CRI",
-  "ccn3": 188.0,
+  "ccn3": "188",
   "cioc": "CRC",
   "name_common": "Costa Rica",
   "name_official": "Republic of Costa Rica",
@@ -1221,7 +1221,7 @@
  {
   "cca2": "CU",
   "cca3": "CUB",
-  "ccn3": 192.0,
+  "ccn3": "192",
   "cioc": "CUB",
   "name_common": "Cuba",
   "name_official": "Republic of Cuba",
@@ -1244,7 +1244,7 @@
  {
   "cca2": "CW",
   "cca3": "CUW",
-  "ccn3": 531.0,
+  "ccn3": "531",
   "cioc": null,
   "name_common": "Curaçao",
   "name_official": "Country of Curaçao",
@@ -1267,7 +1267,7 @@
  {
   "cca2": "CX",
   "cca3": "CXR",
-  "ccn3": 162.0,
+  "ccn3": "162",
   "cioc": null,
   "name_common": "Christmas Island",
   "name_official": "Territory of Christmas Island",
@@ -1290,7 +1290,7 @@
  {
   "cca2": "KY",
   "cca3": "CYM",
-  "ccn3": 136.0,
+  "ccn3": "136",
   "cioc": "CAY",
   "name_common": "Cayman Islands",
   "name_official": "Cayman Islands",
@@ -1313,7 +1313,7 @@
  {
   "cca2": "CY",
   "cca3": "CYP",
-  "ccn3": 196.0,
+  "ccn3": "196",
   "cioc": "CYP",
   "name_common": "Cyprus",
   "name_official": "Republic of Cyprus",
@@ -1336,7 +1336,7 @@
  {
   "cca2": "CZ",
   "cca3": "CZE",
-  "ccn3": 203.0,
+  "ccn3": "203",
   "cioc": "CZE",
   "name_common": "Czechia",
   "name_official": "Czech Republic",
@@ -1359,7 +1359,7 @@
  {
   "cca2": "DE",
   "cca3": "DEU",
-  "ccn3": 276.0,
+  "ccn3": "276",
   "cioc": "GER",
   "name_common": "Germany",
   "name_official": "Federal Republic of Germany",
@@ -1382,7 +1382,7 @@
  {
   "cca2": "DJ",
   "cca3": "DJI",
-  "ccn3": 262.0,
+  "ccn3": "262",
   "cioc": "DJI",
   "name_common": "Djibouti",
   "name_official": "Republic of Djibouti",
@@ -1405,7 +1405,7 @@
  {
   "cca2": "DM",
   "cca3": "DMA",
-  "ccn3": 212.0,
+  "ccn3": "212",
   "cioc": "DMA",
   "name_common": "Dominica",
   "name_official": "Commonwealth of Dominica",
@@ -1428,7 +1428,7 @@
  {
   "cca2": "DK",
   "cca3": "DNK",
-  "ccn3": 208.0,
+  "ccn3": "208",
   "cioc": "DEN",
   "name_common": "Denmark",
   "name_official": "Kingdom of Denmark",
@@ -1451,7 +1451,7 @@
  {
   "cca2": "DO",
   "cca3": "DOM",
-  "ccn3": 214.0,
+  "ccn3": "214",
   "cioc": "DOM",
   "name_common": "Dominican Republic",
   "name_official": "Dominican Republic",
@@ -1474,7 +1474,7 @@
  {
   "cca2": "DZ",
   "cca3": "DZA",
-  "ccn3": 12.0,
+  "ccn3": "012",
   "cioc": "ALG",
   "name_common": "Algeria",
   "name_official": "People's Democratic Republic of Algeria",
@@ -1497,7 +1497,7 @@
  {
   "cca2": "EC",
   "cca3": "ECU",
-  "ccn3": 218.0,
+  "ccn3": "218",
   "cioc": "ECU",
   "name_common": "Ecuador",
   "name_official": "Republic of Ecuador",
@@ -1520,7 +1520,7 @@
  {
   "cca2": "EG",
   "cca3": "EGY",
-  "ccn3": 818.0,
+  "ccn3": "818",
   "cioc": "EGY",
   "name_common": "Egypt",
   "name_official": "Arab Republic of Egypt",
@@ -1543,7 +1543,7 @@
  {
   "cca2": "ER",
   "cca3": "ERI",
-  "ccn3": 232.0,
+  "ccn3": "232",
   "cioc": "ERI",
   "name_common": "Eritrea",
   "name_official": "State of Eritrea",
@@ -1566,7 +1566,7 @@
  {
   "cca2": "EH",
   "cca3": "ESH",
-  "ccn3": 732.0,
+  "ccn3": "732",
   "cioc": null,
   "name_common": "Western Sahara",
   "name_official": "Sahrawi Arab Democratic Republic",
@@ -1589,7 +1589,7 @@
  {
   "cca2": "ES",
   "cca3": "ESP",
-  "ccn3": 724.0,
+  "ccn3": "724",
   "cioc": "ESP",
   "name_common": "Spain",
   "name_official": "Kingdom of Spain",
@@ -1612,7 +1612,7 @@
  {
   "cca2": "EE",
   "cca3": "EST",
-  "ccn3": 233.0,
+  "ccn3": "233",
   "cioc": "EST",
   "name_common": "Estonia",
   "name_official": "Republic of Estonia",
@@ -1635,7 +1635,7 @@
  {
   "cca2": "ET",
   "cca3": "ETH",
-  "ccn3": 231.0,
+  "ccn3": "231",
   "cioc": "ETH",
   "name_common": "Ethiopia",
   "name_official": "Federal Democratic Republic of Ethiopia",
@@ -1658,7 +1658,7 @@
  {
   "cca2": "FI",
   "cca3": "FIN",
-  "ccn3": 246.0,
+  "ccn3": "246",
   "cioc": "FIN",
   "name_common": "Finland",
   "name_official": "Republic of Finland",
@@ -1681,7 +1681,7 @@
  {
   "cca2": "FJ",
   "cca3": "FJI",
-  "ccn3": 242.0,
+  "ccn3": "242",
   "cioc": "FIJ",
   "name_common": "Fiji",
   "name_official": "Republic of Fiji",
@@ -1704,7 +1704,7 @@
  {
   "cca2": "FK",
   "cca3": "FLK",
-  "ccn3": 238.0,
+  "ccn3": "238",
   "cioc": null,
   "name_common": "Falkland Islands",
   "name_official": "Falkland Islands",
@@ -1727,7 +1727,7 @@
  {
   "cca2": "FR",
   "cca3": "FRA",
-  "ccn3": 250.0,
+  "ccn3": "250",
   "cioc": "FRA",
   "name_common": "France",
   "name_official": "French Republic",
@@ -1750,7 +1750,7 @@
  {
   "cca2": "FO",
   "cca3": "FRO",
-  "ccn3": 234.0,
+  "ccn3": "234",
   "cioc": null,
   "name_common": "Faroe Islands",
   "name_official": "Faroe Islands",
@@ -1773,7 +1773,7 @@
  {
   "cca2": "FM",
   "cca3": "FSM",
-  "ccn3": 583.0,
+  "ccn3": "583",
   "cioc": "FSM",
   "name_common": "Micronesia",
   "name_official": "Federated States of Micronesia",
@@ -1796,7 +1796,7 @@
  {
   "cca2": "GA",
   "cca3": "GAB",
-  "ccn3": 266.0,
+  "ccn3": "266",
   "cioc": "GAB",
   "name_common": "Gabon",
   "name_official": "Gabonese Republic",
@@ -1819,7 +1819,7 @@
  {
   "cca2": "GB",
   "cca3": "GBR",
-  "ccn3": 826.0,
+  "ccn3": "826",
   "cioc": "GBR",
   "name_common": "United Kingdom",
   "name_official": "United Kingdom of Great Britain and Northern Ireland",
@@ -1842,7 +1842,7 @@
  {
   "cca2": "GE",
   "cca3": "GEO",
-  "ccn3": 268.0,
+  "ccn3": "268",
   "cioc": "GEO",
   "name_common": "Georgia",
   "name_official": "Georgia",
@@ -1865,7 +1865,7 @@
  {
   "cca2": "GG",
   "cca3": "GGY",
-  "ccn3": 831.0,
+  "ccn3": "831",
   "cioc": null,
   "name_common": "Guernsey",
   "name_official": "Bailiwick of Guernsey",
@@ -1888,7 +1888,7 @@
  {
   "cca2": "GH",
   "cca3": "GHA",
-  "ccn3": 288.0,
+  "ccn3": "288",
   "cioc": "GHA",
   "name_common": "Ghana",
   "name_official": "Republic of Ghana",
@@ -1911,7 +1911,7 @@
  {
   "cca2": "GI",
   "cca3": "GIB",
-  "ccn3": 292.0,
+  "ccn3": "292",
   "cioc": null,
   "name_common": "Gibraltar",
   "name_official": "Gibraltar",
@@ -1934,7 +1934,7 @@
  {
   "cca2": "GN",
   "cca3": "GIN",
-  "ccn3": 324.0,
+  "ccn3": "324",
   "cioc": "GUI",
   "name_common": "Guinea",
   "name_official": "Republic of Guinea",
@@ -1957,7 +1957,7 @@
  {
   "cca2": "GP",
   "cca3": "GLP",
-  "ccn3": 312.0,
+  "ccn3": "312",
   "cioc": null,
   "name_common": "Guadeloupe",
   "name_official": "Guadeloupe",
@@ -1980,7 +1980,7 @@
  {
   "cca2": "GM",
   "cca3": "GMB",
-  "ccn3": 270.0,
+  "ccn3": "270",
   "cioc": "GAM",
   "name_common": "Gambia",
   "name_official": "Republic of the Gambia",
@@ -2003,7 +2003,7 @@
  {
   "cca2": "GW",
   "cca3": "GNB",
-  "ccn3": 624.0,
+  "ccn3": "624",
   "cioc": "GBS",
   "name_common": "Guinea-Bissau",
   "name_official": "Republic of Guinea-Bissau",
@@ -2026,7 +2026,7 @@
  {
   "cca2": "GQ",
   "cca3": "GNQ",
-  "ccn3": 226.0,
+  "ccn3": "226",
   "cioc": "GEQ",
   "name_common": "Equatorial Guinea",
   "name_official": "Republic of Equatorial Guinea",
@@ -2049,7 +2049,7 @@
  {
   "cca2": "GR",
   "cca3": "GRC",
-  "ccn3": 300.0,
+  "ccn3": "300",
   "cioc": "GRE",
   "name_common": "Greece",
   "name_official": "Hellenic Republic",
@@ -2072,7 +2072,7 @@
  {
   "cca2": "GD",
   "cca3": "GRD",
-  "ccn3": 308.0,
+  "ccn3": "308",
   "cioc": "GRN",
   "name_common": "Grenada",
   "name_official": "Grenada",
@@ -2095,7 +2095,7 @@
  {
   "cca2": "GL",
   "cca3": "GRL",
-  "ccn3": 304.0,
+  "ccn3": "304",
   "cioc": null,
   "name_common": "Greenland",
   "name_official": "Greenland",
@@ -2118,7 +2118,7 @@
  {
   "cca2": "GT",
   "cca3": "GTM",
-  "ccn3": 320.0,
+  "ccn3": "320",
   "cioc": "GUA",
   "name_common": "Guatemala",
   "name_official": "Republic of Guatemala",
@@ -2141,7 +2141,7 @@
  {
   "cca2": "GF",
   "cca3": "GUF",
-  "ccn3": 254.0,
+  "ccn3": "254",
   "cioc": null,
   "name_common": "French Guiana",
   "name_official": "Guiana",
@@ -2164,7 +2164,7 @@
  {
   "cca2": "GU",
   "cca3": "GUM",
-  "ccn3": 316.0,
+  "ccn3": "316",
   "cioc": "GUM",
   "name_common": "Guam",
   "name_official": "Guam",
@@ -2187,7 +2187,7 @@
  {
   "cca2": "GY",
   "cca3": "GUY",
-  "ccn3": 328.0,
+  "ccn3": "328",
   "cioc": "GUY",
   "name_common": "Guyana",
   "name_official": "Co-operative Republic of Guyana",
@@ -2210,7 +2210,7 @@
  {
   "cca2": "HK",
   "cca3": "HKG",
-  "ccn3": 344.0,
+  "ccn3": "344",
   "cioc": "HKG",
   "name_common": "Hong Kong",
   "name_official": "Hong Kong Special Administrative Region of the People's Republic of China",
@@ -2233,7 +2233,7 @@
  {
   "cca2": "HM",
   "cca3": "HMD",
-  "ccn3": 334.0,
+  "ccn3": "334",
   "cioc": null,
   "name_common": "Heard Island and McDonald Islands",
   "name_official": "Heard Island and McDonald Islands",
@@ -2256,7 +2256,7 @@
  {
   "cca2": "HN",
   "cca3": "HND",
-  "ccn3": 340.0,
+  "ccn3": "340",
   "cioc": "HON",
   "name_common": "Honduras",
   "name_official": "Republic of Honduras",
@@ -2279,7 +2279,7 @@
  {
   "cca2": "HR",
   "cca3": "HRV",
-  "ccn3": 191.0,
+  "ccn3": "191",
   "cioc": "CRO",
   "name_common": "Croatia",
   "name_official": "Republic of Croatia",
@@ -2302,7 +2302,7 @@
  {
   "cca2": "HT",
   "cca3": "HTI",
-  "ccn3": 332.0,
+  "ccn3": "332",
   "cioc": "HAI",
   "name_common": "Haiti",
   "name_official": "Republic of Haiti",
@@ -2325,7 +2325,7 @@
  {
   "cca2": "HU",
   "cca3": "HUN",
-  "ccn3": 348.0,
+  "ccn3": "348",
   "cioc": "HUN",
   "name_common": "Hungary",
   "name_official": "Hungary",
@@ -2348,7 +2348,7 @@
  {
   "cca2": "ID",
   "cca3": "IDN",
-  "ccn3": 360.0,
+  "ccn3": "360",
   "cioc": "INA",
   "name_common": "Indonesia",
   "name_official": "Republic of Indonesia",
@@ -2371,7 +2371,7 @@
  {
   "cca2": "IM",
   "cca3": "IMN",
-  "ccn3": 833.0,
+  "ccn3": "833",
   "cioc": null,
   "name_common": "Isle of Man",
   "name_official": "Isle of Man",
@@ -2394,7 +2394,7 @@
  {
   "cca2": "IN",
   "cca3": "IND",
-  "ccn3": 356.0,
+  "ccn3": "356",
   "cioc": "IND",
   "name_common": "India",
   "name_official": "Republic of India",
@@ -2417,7 +2417,7 @@
  {
   "cca2": "IO",
   "cca3": "IOT",
-  "ccn3": 86.0,
+  "ccn3": "086",
   "cioc": null,
   "name_common": "British Indian Ocean Territory",
   "name_official": "British Indian Ocean Territory",
@@ -2440,7 +2440,7 @@
  {
   "cca2": "IE",
   "cca3": "IRL",
-  "ccn3": 372.0,
+  "ccn3": "372",
   "cioc": "IRL",
   "name_common": "Ireland",
   "name_official": "Republic of Ireland",
@@ -2463,7 +2463,7 @@
  {
   "cca2": "IR",
   "cca3": "IRN",
-  "ccn3": 364.0,
+  "ccn3": "364",
   "cioc": "IRI",
   "name_common": "Iran",
   "name_official": "Islamic Republic of Iran",
@@ -2486,7 +2486,7 @@
  {
   "cca2": "IQ",
   "cca3": "IRQ",
-  "ccn3": 368.0,
+  "ccn3": "368",
   "cioc": "IRQ",
   "name_common": "Iraq",
   "name_official": "Republic of Iraq",
@@ -2509,7 +2509,7 @@
  {
   "cca2": "IS",
   "cca3": "ISL",
-  "ccn3": 352.0,
+  "ccn3": "352",
   "cioc": "ISL",
   "name_common": "Iceland",
   "name_official": "Iceland",
@@ -2532,7 +2532,7 @@
  {
   "cca2": "IL",
   "cca3": "ISR",
-  "ccn3": 376.0,
+  "ccn3": "376",
   "cioc": "ISR",
   "name_common": "Israel",
   "name_official": "State of Israel",
@@ -2555,7 +2555,7 @@
  {
   "cca2": "IT",
   "cca3": "ITA",
-  "ccn3": 380.0,
+  "ccn3": "380",
   "cioc": "ITA",
   "name_common": "Italy",
   "name_official": "Italian Republic",
@@ -2578,7 +2578,7 @@
  {
   "cca2": "JM",
   "cca3": "JAM",
-  "ccn3": 388.0,
+  "ccn3": "388",
   "cioc": "JAM",
   "name_common": "Jamaica",
   "name_official": "Jamaica",
@@ -2601,7 +2601,7 @@
  {
   "cca2": "JE",
   "cca3": "JEY",
-  "ccn3": 832.0,
+  "ccn3": "832",
   "cioc": null,
   "name_common": "Jersey",
   "name_official": "Bailiwick of Jersey",
@@ -2624,7 +2624,7 @@
  {
   "cca2": "JO",
   "cca3": "JOR",
-  "ccn3": 400.0,
+  "ccn3": "400",
   "cioc": "JOR",
   "name_common": "Jordan",
   "name_official": "Hashemite Kingdom of Jordan",
@@ -2647,7 +2647,7 @@
  {
   "cca2": "JP",
   "cca3": "JPN",
-  "ccn3": 392.0,
+  "ccn3": "392",
   "cioc": "JPN",
   "name_common": "Japan",
   "name_official": "Japan",
@@ -2670,7 +2670,7 @@
  {
   "cca2": "KZ",
   "cca3": "KAZ",
-  "ccn3": 398.0,
+  "ccn3": "398",
   "cioc": "KAZ",
   "name_common": "Kazakhstan",
   "name_official": "Republic of Kazakhstan",
@@ -2693,7 +2693,7 @@
  {
   "cca2": "KE",
   "cca3": "KEN",
-  "ccn3": 404.0,
+  "ccn3": "404",
   "cioc": "KEN",
   "name_common": "Kenya",
   "name_official": "Republic of Kenya",
@@ -2716,7 +2716,7 @@
  {
   "cca2": "KG",
   "cca3": "KGZ",
-  "ccn3": 417.0,
+  "ccn3": "417",
   "cioc": "KGZ",
   "name_common": "Kyrgyzstan",
   "name_official": "Kyrgyz Republic",
@@ -2739,7 +2739,7 @@
  {
   "cca2": "KH",
   "cca3": "KHM",
-  "ccn3": 116.0,
+  "ccn3": "116",
   "cioc": "CAM",
   "name_common": "Cambodia",
   "name_official": "Kingdom of Cambodia",
@@ -2762,7 +2762,7 @@
  {
   "cca2": "KI",
   "cca3": "KIR",
-  "ccn3": 296.0,
+  "ccn3": "296",
   "cioc": "KIR",
   "name_common": "Kiribati",
   "name_official": "Independent and Sovereign Republic of Kiribati",
@@ -2785,7 +2785,7 @@
  {
   "cca2": "KN",
   "cca3": "KNA",
-  "ccn3": 659.0,
+  "ccn3": "659",
   "cioc": "SKN",
   "name_common": "Saint Kitts and Nevis",
   "name_official": "Federation of Saint Christopher and Nevis",
@@ -2808,7 +2808,7 @@
  {
   "cca2": "KR",
   "cca3": "KOR",
-  "ccn3": 410.0,
+  "ccn3": "410",
   "cioc": "KOR",
   "name_common": "South Korea",
   "name_official": "Republic of Korea",
@@ -2831,7 +2831,7 @@
  {
   "cca2": "KW",
   "cca3": "KWT",
-  "ccn3": 414.0,
+  "ccn3": "414",
   "cioc": "KUW",
   "name_common": "Kuwait",
   "name_official": "State of Kuwait",
@@ -2854,7 +2854,7 @@
  {
   "cca2": "LA",
   "cca3": "LAO",
-  "ccn3": 418.0,
+  "ccn3": "418",
   "cioc": "LAO",
   "name_common": "Laos",
   "name_official": "Lao People's Democratic Republic",
@@ -2877,7 +2877,7 @@
  {
   "cca2": "LB",
   "cca3": "LBN",
-  "ccn3": 422.0,
+  "ccn3": "422",
   "cioc": "LBN",
   "name_common": "Lebanon",
   "name_official": "Lebanese Republic",
@@ -2900,7 +2900,7 @@
  {
   "cca2": "LR",
   "cca3": "LBR",
-  "ccn3": 430.0,
+  "ccn3": "430",
   "cioc": "LBR",
   "name_common": "Liberia",
   "name_official": "Republic of Liberia",
@@ -2923,7 +2923,7 @@
  {
   "cca2": "LY",
   "cca3": "LBY",
-  "ccn3": 434.0,
+  "ccn3": "434",
   "cioc": "LBA",
   "name_common": "Libya",
   "name_official": "State of Libya",
@@ -2946,7 +2946,7 @@
  {
   "cca2": "LC",
   "cca3": "LCA",
-  "ccn3": 662.0,
+  "ccn3": "662",
   "cioc": "LCA",
   "name_common": "Saint Lucia",
   "name_official": "Saint Lucia",
@@ -2969,7 +2969,7 @@
  {
   "cca2": "LI",
   "cca3": "LIE",
-  "ccn3": 438.0,
+  "ccn3": "438",
   "cioc": "LIE",
   "name_common": "Liechtenstein",
   "name_official": "Principality of Liechtenstein",
@@ -2992,7 +2992,7 @@
  {
   "cca2": "LK",
   "cca3": "LKA",
-  "ccn3": 144.0,
+  "ccn3": "144",
   "cioc": "SRI",
   "name_common": "Sri Lanka",
   "name_official": "Democratic Socialist Republic of Sri Lanka",
@@ -3015,7 +3015,7 @@
  {
   "cca2": "LS",
   "cca3": "LSO",
-  "ccn3": 426.0,
+  "ccn3": "426",
   "cioc": "LES",
   "name_common": "Lesotho",
   "name_official": "Kingdom of Lesotho",
@@ -3038,7 +3038,7 @@
  {
   "cca2": "LT",
   "cca3": "LTU",
-  "ccn3": 440.0,
+  "ccn3": "440",
   "cioc": "LTU",
   "name_common": "Lithuania",
   "name_official": "Republic of Lithuania",
@@ -3061,7 +3061,7 @@
  {
   "cca2": "LU",
   "cca3": "LUX",
-  "ccn3": 442.0,
+  "ccn3": "442",
   "cioc": "LUX",
   "name_common": "Luxembourg",
   "name_official": "Grand Duchy of Luxembourg",
@@ -3084,7 +3084,7 @@
  {
   "cca2": "LV",
   "cca3": "LVA",
-  "ccn3": 428.0,
+  "ccn3": "428",
   "cioc": "LAT",
   "name_common": "Latvia",
   "name_official": "Republic of Latvia",
@@ -3107,7 +3107,7 @@
  {
   "cca2": "MO",
   "cca3": "MAC",
-  "ccn3": 446.0,
+  "ccn3": "446",
   "cioc": null,
   "name_common": "Macau",
   "name_official": "Macao Special Administrative Region of the People's Republic of China",
@@ -3130,7 +3130,7 @@
  {
   "cca2": "MF",
   "cca3": "MAF",
-  "ccn3": 663.0,
+  "ccn3": "663",
   "cioc": null,
   "name_common": "Saint Martin",
   "name_official": "Saint Martin",
@@ -3153,7 +3153,7 @@
  {
   "cca2": "MA",
   "cca3": "MAR",
-  "ccn3": 504.0,
+  "ccn3": "504",
   "cioc": "MAR",
   "name_common": "Morocco",
   "name_official": "Kingdom of Morocco",
@@ -3176,7 +3176,7 @@
  {
   "cca2": "MC",
   "cca3": "MCO",
-  "ccn3": 492.0,
+  "ccn3": "492",
   "cioc": "MON",
   "name_common": "Monaco",
   "name_official": "Principality of Monaco",
@@ -3199,7 +3199,7 @@
  {
   "cca2": "MD",
   "cca3": "MDA",
-  "ccn3": 498.0,
+  "ccn3": "498",
   "cioc": "MDA",
   "name_common": "Moldova",
   "name_official": "Republic of Moldova",
@@ -3222,7 +3222,7 @@
  {
   "cca2": "MG",
   "cca3": "MDG",
-  "ccn3": 450.0,
+  "ccn3": "450",
   "cioc": "MAD",
   "name_common": "Madagascar",
   "name_official": "Republic of Madagascar",
@@ -3245,7 +3245,7 @@
  {
   "cca2": "MV",
   "cca3": "MDV",
-  "ccn3": 462.0,
+  "ccn3": "462",
   "cioc": "MDV",
   "name_common": "Maldives",
   "name_official": "Republic of the Maldives",
@@ -3268,7 +3268,7 @@
  {
   "cca2": "MX",
   "cca3": "MEX",
-  "ccn3": 484.0,
+  "ccn3": "484",
   "cioc": "MEX",
   "name_common": "Mexico",
   "name_official": "United Mexican States",
@@ -3291,7 +3291,7 @@
  {
   "cca2": "MH",
   "cca3": "MHL",
-  "ccn3": 584.0,
+  "ccn3": "584",
   "cioc": "MHL",
   "name_common": "Marshall Islands",
   "name_official": "Republic of the Marshall Islands",
@@ -3314,7 +3314,7 @@
  {
   "cca2": "MK",
   "cca3": "MKD",
-  "ccn3": 807.0,
+  "ccn3": "807",
   "cioc": "MKD",
   "name_common": "North Macedonia",
   "name_official": "Republic of North Macedonia",
@@ -3337,7 +3337,7 @@
  {
   "cca2": "ML",
   "cca3": "MLI",
-  "ccn3": 466.0,
+  "ccn3": "466",
   "cioc": "MLI",
   "name_common": "Mali",
   "name_official": "Republic of Mali",
@@ -3360,7 +3360,7 @@
  {
   "cca2": "MT",
   "cca3": "MLT",
-  "ccn3": 470.0,
+  "ccn3": "470",
   "cioc": "MLT",
   "name_common": "Malta",
   "name_official": "Republic of Malta",
@@ -3383,7 +3383,7 @@
  {
   "cca2": "MM",
   "cca3": "MMR",
-  "ccn3": 104.0,
+  "ccn3": "104",
   "cioc": "MYA",
   "name_common": "Myanmar",
   "name_official": "Republic of the Union of Myanmar",
@@ -3406,7 +3406,7 @@
  {
   "cca2": "ME",
   "cca3": "MNE",
-  "ccn3": 499.0,
+  "ccn3": "499",
   "cioc": "MNE",
   "name_common": "Montenegro",
   "name_official": "Montenegro",
@@ -3429,7 +3429,7 @@
  {
   "cca2": "MN",
   "cca3": "MNG",
-  "ccn3": 496.0,
+  "ccn3": "496",
   "cioc": "MGL",
   "name_common": "Mongolia",
   "name_official": "Mongolia",
@@ -3452,7 +3452,7 @@
  {
   "cca2": "MP",
   "cca3": "MNP",
-  "ccn3": 580.0,
+  "ccn3": "580",
   "cioc": null,
   "name_common": "Northern Mariana Islands",
   "name_official": "Commonwealth of the Northern Mariana Islands",
@@ -3475,7 +3475,7 @@
  {
   "cca2": "MZ",
   "cca3": "MOZ",
-  "ccn3": 508.0,
+  "ccn3": "508",
   "cioc": "MOZ",
   "name_common": "Mozambique",
   "name_official": "Republic of Mozambique",
@@ -3498,7 +3498,7 @@
  {
   "cca2": "MR",
   "cca3": "MRT",
-  "ccn3": 478.0,
+  "ccn3": "478",
   "cioc": "MTN",
   "name_common": "Mauritania",
   "name_official": "Islamic Republic of Mauritania",
@@ -3521,7 +3521,7 @@
  {
   "cca2": "MS",
   "cca3": "MSR",
-  "ccn3": 500.0,
+  "ccn3": "500",
   "cioc": null,
   "name_common": "Montserrat",
   "name_official": "Montserrat",
@@ -3544,7 +3544,7 @@
  {
   "cca2": "MQ",
   "cca3": "MTQ",
-  "ccn3": 474.0,
+  "ccn3": "474",
   "cioc": null,
   "name_common": "Martinique",
   "name_official": "Martinique",
@@ -3567,7 +3567,7 @@
  {
   "cca2": "MU",
   "cca3": "MUS",
-  "ccn3": 480.0,
+  "ccn3": "480",
   "cioc": "MRI",
   "name_common": "Mauritius",
   "name_official": "Republic of Mauritius",
@@ -3590,7 +3590,7 @@
  {
   "cca2": "MW",
   "cca3": "MWI",
-  "ccn3": 454.0,
+  "ccn3": "454",
   "cioc": "MAW",
   "name_common": "Malawi",
   "name_official": "Republic of Malawi",
@@ -3613,7 +3613,7 @@
  {
   "cca2": "MY",
   "cca3": "MYS",
-  "ccn3": 458.0,
+  "ccn3": "458",
   "cioc": "MAS",
   "name_common": "Malaysia",
   "name_official": "Malaysia",
@@ -3636,7 +3636,7 @@
  {
   "cca2": "YT",
   "cca3": "MYT",
-  "ccn3": 175.0,
+  "ccn3": "175",
   "cioc": null,
   "name_common": "Mayotte",
   "name_official": "Department of Mayotte",
@@ -3657,9 +3657,9 @@
   "capital_city": null
  },
  {
-  "cca2": null,
+  "cca2": "NA",
   "cca3": "NAM",
-  "ccn3": 516.0,
+  "ccn3": "516",
   "cioc": "NAM",
   "name_common": "Namibia",
   "name_official": "Republic of Namibia",
@@ -3682,7 +3682,7 @@
  {
   "cca2": "NC",
   "cca3": "NCL",
-  "ccn3": 540.0,
+  "ccn3": "540",
   "cioc": null,
   "name_common": "New Caledonia",
   "name_official": "New Caledonia",
@@ -3705,7 +3705,7 @@
  {
   "cca2": "NE",
   "cca3": "NER",
-  "ccn3": 562.0,
+  "ccn3": "562",
   "cioc": "NIG",
   "name_common": "Niger",
   "name_official": "Republic of Niger",
@@ -3728,7 +3728,7 @@
  {
   "cca2": "NF",
   "cca3": "NFK",
-  "ccn3": 574.0,
+  "ccn3": "574",
   "cioc": null,
   "name_common": "Norfolk Island",
   "name_official": "Territory of Norfolk Island",
@@ -3751,7 +3751,7 @@
  {
   "cca2": "NG",
   "cca3": "NGA",
-  "ccn3": 566.0,
+  "ccn3": "566",
   "cioc": "NGR",
   "name_common": "Nigeria",
   "name_official": "Federal Republic of Nigeria",
@@ -3774,7 +3774,7 @@
  {
   "cca2": "NI",
   "cca3": "NIC",
-  "ccn3": 558.0,
+  "ccn3": "558",
   "cioc": "NCA",
   "name_common": "Nicaragua",
   "name_official": "Republic of Nicaragua",
@@ -3797,7 +3797,7 @@
  {
   "cca2": "NU",
   "cca3": "NIU",
-  "ccn3": 570.0,
+  "ccn3": "570",
   "cioc": null,
   "name_common": "Niue",
   "name_official": "Niue",
@@ -3820,7 +3820,7 @@
  {
   "cca2": "NL",
   "cca3": "NLD",
-  "ccn3": 528.0,
+  "ccn3": "528",
   "cioc": "NED",
   "name_common": "Netherlands",
   "name_official": "Kingdom of the Netherlands",
@@ -3843,7 +3843,7 @@
  {
   "cca2": "NO",
   "cca3": "NOR",
-  "ccn3": 578.0,
+  "ccn3": "578",
   "cioc": "NOR",
   "name_common": "Norway",
   "name_official": "Kingdom of Norway",
@@ -3866,7 +3866,7 @@
  {
   "cca2": "NP",
   "cca3": "NPL",
-  "ccn3": 524.0,
+  "ccn3": "524",
   "cioc": "NEP",
   "name_common": "Nepal",
   "name_official": "Federal Democratic Republic of Nepal",
@@ -3889,7 +3889,7 @@
  {
   "cca2": "NR",
   "cca3": "NRU",
-  "ccn3": 520.0,
+  "ccn3": "520",
   "cioc": "NRU",
   "name_common": "Nauru",
   "name_official": "Republic of Nauru",
@@ -3912,7 +3912,7 @@
  {
   "cca2": "NZ",
   "cca3": "NZL",
-  "ccn3": 554.0,
+  "ccn3": "554",
   "cioc": "NZL",
   "name_common": "New Zealand",
   "name_official": "New Zealand",
@@ -3935,7 +3935,7 @@
  {
   "cca2": "OM",
   "cca3": "OMN",
-  "ccn3": 512.0,
+  "ccn3": "512",
   "cioc": "OMA",
   "name_common": "Oman",
   "name_official": "Sultanate of Oman",
@@ -3958,7 +3958,7 @@
  {
   "cca2": "PK",
   "cca3": "PAK",
-  "ccn3": 586.0,
+  "ccn3": "586",
   "cioc": "PAK",
   "name_common": "Pakistan",
   "name_official": "Islamic Republic of Pakistan",
@@ -3981,7 +3981,7 @@
  {
   "cca2": "PA",
   "cca3": "PAN",
-  "ccn3": 591.0,
+  "ccn3": "591",
   "cioc": "PAN",
   "name_common": "Panama",
   "name_official": "Republic of Panama",
@@ -4004,7 +4004,7 @@
  {
   "cca2": "PN",
   "cca3": "PCN",
-  "ccn3": 612.0,
+  "ccn3": "612",
   "cioc": null,
   "name_common": "Pitcairn Islands",
   "name_official": "Pitcairn Group of Islands",
@@ -4027,7 +4027,7 @@
  {
   "cca2": "PE",
   "cca3": "PER",
-  "ccn3": 604.0,
+  "ccn3": "604",
   "cioc": "PER",
   "name_common": "Peru",
   "name_official": "Republic of Peru",
@@ -4050,7 +4050,7 @@
  {
   "cca2": "PH",
   "cca3": "PHL",
-  "ccn3": 608.0,
+  "ccn3": "608",
   "cioc": "PHI",
   "name_common": "Philippines",
   "name_official": "Republic of the Philippines",
@@ -4073,7 +4073,7 @@
  {
   "cca2": "PW",
   "cca3": "PLW",
-  "ccn3": 585.0,
+  "ccn3": "585",
   "cioc": "PLW",
   "name_common": "Palau",
   "name_official": "Republic of Palau",
@@ -4096,7 +4096,7 @@
  {
   "cca2": "PG",
   "cca3": "PNG",
-  "ccn3": 598.0,
+  "ccn3": "598",
   "cioc": "PNG",
   "name_common": "Papua New Guinea",
   "name_official": "Independent State of Papua New Guinea",
@@ -4119,7 +4119,7 @@
  {
   "cca2": "PL",
   "cca3": "POL",
-  "ccn3": 616.0,
+  "ccn3": "616",
   "cioc": "POL",
   "name_common": "Poland",
   "name_official": "Republic of Poland",
@@ -4142,7 +4142,7 @@
  {
   "cca2": "PR",
   "cca3": "PRI",
-  "ccn3": 630.0,
+  "ccn3": "630",
   "cioc": "PUR",
   "name_common": "Puerto Rico",
   "name_official": "Commonwealth of Puerto Rico",
@@ -4165,7 +4165,7 @@
  {
   "cca2": "KP",
   "cca3": "PRK",
-  "ccn3": 408.0,
+  "ccn3": "408",
   "cioc": "PRK",
   "name_common": "North Korea",
   "name_official": "Democratic People's Republic of Korea",
@@ -4188,7 +4188,7 @@
  {
   "cca2": "PT",
   "cca3": "PRT",
-  "ccn3": 620.0,
+  "ccn3": "620",
   "cioc": "POR",
   "name_common": "Portugal",
   "name_official": "Portuguese Republic",
@@ -4211,7 +4211,7 @@
  {
   "cca2": "PY",
   "cca3": "PRY",
-  "ccn3": 600.0,
+  "ccn3": "600",
   "cioc": "PAR",
   "name_common": "Paraguay",
   "name_official": "Republic of Paraguay",
@@ -4234,7 +4234,7 @@
  {
   "cca2": "PS",
   "cca3": "PSE",
-  "ccn3": 275.0,
+  "ccn3": "275",
   "cioc": "PLE",
   "name_common": "Palestine",
   "name_official": "State of Palestine",
@@ -4257,7 +4257,7 @@
  {
   "cca2": "PF",
   "cca3": "PYF",
-  "ccn3": 258.0,
+  "ccn3": "258",
   "cioc": null,
   "name_common": "French Polynesia",
   "name_official": "French Polynesia",
@@ -4280,7 +4280,7 @@
  {
   "cca2": "QA",
   "cca3": "QAT",
-  "ccn3": 634.0,
+  "ccn3": "634",
   "cioc": "QAT",
   "name_common": "Qatar",
   "name_official": "State of Qatar",
@@ -4303,7 +4303,7 @@
  {
   "cca2": "RE",
   "cca3": "REU",
-  "ccn3": 638.0,
+  "ccn3": "638",
   "cioc": null,
   "name_common": "Réunion",
   "name_official": "Réunion Island",
@@ -4326,7 +4326,7 @@
  {
   "cca2": "RO",
   "cca3": "ROU",
-  "ccn3": 642.0,
+  "ccn3": "642",
   "cioc": "ROU",
   "name_common": "Romania",
   "name_official": "Romania",
@@ -4349,7 +4349,7 @@
  {
   "cca2": "RU",
   "cca3": "RUS",
-  "ccn3": 643.0,
+  "ccn3": "643",
   "cioc": "RUS",
   "name_common": "Russia",
   "name_official": "Russian Federation",
@@ -4372,7 +4372,7 @@
  {
   "cca2": "RW",
   "cca3": "RWA",
-  "ccn3": 646.0,
+  "ccn3": "646",
   "cioc": "RWA",
   "name_common": "Rwanda",
   "name_official": "Republic of Rwanda",
@@ -4395,7 +4395,7 @@
  {
   "cca2": "SA",
   "cca3": "SAU",
-  "ccn3": 682.0,
+  "ccn3": "682",
   "cioc": "KSA",
   "name_common": "Saudi Arabia",
   "name_official": "Kingdom of Saudi Arabia",
@@ -4418,7 +4418,7 @@
  {
   "cca2": "SD",
   "cca3": "SDN",
-  "ccn3": 729.0,
+  "ccn3": "729",
   "cioc": "SUD",
   "name_common": "Sudan",
   "name_official": "Republic of the Sudan",
@@ -4441,7 +4441,7 @@
  {
   "cca2": "SN",
   "cca3": "SEN",
-  "ccn3": 686.0,
+  "ccn3": "686",
   "cioc": "SEN",
   "name_common": "Senegal",
   "name_official": "Republic of Senegal",
@@ -4464,7 +4464,7 @@
  {
   "cca2": "SG",
   "cca3": "SGP",
-  "ccn3": 702.0,
+  "ccn3": "702",
   "cioc": "SGP",
   "name_common": "Singapore",
   "name_official": "Republic of Singapore",
@@ -4487,7 +4487,7 @@
  {
   "cca2": "GS",
   "cca3": "SGS",
-  "ccn3": 239.0,
+  "ccn3": "239",
   "cioc": null,
   "name_common": "South Georgia",
   "name_official": "South Georgia and the South Sandwich Islands",
@@ -4510,7 +4510,7 @@
  {
   "cca2": "SH",
   "cca3": "SHN",
-  "ccn3": 654.0,
+  "ccn3": "654",
   "cioc": null,
   "name_common": "Saint Helena, Ascension and Tristan da Cunha",
   "name_official": "Saint Helena, Ascension and Tristan da Cunha",
@@ -4533,7 +4533,7 @@
  {
   "cca2": "SJ",
   "cca3": "SJM",
-  "ccn3": 744.0,
+  "ccn3": "744",
   "cioc": null,
   "name_common": "Svalbard and Jan Mayen",
   "name_official": "Svalbard og Jan Mayen",
@@ -4556,7 +4556,7 @@
  {
   "cca2": "SB",
   "cca3": "SLB",
-  "ccn3": 90.0,
+  "ccn3": "090",
   "cioc": "SOL",
   "name_common": "Solomon Islands",
   "name_official": "Solomon Islands",
@@ -4579,7 +4579,7 @@
  {
   "cca2": "SL",
   "cca3": "SLE",
-  "ccn3": 694.0,
+  "ccn3": "694",
   "cioc": "SLE",
   "name_common": "Sierra Leone",
   "name_official": "Republic of Sierra Leone",
@@ -4602,7 +4602,7 @@
  {
   "cca2": "SV",
   "cca3": "SLV",
-  "ccn3": 222.0,
+  "ccn3": "222",
   "cioc": "ESA",
   "name_common": "El Salvador",
   "name_official": "Republic of El Salvador",
@@ -4625,7 +4625,7 @@
  {
   "cca2": "SM",
   "cca3": "SMR",
-  "ccn3": 674.0,
+  "ccn3": "674",
   "cioc": "SMR",
   "name_common": "San Marino",
   "name_official": "Most Serene Republic of San Marino",
@@ -4648,7 +4648,7 @@
  {
   "cca2": "SO",
   "cca3": "SOM",
-  "ccn3": 706.0,
+  "ccn3": "706",
   "cioc": "SOM",
   "name_common": "Somalia",
   "name_official": "Federal Republic of Somalia",
@@ -4671,7 +4671,7 @@
  {
   "cca2": "PM",
   "cca3": "SPM",
-  "ccn3": 666.0,
+  "ccn3": "666",
   "cioc": null,
   "name_common": "Saint Pierre and Miquelon",
   "name_official": "Saint Pierre and Miquelon",
@@ -4694,7 +4694,7 @@
  {
   "cca2": "RS",
   "cca3": "SRB",
-  "ccn3": 688.0,
+  "ccn3": "688",
   "cioc": "SRB",
   "name_common": "Serbia",
   "name_official": "Republic of Serbia",
@@ -4717,7 +4717,7 @@
  {
   "cca2": "SS",
   "cca3": "SSD",
-  "ccn3": 728.0,
+  "ccn3": "728",
   "cioc": null,
   "name_common": "South Sudan",
   "name_official": "Republic of South Sudan",
@@ -4740,7 +4740,7 @@
  {
   "cca2": "ST",
   "cca3": "STP",
-  "ccn3": 678.0,
+  "ccn3": "678",
   "cioc": "STP",
   "name_common": "São Tomé and Príncipe",
   "name_official": "Democratic Republic of São Tomé and Príncipe",
@@ -4763,7 +4763,7 @@
  {
   "cca2": "SR",
   "cca3": "SUR",
-  "ccn3": 740.0,
+  "ccn3": "740",
   "cioc": "SUR",
   "name_common": "Suriname",
   "name_official": "Republic of Suriname",
@@ -4786,7 +4786,7 @@
  {
   "cca2": "SK",
   "cca3": "SVK",
-  "ccn3": 703.0,
+  "ccn3": "703",
   "cioc": "SVK",
   "name_common": "Slovakia",
   "name_official": "Slovak Republic",
@@ -4809,7 +4809,7 @@
  {
   "cca2": "SI",
   "cca3": "SVN",
-  "ccn3": 705.0,
+  "ccn3": "705",
   "cioc": "SLO",
   "name_common": "Slovenia",
   "name_official": "Republic of Slovenia",
@@ -4832,7 +4832,7 @@
  {
   "cca2": "SE",
   "cca3": "SWE",
-  "ccn3": 752.0,
+  "ccn3": "752",
   "cioc": "SWE",
   "name_common": "Sweden",
   "name_official": "Kingdom of Sweden",
@@ -4855,7 +4855,7 @@
  {
   "cca2": "SZ",
   "cca3": "SWZ",
-  "ccn3": 748.0,
+  "ccn3": "748",
   "cioc": "SWZ",
   "name_common": "Eswatini",
   "name_official": "Kingdom of Eswatini",
@@ -4878,7 +4878,7 @@
  {
   "cca2": "SX",
   "cca3": "SXM",
-  "ccn3": 534.0,
+  "ccn3": "534",
   "cioc": null,
   "name_common": "Sint Maarten",
   "name_official": "Sint Maarten",
@@ -4901,7 +4901,7 @@
  {
   "cca2": "SC",
   "cca3": "SYC",
-  "ccn3": 690.0,
+  "ccn3": "690",
   "cioc": "SEY",
   "name_common": "Seychelles",
   "name_official": "Republic of Seychelles",
@@ -4924,7 +4924,7 @@
  {
   "cca2": "SY",
   "cca3": "SYR",
-  "ccn3": 760.0,
+  "ccn3": "760",
   "cioc": "SYR",
   "name_common": "Syria",
   "name_official": "Syrian Arab Republic",
@@ -4947,7 +4947,7 @@
  {
   "cca2": "TC",
   "cca3": "TCA",
-  "ccn3": 796.0,
+  "ccn3": "796",
   "cioc": null,
   "name_common": "Turks and Caicos Islands",
   "name_official": "Turks and Caicos Islands",
@@ -4970,7 +4970,7 @@
  {
   "cca2": "TD",
   "cca3": "TCD",
-  "ccn3": 148.0,
+  "ccn3": "148",
   "cioc": "CHA",
   "name_common": "Chad",
   "name_official": "Republic of Chad",
@@ -4993,7 +4993,7 @@
  {
   "cca2": "TG",
   "cca3": "TGO",
-  "ccn3": 768.0,
+  "ccn3": "768",
   "cioc": "TOG",
   "name_common": "Togo",
   "name_official": "Togolese Republic",
@@ -5016,7 +5016,7 @@
  {
   "cca2": "TH",
   "cca3": "THA",
-  "ccn3": 764.0,
+  "ccn3": "764",
   "cioc": "THA",
   "name_common": "Thailand",
   "name_official": "Kingdom of Thailand",
@@ -5039,7 +5039,7 @@
  {
   "cca2": "TJ",
   "cca3": "TJK",
-  "ccn3": 762.0,
+  "ccn3": "762",
   "cioc": "TJK",
   "name_common": "Tajikistan",
   "name_official": "Republic of Tajikistan",
@@ -5062,7 +5062,7 @@
  {
   "cca2": "TK",
   "cca3": "TKL",
-  "ccn3": 772.0,
+  "ccn3": "772",
   "cioc": null,
   "name_common": "Tokelau",
   "name_official": "Tokelau",
@@ -5085,7 +5085,7 @@
  {
   "cca2": "TM",
   "cca3": "TKM",
-  "ccn3": 795.0,
+  "ccn3": "795",
   "cioc": "TKM",
   "name_common": "Turkmenistan",
   "name_official": "Turkmenistan",
@@ -5108,7 +5108,7 @@
  {
   "cca2": "TL",
   "cca3": "TLS",
-  "ccn3": 626.0,
+  "ccn3": "626",
   "cioc": "TLS",
   "name_common": "Timor-Leste",
   "name_official": "Democratic Republic of Timor-Leste",
@@ -5131,7 +5131,7 @@
  {
   "cca2": "TO",
   "cca3": "TON",
-  "ccn3": 776.0,
+  "ccn3": "776",
   "cioc": "TGA",
   "name_common": "Tonga",
   "name_official": "Kingdom of Tonga",
@@ -5154,7 +5154,7 @@
  {
   "cca2": "TT",
   "cca3": "TTO",
-  "ccn3": 780.0,
+  "ccn3": "780",
   "cioc": "TTO",
   "name_common": "Trinidad and Tobago",
   "name_official": "Republic of Trinidad and Tobago",
@@ -5177,7 +5177,7 @@
  {
   "cca2": "TN",
   "cca3": "TUN",
-  "ccn3": 788.0,
+  "ccn3": "788",
   "cioc": "TUN",
   "name_common": "Tunisia",
   "name_official": "Tunisian Republic",
@@ -5200,7 +5200,7 @@
  {
   "cca2": "TR",
   "cca3": "TUR",
-  "ccn3": 792.0,
+  "ccn3": "792",
   "cioc": "TUR",
   "name_common": "Türkiye",
   "name_official": "Republic of Türkiye",
@@ -5223,7 +5223,7 @@
  {
   "cca2": "TV",
   "cca3": "TUV",
-  "ccn3": 798.0,
+  "ccn3": "798",
   "cioc": "TUV",
   "name_common": "Tuvalu",
   "name_official": "Tuvalu",
@@ -5246,7 +5246,7 @@
  {
   "cca2": "TW",
   "cca3": "TWN",
-  "ccn3": 158.0,
+  "ccn3": "158",
   "cioc": "TPE",
   "name_common": "Taiwan",
   "name_official": "Republic of China (Taiwan)",
@@ -5269,7 +5269,7 @@
  {
   "cca2": "TZ",
   "cca3": "TZA",
-  "ccn3": 834.0,
+  "ccn3": "834",
   "cioc": "TAN",
   "name_common": "Tanzania",
   "name_official": "United Republic of Tanzania",
@@ -5292,7 +5292,7 @@
  {
   "cca2": "UG",
   "cca3": "UGA",
-  "ccn3": 800.0,
+  "ccn3": "800",
   "cioc": "UGA",
   "name_common": "Uganda",
   "name_official": "Republic of Uganda",
@@ -5315,7 +5315,7 @@
  {
   "cca2": "UA",
   "cca3": "UKR",
-  "ccn3": 804.0,
+  "ccn3": "804",
   "cioc": "UKR",
   "name_common": "Ukraine",
   "name_official": "Ukraine",
@@ -5338,7 +5338,7 @@
  {
   "cca2": "UM",
   "cca3": "UMI",
-  "ccn3": 581.0,
+  "ccn3": "581",
   "cioc": null,
   "name_common": "United States Minor Outlying Islands",
   "name_official": "United States Minor Outlying Islands",
@@ -5361,7 +5361,7 @@
  {
   "cca2": "UY",
   "cca3": "URY",
-  "ccn3": 858.0,
+  "ccn3": "858",
   "cioc": "URU",
   "name_common": "Uruguay",
   "name_official": "Oriental Republic of Uruguay",
@@ -5384,7 +5384,7 @@
  {
   "cca2": "US",
   "cca3": "USA",
-  "ccn3": 840.0,
+  "ccn3": "840",
   "cioc": "USA",
   "name_common": "United States",
   "name_official": "United States of America",
@@ -5407,7 +5407,7 @@
  {
   "cca2": "UZ",
   "cca3": "UZB",
-  "ccn3": 860.0,
+  "ccn3": "860",
   "cioc": "UZB",
   "name_common": "Uzbekistan",
   "name_official": "Republic of Uzbekistan",
@@ -5430,7 +5430,7 @@
  {
   "cca2": "VA",
   "cca3": "VAT",
-  "ccn3": 336.0,
+  "ccn3": "336",
   "cioc": null,
   "name_common": "Vatican City",
   "name_official": "Vatican City State",
@@ -5453,7 +5453,7 @@
  {
   "cca2": "VC",
   "cca3": "VCT",
-  "ccn3": 670.0,
+  "ccn3": "670",
   "cioc": "VIN",
   "name_common": "Saint Vincent and the Grenadines",
   "name_official": "Saint Vincent and the Grenadines",
@@ -5476,7 +5476,7 @@
  {
   "cca2": "VE",
   "cca3": "VEN",
-  "ccn3": 862.0,
+  "ccn3": "862",
   "cioc": "VEN",
   "name_common": "Venezuela",
   "name_official": "Bolivarian Republic of Venezuela",
@@ -5499,7 +5499,7 @@
  {
   "cca2": "VG",
   "cca3": "VGB",
-  "ccn3": 92.0,
+  "ccn3": "092",
   "cioc": "IVB",
   "name_common": "British Virgin Islands",
   "name_official": "Virgin Islands",
@@ -5522,7 +5522,7 @@
  {
   "cca2": "VI",
   "cca3": "VIR",
-  "ccn3": 850.0,
+  "ccn3": "850",
   "cioc": "ISV",
   "name_common": "United States Virgin Islands",
   "name_official": "Virgin Islands of the United States",
@@ -5545,7 +5545,7 @@
  {
   "cca2": "VN",
   "cca3": "VNM",
-  "ccn3": 704.0,
+  "ccn3": "704",
   "cioc": "VIE",
   "name_common": "Vietnam",
   "name_official": "Socialist Republic of Vietnam",
@@ -5568,7 +5568,7 @@
  {
   "cca2": "VU",
   "cca3": "VUT",
-  "ccn3": 548.0,
+  "ccn3": "548",
   "cioc": "VAN",
   "name_common": "Vanuatu",
   "name_official": "Republic of Vanuatu",
@@ -5591,7 +5591,7 @@
  {
   "cca2": "WF",
   "cca3": "WLF",
-  "ccn3": 876.0,
+  "ccn3": "876",
   "cioc": null,
   "name_common": "Wallis and Futuna",
   "name_official": "Territory of the Wallis and Futuna Islands",
@@ -5614,7 +5614,7 @@
  {
   "cca2": "WS",
   "cca3": "WSM",
-  "ccn3": 882.0,
+  "ccn3": "882",
   "cioc": "SAM",
   "name_common": "Samoa",
   "name_official": "Independent State of Samoa",
@@ -5660,7 +5660,7 @@
  {
   "cca2": "YE",
   "cca3": "YEM",
-  "ccn3": 887.0,
+  "ccn3": "887",
   "cioc": "YEM",
   "name_common": "Yemen",
   "name_official": "Republic of Yemen",
@@ -5683,7 +5683,7 @@
  {
   "cca2": "ZA",
   "cca3": "ZAF",
-  "ccn3": 710.0,
+  "ccn3": "710",
   "cioc": "RSA",
   "name_common": "South Africa",
   "name_official": "Republic of South Africa",
@@ -5706,7 +5706,7 @@
  {
   "cca2": "ZM",
   "cca3": "ZMB",
-  "ccn3": 894.0,
+  "ccn3": "894",
   "cioc": "ZAM",
   "name_common": "Zambia",
   "name_official": "Republic of Zambia",
@@ -5729,7 +5729,7 @@
  {
   "cca2": "ZW",
   "cca3": "ZWE",
-  "ccn3": 716.0,
+  "ccn3": "716",
   "cioc": "ZIM",
   "name_common": "Zimbabwe",
   "name_official": "Republic of Zimbabwe",

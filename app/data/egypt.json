@@ -8,6 +8,7 @@
    "silver": 1,
    "bronze": 1,
    "total": 4,
+   "efficiency_comparable": true,
    "population_year": null,
    "gdp_year": null,
    "medals_per_million": null
@@ -18,6 +19,7 @@
    "silver": 1,
    "bronze": 2,
    "total": 5,
+   "efficiency_comparable": true,
    "population_year": null,
    "gdp_year": null,
    "medals_per_million": null
@@ -28,6 +30,7 @@
    "silver": 2,
    "bronze": 1,
    "total": 5,
+   "efficiency_comparable": true,
    "population_year": null,
    "gdp_year": null,
    "medals_per_million": null
@@ -38,6 +41,7 @@
    "silver": 0,
    "bronze": 1,
    "total": 1,
+   "efficiency_comparable": true,
    "population_year": null,
    "gdp_year": null,
    "medals_per_million": null
@@ -48,9 +52,10 @@
    "silver": 1,
    "bronze": 1,
    "total": 2,
+   "efficiency_comparable": false,
    "population_year": 26896479.0,
    "gdp_year": 4206270352.22633,
-   "medals_per_million": 0.07435917541474481
+   "medals_per_million": null
   },
   {
    "games_year": 1984,
@@ -58,6 +63,7 @@
    "silver": 1,
    "bronze": 0,
    "total": 1,
+   "efficiency_comparable": true,
    "population_year": 49247334.0,
    "gdp_year": 33971188991.6147,
    "medals_per_million": 0.020305667713911173
@@ -68,6 +74,7 @@
    "silver": 1,
    "bronze": 3,
    "total": 5,
+   "efficiency_comparable": true,
    "population_year": 79477443.0,
    "gdp_year": 78782467532.4675,
    "medals_per_million": 0.06291093184766904
@@ -78,6 +85,7 @@
    "silver": 0,
    "bronze": 2,
    "total": 2,
+   "efficiency_comparable": true,
    "population_year": 85864789.0,
    "gdp_year": 162818181818.182,
    "medals_per_million": 0.023292434807008027
@@ -88,6 +96,7 @@
    "silver": 3,
    "bronze": 1,
    "total": 4,
+   "efficiency_comparable": true,
    "population_year": 93161001.0,
    "gdp_year": 279116666666.667,
    "medals_per_million": 0.04293642143239745
@@ -98,6 +107,7 @@
    "silver": 0,
    "bronze": 3,
    "total": 3,
+   "efficiency_comparable": true,
    "population_year": 101644589.0,
    "gdp_year": 332441717791.411,
    "medals_per_million": 0.029514606035742838
@@ -108,6 +118,7 @@
    "silver": 1,
    "bronze": 4,
    "total": 6,
+   "efficiency_comparable": true,
    "population_year": 109315124.0,
    "gdp_year": 383817841547.099,
    "medals_per_million": 0.054887190175075866
@@ -118,6 +129,7 @@
    "silver": 1,
    "bronze": 1,
    "total": 3,
+   "efficiency_comparable": true,
    "population_year": 116538258.0,
    "gdp_year": 389059910593.1,
    "medals_per_million": 0.025742619217802278
