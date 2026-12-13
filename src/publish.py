@@ -598,7 +598,6 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
         "HOST": cfg["app"]["host"],
         "PORT": cfg["app"]["port"],
         "REPO_URL": cfg["project"]["repo_url"],
-        "WEBSITE_URL": cfg["project"]["website_url"],
         "RAW_FILES": len(pd.read_csv(ROOT / cfg["paths"]["raw"] / "MANIFEST.csv")),
         "GENERATED_AT": _snapshot_stamp(cfg),
         "FIGURE_LIST": figure_list,

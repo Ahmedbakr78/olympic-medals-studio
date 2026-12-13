@@ -5,7 +5,6 @@ project:
   name: "Olympic Games Medals & Country Indicators"
   slug: "olympic_medals"
   repo_url: "https://github.com/Ahmedbakr78/olympic-medals-studio"
-  website_url: "https://ahmedbakr78.github.io/olympic-medals-studio/"
   # Personal twist parameter (assigned by the instructor).
   # The whole project is parameterised so another team can change it.
   twist:
