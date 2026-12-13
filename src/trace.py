@@ -102,6 +102,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--games", type=int)
     parser.add_argument("--team")
     parser.add_argument("--random", type=int, default=0)
+    parser.add_argument("--seed", type=int, help="seed for --random (default: a new seed each time, printed)")
     args = parser.parse_args(argv)
     cfg = load_config()
     medals = read_table(ROOT / cfg["paths"]["final"] / "olympic_medals.csv")
@@ -116,9 +117,10 @@ def main(argv: list[str] | None = None) -> None:
     if args.team:
         selected = selected[selected["team_name"].str.contains(args.team, case=False, na=False)]
     if args.random:
-        rng = random.Random(42)
+        seed = args.seed if args.seed is not None else random.randrange(10**6)
+        rng = random.Random(seed)
         selected = medals.iloc[rng.sample(range(len(medals)), min(args.random, len(medals)))]
-        print(f"(random seed 42, {len(selected)} rows)")
+        print(f"(random seed {seed}, {len(selected)} rows; repeat with --seed {seed})")
     elif args.games or args.team:
         selected = selected.head(5)
     else:
