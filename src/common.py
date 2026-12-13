@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
 import requests
 import yaml
 from requests.adapters import HTTPAdapter
@@ -20,6 +21,20 @@ ROOT = Path(__file__).resolve().parents[1]
 def load_config(path: str | Path = ROOT / "config.yaml") -> dict[str, Any]:
     with open(path, "r", encoding="utf-8") as fh:
         return yaml.safe_load(fh)
+
+
+# Identifier columns that must stay text: "004" is not 4, and Namibia's "NA" is not missing.
+CODE_COLUMNS = ("cca2", "cca3", "ccn3", "cioc", "mapped_cca3", "iso2", "country_code")
+
+
+def read_table(path: str | Path) -> pd.DataFrame:
+    """Read a pipeline CSV: code columns as strings, only the empty field is missing."""
+    return pd.read_csv(path, dtype={col: str for col in CODE_COLUMNS}, keep_default_na=False, na_values=[""])
+
+
+def blank_to_na(df: pd.DataFrame) -> pd.DataFrame:
+    """Treat empty strings as missing, so a full run profiles data like a CSV reload does."""
+    return df.replace("", float("nan"))
 
 
 def ensure_dirs(cfg: dict[str, Any]) -> None:

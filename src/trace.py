@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from .common import ROOT, load_config
+from .common import ROOT, load_config, read_table
 
 
 def _sha256(path: Path) -> str:
@@ -104,9 +104,9 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--random", type=int, default=0)
     args = parser.parse_args(argv)
     cfg = load_config()
-    medals = pd.read_csv(ROOT / cfg["paths"]["final"] / "olympic_medals.csv")
-    mapping = pd.read_csv(ROOT / cfg["paths"]["final"] / "team_mapping.csv")
-    indicators = pd.read_csv(ROOT / cfg["paths"]["final"] / "indicators_country_year.csv")
+    medals = read_table(ROOT / cfg["paths"]["final"] / "olympic_medals.csv")
+    mapping = read_table(ROOT / cfg["paths"]["final"] / "team_mapping.csv")
+    indicators = read_table(ROOT / cfg["paths"]["final"] / "indicators_country_year.csv")
     manifest = pd.read_csv(ROOT / cfg["paths"]["raw"] / "MANIFEST.csv")
     changelog = pd.read_csv(ROOT / cfg["paths"]["reports"] / "cleaning_changelog.csv")
 

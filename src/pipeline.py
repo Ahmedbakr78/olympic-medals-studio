@@ -14,7 +14,7 @@ from .analyze import analyze
 from .clean_countries import clean_countries
 from .clean_wikipedia import clean_wikipedia, wikipedia_page_dates
 from .clean_worldbank import clean_wb_country_metadata, clean_worldbank
-from .common import ROOT, PoliteClient, ensure_dirs, load_config, setup_logging
+from .common import ROOT, PoliteClient, blank_to_na, ensure_dirs, load_config, read_table, setup_logging
 from .fetch_countries import fetch_countries
 from .fetch_wikipedia import fetch_wikipedia
 from .fetch_worldbank import fetch_worldbank
@@ -34,10 +34,6 @@ STAGES = ["fetch", "clean", "mapping", "transform", "integrate", "analyze", "val
 def _save(df: pd.DataFrame, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, index=False, encoding="utf-8")
-
-
-def _load(path: Path) -> pd.DataFrame:
-    return pd.read_csv(path)
 
 
 def _raw_ready(cfg: dict[str, Any]) -> bool:
@@ -88,6 +84,8 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
     countries, countries_rej = clean_countries(cfg, logger)
     wb_kept, wb_rej, wb_meta = clean_worldbank(cfg, logger)
     wb_countries = clean_wb_country_metadata(cfg, logger)
+    medals_kept, medals_rej, countries, countries_rej, wb_countries = map(
+        blank_to_na, (medals_kept, medals_rej, countries, countries_rej, wb_countries))
     _save(medals_kept, interim / "medals_kept.csv")
     _save(medals_rej, rejected / "medals_rejected.csv")
     _save(countries, interim / "countries_cleaned.csv")
@@ -99,7 +97,7 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
     if stop_after == "clean":
         return
 
-    mapping = build_team_mapping(medals_kept, countries, cfg, logger)
+    mapping = blank_to_na(build_team_mapping(medals_kept, countries, cfg, logger))
     _save(mapping, interim / "team_mapping.csv")
     if stop_after == "mapping":
         return
@@ -160,21 +158,21 @@ def load_late_ctx(cfg: dict[str, Any], logger: logging.Logger) -> dict[str, Any]
     interim = ROOT / cfg["paths"]["interim"]
     rejected = ROOT / cfg["paths"]["rejected"]
     final = ROOT / cfg["paths"]["final"]
-    medals = _load(final / "olympic_medals.csv").rename(columns={"total_medals": "total_calc"})
-    medals_raw = pd.concat([_load(interim / "medals_kept.csv"), _load(rejected / "medals_rejected.csv")])
+    medals = read_table(final / "olympic_medals.csv").rename(columns={"total_medals": "total_calc"})
+    medals_raw = pd.concat([read_table(interim / "medals_kept.csv"), read_table(rejected / "medals_rejected.csv")])
     egypt = json.loads((ROOT / cfg["paths"]["app_data"] / "egypt.json").read_text(encoding="utf-8"))
     return {
         "medals": medals, "medals_raw": medals_raw,
-        "medals_kept": _load(interim / "medals_kept.csv"),
-        "medals_rejected": _load(rejected / "medals_rejected.csv"),
-        "mapping": _load(final / "team_mapping.csv"),
-        "countries": _load(final / "countries.csv"),
-        "countries_rejected": _load(rejected / "countries_rejected.csv"),
-        "indicators": _load(final / "indicators_country_year.csv"),
-        "wb_kept": _load(interim / "worldbank_long.csv"),
-        "wb_rejected": _load(rejected / "worldbank_rejected.csv"),
+        "medals_kept": read_table(interim / "medals_kept.csv"),
+        "medals_rejected": read_table(rejected / "medals_rejected.csv"),
+        "mapping": read_table(final / "team_mapping.csv"),
+        "countries": read_table(final / "countries.csv"),
+        "countries_rejected": read_table(rejected / "countries_rejected.csv"),
+        "indicators": read_table(final / "indicators_country_year.csv"),
+        "wb_kept": read_table(interim / "worldbank_long.csv"),
+        "wb_rejected": read_table(rejected / "worldbank_rejected.csv"),
         "merge_stats": json.loads((interim / "merge_stats.json").read_text(encoding="utf-8")),
-        "efficiency_ranking": _load(final / "efficiency_ranking.csv"),
+        "efficiency_ranking": read_table(final / "efficiency_ranking.csv"),
         "egypt_by_games": pd.DataFrame(egypt["by_games"]),
         "cfg": cfg,
     }
@@ -190,7 +188,7 @@ def run_late(cfg: dict[str, Any], logger: logging.Logger, stage: str) -> None:
     elif stage == "figures":
         make_figures(ctx, cfg, logger)
     else:
-        validation = _load(ROOT / cfg["paths"]["interim"] / "validation.csv")
+        validation = pd.read_csv(ROOT / cfg["paths"]["interim"] / "validation.csv", keep_default_na=False)
         fig_path = app_dir / "figures.json"
         figures = json.loads(fig_path.read_text(encoding="utf-8")) if fig_path.exists() else make_figures(ctx, cfg, logger)
         datasets = publish_datasets(ctx, cfg, logger)
