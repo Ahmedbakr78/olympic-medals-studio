@@ -81,6 +81,104 @@ FINAL_MEDAL_COLUMNS = [
 ]
 
 
+# Data dictionary: descriptions shared by several datasets, then per-dataset entries (these win).
+SHARED_COLUMNS = {
+    'games_year': ('Nominal year of the Summer Games (Tokyo 2020 keeps 2020); key for the World Bank merge', 'Raw: page list in config.yaml'),
+    'gold': ('Gold medals', 'Raw: Wikipedia medal table column Gold'),
+    'silver': ('Silver medals', 'Raw: Wikipedia medal table column Silver'),
+    'bronze': ('Bronze medals', 'Raw: Wikipedia medal table column Bronze'),
+    'team_name': ('Team name after removing host/medal-change markers and footnotes', 'Derived: cleaned from team_raw'),
+    'mapped_cca3': ('ISO3 code of the current country the team is mapped to; blank when unmapped', 'Derived: team mapping (src/team_mapping.py)'),
+    'mapped_country': ('Country name of the mapped code', 'Derived: team mapping (src/team_mapping.py)'),
+    'mapping_type': ('current / renamed / successor / multinational / defunct / unmapped', 'Derived: team mapping (src/team_mapping.py)'),
+    'country_name': ('Common name of the mapped country', 'Raw: countries metadata (mledoze) name.common'),
+    'region': ('World region', 'Raw: countries metadata (mledoze) region'),
+    'subregion': ('World subregion', 'Raw: countries metadata (mledoze) subregion'),
+    'flag_emoji': ('Flag emoji', 'Raw: countries metadata (mledoze) flag'),
+    'cca3': ('ISO 3166-1 alpha-3 country code (Kosovo is XKX)', 'Raw: countries metadata (mledoze) cca3'),
+    'population_year': ('Population of the mapped country in the Games year', 'Raw: World Bank SP.POP.TOTL'),
+    'gdp_year': ('GDP of the mapped country in the Games year, current US$', 'Raw: World Bank NY.GDP.MKTP.CD'),
+}
+DATASET_COLUMNS = {
+    'olympic_medals.csv': {
+        'games_label': ('Games name, e.g. 2024 Summer Olympics', 'Derived from games_year'),
+        'games_date_utc': ('Opening date of the Games, 00:00 UTC (Tokyo 2020 opened 2021-07-23)', 'Derived: fixed date table in src/dates.py'),
+        'team_raw': ('Team name exactly as scraped, including markers and footnotes', 'Raw: Wikipedia medal table team cell'),
+        'host_marker': ('True when the row carried the host-nation marker (*)', 'Derived from the marker in team_raw'),
+        'rank_official': ('Official rank shown in the table (ties share a rank)', 'Raw: Wikipedia medal table column Rank'),
+        'total_medals': ('Gold + silver + bronze, computed', 'Derived'),
+        'total_reported': ('Total as printed in the table', 'Raw: Wikipedia medal table column Total'),
+        'total_discrepancy': ('total_reported minus total_medals', 'Derived'),
+        'has_current_country': ('False for teams with no current country (multinational, defunct, unmapped)', 'Derived from the country merge'),
+        'layout': ('Table layout parser used (rank_nation / rank_noc)', 'Derived: scraper'),
+        'source_file': ('Cached raw page this row came from', 'Derived: provenance'),
+    },
+    'countries.csv': {
+        'cca2': ('ISO 3166-1 alpha-2 code', 'Raw: countries metadata (mledoze) cca2'),
+        'ccn3': ('ISO 3166-1 numeric code, kept as text with leading zeros', 'Raw: countries metadata (mledoze) ccn3'),
+        'cioc': ('IOC code of the country', 'Raw: countries metadata (mledoze) cioc'),
+        'name_common': ('Common English name', 'Raw: countries metadata (mledoze) name.common'),
+        'name_official': ('Official English name', 'Raw: countries metadata (mledoze) name.official'),
+        'name_ar': ('Arabic common name', 'Raw: countries metadata (mledoze) name.native.ara or translations.ara'),
+        'capital': ('Capital city or cities, separated by ;', 'Raw: countries metadata (mledoze) capital'),
+        'currency_code': ('First listed currency code', 'Raw: countries metadata (mledoze) currencies'),
+        'currency_name': ('Name of that currency', 'Raw: countries metadata (mledoze) currencies.name'),
+        'currency_symbol': ('Symbol of that currency', 'Raw: countries metadata (mledoze) currencies.symbol'),
+        'area_km2': ('Area in square kilometres', 'Raw: countries metadata (mledoze) area'),
+        'independent': ('Independent state flag', 'Raw: countries metadata (mledoze) independent'),
+        'un_member': ('United Nations member flag', 'Raw: countries metadata (mledoze) unMember'),
+        'name_ar_normalized': ('Arabic name with letter variants and diacritics normalised, for search', 'Derived from name_ar'),
+        'region_name': ('World Bank region', 'Raw: World Bank country API region.value'),
+        'income_level': ('World Bank income level', 'Raw: World Bank country API incomeLevel.value'),
+        'capital_city': ('Capital city as listed by the World Bank', 'Raw: World Bank country API capitalCity'),
+    },
+    'indicators_country_year.csv': {
+        'cca3': ('ISO3 country code', 'Raw: World Bank bulk CSV column Country Code'),
+        'wb_country_name': ('Country name used by the World Bank', 'Raw: World Bank bulk CSV column Country Name'),
+        'year': ('Indicator year', 'Derived: year columns reshaped to rows'),
+        'population': ('Total population', 'Raw: World Bank SP.POP.TOTL'),
+        'gdp': ('GDP, current US$', 'Raw: World Bank NY.GDP.MKTP.CD'),
+        'indicator_date_utc': ('31 December of the indicator year, UTC', 'Derived from year'),
+    },
+    'efficiency_ranking.csv': {
+        'cca3': ('ISO3 code of the country the team rows were aggregated into', 'Derived: team mapping (src/team_mapping.py)'),
+        'gold': ("Gold medals summed over the country's teams in the Games", 'Derived: sum of gold'),
+        'silver': ("Silver medals summed over the country's teams in the Games", 'Derived: sum of silver'),
+        'bronze': ("Bronze medals summed over the country's teams in the Games", 'Derived: sum of bronze'),
+        'total': ('Total medals of the country in the Games', 'Derived: sum of total_medals'),
+        'total_reported_sum': ('Gold + silver + bronze of this aggregated row (same value as total)', 'Derived'),
+        'team_rows': ('Distinct team names aggregated into this country-Games row', 'Derived'),
+        'historical_team_rows': ('Aggregated rows that came from a successor-type team', 'Derived'),
+        'efficiency_comparable': ('False when the row includes a successor or defunct team; then no efficiency metric', 'Derived from mapping_type'),
+        'medals_per_million': ('total / (population_year / 1e6); blank when not comparable or no population', 'Derived'),
+        'medals_per_billion_gdp': ('total / (gdp_year / 1e9); blank when not comparable or no GDP', 'Derived'),
+        'rank_per_million': ('Rank inside the Games by medals_per_million', 'Derived'),
+        'rank_per_billion_gdp': ('Rank inside the Games by medals_per_billion_gdp', 'Derived'),
+    },
+    'team_mapping.csv': {
+        'team_name': ('Distinct cleaned team name (one row per team)', 'Derived: cleaned from the Wikipedia medal table team cell'),
+        'team_raw_example': ('One raw spelling of this team', 'Raw: Wikipedia medal table team cell'),
+        'n_rows': ('Number of medal rows with this team name', 'Derived'),
+        'games_years_seen': ('Games years in which the team appears', 'Derived'),
+        'mapping_method': ('exact_name / curated_alias / fuzzy / fuzzy_rejected / unmapped', 'Derived: team mapping (src/team_mapping.py)'),
+        'confidence': ('Mapping confidence, 0-100', 'Derived: team mapping (src/team_mapping.py)'),
+        'reviewed': ('True when the mapping decision has been reviewed', 'Derived: team mapping (src/team_mapping.py)'),
+        'note': ('Reason for the mapping decision', 'Derived: team mapping (src/team_mapping.py)'),
+        'fuzzy_candidate': ('Closest country name by string similarity', 'Derived: team mapping (src/team_mapping.py)'),
+        'fuzzy_score': ('Similarity score of that candidate, 0-100', 'Derived: team mapping (src/team_mapping.py)'),
+        'fuzzy_decision': ('accepted / not_needed / reviewed_unmapped / rejected_after_review / below_threshold_needs_review', 'Derived: team mapping (src/team_mapping.py)'),
+    },
+}
+
+
+def column_description(dataset: str, column: str) -> tuple[str, str]:
+    """Description and source of a final column; a column without an entry stops the run."""
+    entry = DATASET_COLUMNS.get(dataset, {}).get(column) or SHARED_COLUMNS.get(column)
+    if entry is None:
+        raise KeyError(f"no data dictionary entry for {dataset}:{column}")
+    return entry
+
+
 def publish_datasets(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logger) -> dict[str, pd.DataFrame]:
     medals = ctx["medals"][FINAL_MEDAL_COLUMNS].copy()
     medals = medals.rename(columns={"total_calc": "total_medals"})
@@ -102,63 +200,10 @@ def publish_datasets(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.L
     logger.info("final datasets written: %s", ", ".join(datasets))
 
     # data dictionary
-    descriptions = {
-        "games_year": ("Year of the Summer Games", "Wikipedia"),
-        "games_label": ("Human readable Games name", "Derived"),
-        "games_date_utc": ("Reference instant inside the Games year, UTC", "Derived"),
-        "team_raw": ("Team name exactly as scraped, including markers and footnotes", "Wikipedia"),
-        "team_name": ("Team name after removing markers/footnotes", "Cleaned"),
-        "host_marker": ("True when the row carried the host-nation marker (*)", "Wikipedia"),
-        "rank_official": ("Official rank shown by Wikipedia (ties share a rank)", "Wikipedia"),
-        "gold": ("Gold medals", "Wikipedia"),
-        "silver": ("Silver medals", "Wikipedia"),
-        "bronze": ("Bronze medals", "Wikipedia"),
-        "total_medals": ("Gold + silver + bronze (computed)", "Derived"),
-        "total_reported": ("Total as printed in the table", "Wikipedia"),
-        "total_discrepancy": ("Reported total minus computed total", "Derived"),
-        "mapped_cca3": ("ISO3 of the current country mapped to the historical team", "Mapping"),
-        "mapped_country": ("Country name of the mapped team", "Mapping"),
-        "mapping_type": ("current / renamed / successor / multinational / defunct / unmapped", "Mapping"),
-        "country_name": ("Country name from the country dimension", "Countries metadata"),
-        "region": ("World region", "Countries metadata"),
-        "subregion": ("Subregion", "Countries metadata"),
-        "flag_emoji": ("Flag emoji", "Countries metadata"),
-        "population_year": ("Population of the country in the Games year", "World Bank"),
-        "gdp_year": ("GDP of the country in the Games year (current US$)", "World Bank"),
-        "has_current_country": ("False for historical/multinational teams with no current country", "Derived"),
-        "layout": ("Wikipedia table layout used (rank_nation / rank_noc)", "Scraper"),
-        "source_file": ("Raw cached Wikipedia page this row came from", "Provenance"),
-        "cca3": ("ISO3 country code", "Countries metadata"),
-        "cca2": ("ISO2 country code", "Countries metadata"),
-        "name_common": ("Common country name", "Countries metadata"),
-        "name_ar": ("Arabic common name (for search)", "Countries metadata"),
-        "capital": ("Capital city", "Countries metadata"),
-        "currency_code": ("Currency code", "Countries metadata"),
-        "year": ("Indicator year", "World Bank"),
-        "population": ("Population, total", "World Bank SP.POP.TOTL"),
-        "gdp": ("GDP, current US$", "World Bank NY.GDP.MKTP.CD"),
-        "indicator_date_utc": ("31 December of the indicator year, UTC", "Derived"),
-        "efficiency_comparable": ("False when the row includes a successor or defunct team; no efficiency metric then",
-                                  "Derived"),
-        "medals_per_million": ("Total medals / (population / 1e6); blank when not comparable", "Derived"),
-        "medals_per_billion_gdp": ("Total medals / (GDP / 1e9); blank when not comparable", "Derived"),
-        "rank_per_million": ("Rank inside the Games by medals per million", "Derived"),
-        "rank_per_billion_gdp": ("Rank inside the Games by medals per billion GDP", "Derived"),
-        "team_rows": ("Distinct original team rows aggregated into this country-Games row", "Derived"),
-        "historical_team_rows": ("Aggregated rows that came from a historical/successor team", "Derived"),
-        "mapping_method": ("exact_name / curated_alias / fuzzy / fuzzy_rejected / unmapped", "Mapping"),
-        "fuzzy_candidate": ("Closest country name by string similarity", "Mapping"),
-        "fuzzy_score": ("Similarity score 0-100 for the fuzzy candidate", "Mapping"),
-        "fuzzy_decision": ("accepted / not_needed / reviewed_unmapped / rejected_after_review / below_threshold_needs_review", "Mapping"),
-        "confidence": ("Mapping confidence 0-100", "Mapping"),
-        "reviewed": ("True when a human reviewed the mapping decision", "Mapping"),
-        "note": ("Reason for the mapping decision", "Mapping"),
-        "income_level": ("World Bank income level", "World Bank country API"),
-    }
     dictionary_rows = []
     for name, df in datasets.items():
         for col in df.columns:
-            desc, source = descriptions.get(col, ("Dataset column - see README and reports", "Derived"))
+            desc, source = column_description(name, col)
             dictionary_rows.append({"dataset": name, "column": col, "dtype": str(df[col].dtype),
                                     "description": desc, "source": source})
     dictionary = pd.DataFrame(dictionary_rows)

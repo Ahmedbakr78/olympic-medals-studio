@@ -3,77 +3,77 @@
   "dataset": "olympic_medals.csv",
   "column": "games_year",
   "dtype": "int64",
-  "description": "Year of the Summer Games",
-  "source": "Wikipedia"
+  "description": "Nominal year of the Summer Games (Tokyo 2020 keeps 2020); key for the World Bank merge",
+  "source": "Raw: page list in config.yaml"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "games_label",
   "dtype": "str",
-  "description": "Human readable Games name",
-  "source": "Derived"
+  "description": "Games name, e.g. 2024 Summer Olympics",
+  "source": "Derived from games_year"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "games_date_utc",
   "dtype": "str",
-  "description": "Reference instant inside the Games year, UTC",
-  "source": "Derived"
+  "description": "Opening date of the Games, 00:00 UTC (Tokyo 2020 opened 2021-07-23)",
+  "source": "Derived: fixed date table in src/dates.py"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "team_raw",
   "dtype": "str",
   "description": "Team name exactly as scraped, including markers and footnotes",
-  "source": "Wikipedia"
+  "source": "Raw: Wikipedia medal table team cell"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "team_name",
   "dtype": "str",
-  "description": "Team name after removing markers/footnotes",
-  "source": "Cleaned"
+  "description": "Team name after removing host/medal-change markers and footnotes",
+  "source": "Derived: cleaned from team_raw"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "host_marker",
   "dtype": "bool",
   "description": "True when the row carried the host-nation marker (*)",
-  "source": "Wikipedia"
+  "source": "Derived from the marker in team_raw"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "rank_official",
   "dtype": "float64",
-  "description": "Official rank shown by Wikipedia (ties share a rank)",
-  "source": "Wikipedia"
+  "description": "Official rank shown in the table (ties share a rank)",
+  "source": "Raw: Wikipedia medal table column Rank"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "gold",
   "dtype": "int64",
   "description": "Gold medals",
-  "source": "Wikipedia"
+  "source": "Raw: Wikipedia medal table column Gold"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "silver",
   "dtype": "int64",
   "description": "Silver medals",
-  "source": "Wikipedia"
+  "source": "Raw: Wikipedia medal table column Silver"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "bronze",
   "dtype": "int64",
   "description": "Bronze medals",
-  "source": "Wikipedia"
+  "source": "Raw: Wikipedia medal table column Bronze"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "total_medals",
   "dtype": "int64",
-  "description": "Gold + silver + bronze (computed)",
+  "description": "Gold + silver + bronze, computed",
   "source": "Derived"
  },
  {
@@ -81,524 +81,524 @@
   "column": "total_reported",
   "dtype": "int64",
   "description": "Total as printed in the table",
-  "source": "Wikipedia"
+  "source": "Raw: Wikipedia medal table column Total"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "total_discrepancy",
   "dtype": "int64",
-  "description": "Reported total minus computed total",
+  "description": "total_reported minus total_medals",
   "source": "Derived"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "mapped_cca3",
   "dtype": "str",
-  "description": "ISO3 of the current country mapped to the historical team",
-  "source": "Mapping"
+  "description": "ISO3 code of the current country the team is mapped to; blank when unmapped",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "mapped_country",
   "dtype": "str",
-  "description": "Country name of the mapped team",
-  "source": "Mapping"
+  "description": "Country name of the mapped code",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "mapping_type",
   "dtype": "str",
   "description": "current / renamed / successor / multinational / defunct / unmapped",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "country_name",
   "dtype": "str",
-  "description": "Country name from the country dimension",
-  "source": "Countries metadata"
+  "description": "Common name of the mapped country",
+  "source": "Raw: countries metadata (mledoze) name.common"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "region",
   "dtype": "str",
   "description": "World region",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) region"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "subregion",
   "dtype": "str",
-  "description": "Subregion",
-  "source": "Countries metadata"
+  "description": "World subregion",
+  "source": "Raw: countries metadata (mledoze) subregion"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "flag_emoji",
   "dtype": "str",
   "description": "Flag emoji",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) flag"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "population_year",
   "dtype": "float64",
-  "description": "Population of the country in the Games year",
-  "source": "World Bank"
+  "description": "Population of the mapped country in the Games year",
+  "source": "Raw: World Bank SP.POP.TOTL"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "gdp_year",
   "dtype": "float64",
-  "description": "GDP of the country in the Games year (current US$)",
-  "source": "World Bank"
+  "description": "GDP of the mapped country in the Games year, current US$",
+  "source": "Raw: World Bank NY.GDP.MKTP.CD"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "has_current_country",
   "dtype": "bool",
-  "description": "False for historical/multinational teams with no current country",
-  "source": "Derived"
+  "description": "False for teams with no current country (multinational, defunct, unmapped)",
+  "source": "Derived from the country merge"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "layout",
   "dtype": "str",
-  "description": "Wikipedia table layout used (rank_nation / rank_noc)",
-  "source": "Scraper"
+  "description": "Table layout parser used (rank_nation / rank_noc)",
+  "source": "Derived: scraper"
  },
  {
   "dataset": "olympic_medals.csv",
   "column": "source_file",
   "dtype": "str",
-  "description": "Raw cached Wikipedia page this row came from",
-  "source": "Provenance"
+  "description": "Cached raw page this row came from",
+  "source": "Derived: provenance"
  },
  {
   "dataset": "countries.csv",
   "column": "cca2",
   "dtype": "str",
-  "description": "ISO2 country code",
-  "source": "Countries metadata"
+  "description": "ISO 3166-1 alpha-2 code",
+  "source": "Raw: countries metadata (mledoze) cca2"
  },
  {
   "dataset": "countries.csv",
   "column": "cca3",
   "dtype": "str",
-  "description": "ISO3 country code",
-  "source": "Countries metadata"
+  "description": "ISO 3166-1 alpha-3 country code (Kosovo is XKX)",
+  "source": "Raw: countries metadata (mledoze) cca3"
  },
  {
   "dataset": "countries.csv",
   "column": "ccn3",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "ISO 3166-1 numeric code, kept as text with leading zeros",
+  "source": "Raw: countries metadata (mledoze) ccn3"
  },
  {
   "dataset": "countries.csv",
   "column": "cioc",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "IOC code of the country",
+  "source": "Raw: countries metadata (mledoze) cioc"
  },
  {
   "dataset": "countries.csv",
   "column": "name_common",
   "dtype": "str",
-  "description": "Common country name",
-  "source": "Countries metadata"
+  "description": "Common English name",
+  "source": "Raw: countries metadata (mledoze) name.common"
  },
  {
   "dataset": "countries.csv",
   "column": "name_official",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Official English name",
+  "source": "Raw: countries metadata (mledoze) name.official"
  },
  {
   "dataset": "countries.csv",
   "column": "name_ar",
   "dtype": "str",
-  "description": "Arabic common name (for search)",
-  "source": "Countries metadata"
+  "description": "Arabic common name",
+  "source": "Raw: countries metadata (mledoze) name.native.ara or translations.ara"
  },
  {
   "dataset": "countries.csv",
   "column": "region",
   "dtype": "str",
   "description": "World region",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) region"
  },
  {
   "dataset": "countries.csv",
   "column": "subregion",
   "dtype": "str",
-  "description": "Subregion",
-  "source": "Countries metadata"
+  "description": "World subregion",
+  "source": "Raw: countries metadata (mledoze) subregion"
  },
  {
   "dataset": "countries.csv",
   "column": "capital",
   "dtype": "str",
-  "description": "Capital city",
-  "source": "Countries metadata"
+  "description": "Capital city or cities, separated by ;",
+  "source": "Raw: countries metadata (mledoze) capital"
  },
  {
   "dataset": "countries.csv",
   "column": "currency_code",
   "dtype": "str",
-  "description": "Currency code",
-  "source": "Countries metadata"
+  "description": "First listed currency code",
+  "source": "Raw: countries metadata (mledoze) currencies"
  },
  {
   "dataset": "countries.csv",
   "column": "currency_name",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Name of that currency",
+  "source": "Raw: countries metadata (mledoze) currencies.name"
  },
  {
   "dataset": "countries.csv",
   "column": "currency_symbol",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Symbol of that currency",
+  "source": "Raw: countries metadata (mledoze) currencies.symbol"
  },
  {
   "dataset": "countries.csv",
   "column": "flag_emoji",
   "dtype": "str",
   "description": "Flag emoji",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) flag"
  },
  {
   "dataset": "countries.csv",
   "column": "area_km2",
   "dtype": "float64",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Area in square kilometres",
+  "source": "Raw: countries metadata (mledoze) area"
  },
  {
   "dataset": "countries.csv",
   "column": "independent",
   "dtype": "object",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Independent state flag",
+  "source": "Raw: countries metadata (mledoze) independent"
  },
  {
   "dataset": "countries.csv",
   "column": "un_member",
   "dtype": "bool",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "United Nations member flag",
+  "source": "Raw: countries metadata (mledoze) unMember"
  },
  {
   "dataset": "countries.csv",
   "column": "name_ar_normalized",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Arabic name with letter variants and diacritics normalised, for search",
+  "source": "Derived from name_ar"
  },
  {
   "dataset": "countries.csv",
   "column": "region_name",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "World Bank region",
+  "source": "Raw: World Bank country API region.value"
  },
  {
   "dataset": "countries.csv",
   "column": "income_level",
   "dtype": "str",
   "description": "World Bank income level",
-  "source": "World Bank country API"
+  "source": "Raw: World Bank country API incomeLevel.value"
  },
  {
   "dataset": "countries.csv",
   "column": "capital_city",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Capital city as listed by the World Bank",
+  "source": "Raw: World Bank country API capitalCity"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "cca3",
   "dtype": "str",
   "description": "ISO3 country code",
-  "source": "Countries metadata"
+  "source": "Raw: World Bank bulk CSV column Country Code"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "wb_country_name",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Country name used by the World Bank",
+  "source": "Raw: World Bank bulk CSV column Country Name"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "year",
   "dtype": "int64",
   "description": "Indicator year",
-  "source": "World Bank"
+  "source": "Derived: year columns reshaped to rows"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "gdp",
   "dtype": "float64",
   "description": "GDP, current US$",
-  "source": "World Bank NY.GDP.MKTP.CD"
+  "source": "Raw: World Bank NY.GDP.MKTP.CD"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "population",
   "dtype": "float64",
-  "description": "Population, total",
-  "source": "World Bank SP.POP.TOTL"
+  "description": "Total population",
+  "source": "Raw: World Bank SP.POP.TOTL"
  },
  {
   "dataset": "indicators_country_year.csv",
   "column": "indicator_date_utc",
   "dtype": "str",
   "description": "31 December of the indicator year, UTC",
-  "source": "Derived"
+  "source": "Derived from year"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "games_year",
   "dtype": "int64",
-  "description": "Year of the Summer Games",
-  "source": "Wikipedia"
+  "description": "Nominal year of the Summer Games (Tokyo 2020 keeps 2020); key for the World Bank merge",
+  "source": "Raw: page list in config.yaml"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "cca3",
   "dtype": "str",
-  "description": "ISO3 country code",
-  "source": "Countries metadata"
+  "description": "ISO3 code of the country the team rows were aggregated into",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "country_name",
   "dtype": "str",
-  "description": "Country name from the country dimension",
-  "source": "Countries metadata"
+  "description": "Common name of the mapped country",
+  "source": "Raw: countries metadata (mledoze) name.common"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "region",
   "dtype": "str",
   "description": "World region",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) region"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "subregion",
   "dtype": "str",
-  "description": "Subregion",
-  "source": "Countries metadata"
+  "description": "World subregion",
+  "source": "Raw: countries metadata (mledoze) subregion"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "flag_emoji",
   "dtype": "str",
   "description": "Flag emoji",
-  "source": "Countries metadata"
+  "source": "Raw: countries metadata (mledoze) flag"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "gold",
   "dtype": "int64",
-  "description": "Gold medals",
-  "source": "Wikipedia"
+  "description": "Gold medals summed over the country's teams in the Games",
+  "source": "Derived: sum of gold"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "silver",
   "dtype": "int64",
-  "description": "Silver medals",
-  "source": "Wikipedia"
+  "description": "Silver medals summed over the country's teams in the Games",
+  "source": "Derived: sum of silver"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "bronze",
   "dtype": "int64",
-  "description": "Bronze medals",
-  "source": "Wikipedia"
+  "description": "Bronze medals summed over the country's teams in the Games",
+  "source": "Derived: sum of bronze"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "total",
   "dtype": "int64",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "Total medals of the country in the Games",
+  "source": "Derived: sum of total_medals"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "team_rows",
   "dtype": "int64",
-  "description": "Distinct original team rows aggregated into this country-Games row",
+  "description": "Distinct team names aggregated into this country-Games row",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "historical_team_rows",
   "dtype": "int64",
-  "description": "Aggregated rows that came from a historical/successor team",
+  "description": "Aggregated rows that came from a successor-type team",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "efficiency_comparable",
   "dtype": "bool",
-  "description": "False when the row includes a successor or defunct team; no efficiency metric then",
-  "source": "Derived"
+  "description": "False when the row includes a successor or defunct team; then no efficiency metric",
+  "source": "Derived from mapping_type"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "total_reported_sum",
   "dtype": "int64",
-  "description": "Dataset column - see README and reports",
+  "description": "Gold + silver + bronze of this aggregated row (same value as total)",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "population_year",
   "dtype": "float64",
-  "description": "Population of the country in the Games year",
-  "source": "World Bank"
+  "description": "Population of the mapped country in the Games year",
+  "source": "Raw: World Bank SP.POP.TOTL"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "gdp_year",
   "dtype": "float64",
-  "description": "GDP of the country in the Games year (current US$)",
-  "source": "World Bank"
+  "description": "GDP of the mapped country in the Games year, current US$",
+  "source": "Raw: World Bank NY.GDP.MKTP.CD"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "medals_per_million",
   "dtype": "float64",
-  "description": "Total medals / (population / 1e6); blank when not comparable",
+  "description": "total / (population_year / 1e6); blank when not comparable or no population",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "medals_per_billion_gdp",
   "dtype": "float64",
-  "description": "Total medals / (GDP / 1e9); blank when not comparable",
+  "description": "total / (gdp_year / 1e9); blank when not comparable or no GDP",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "rank_per_million",
   "dtype": "float64",
-  "description": "Rank inside the Games by medals per million",
+  "description": "Rank inside the Games by medals_per_million",
   "source": "Derived"
  },
  {
   "dataset": "efficiency_ranking.csv",
   "column": "rank_per_billion_gdp",
   "dtype": "float64",
-  "description": "Rank inside the Games by medals per billion GDP",
+  "description": "Rank inside the Games by medals_per_billion_gdp",
   "source": "Derived"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "team_name",
   "dtype": "str",
-  "description": "Team name after removing markers/footnotes",
-  "source": "Cleaned"
+  "description": "Distinct cleaned team name (one row per team)",
+  "source": "Derived: cleaned from the Wikipedia medal table team cell"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "team_raw_example",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
-  "source": "Derived"
+  "description": "One raw spelling of this team",
+  "source": "Raw: Wikipedia medal table team cell"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "n_rows",
   "dtype": "int64",
-  "description": "Dataset column - see README and reports",
+  "description": "Number of medal rows with this team name",
   "source": "Derived"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "games_years_seen",
   "dtype": "str",
-  "description": "Dataset column - see README and reports",
+  "description": "Games years in which the team appears",
   "source": "Derived"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "mapped_cca3",
   "dtype": "str",
-  "description": "ISO3 of the current country mapped to the historical team",
-  "source": "Mapping"
+  "description": "ISO3 code of the current country the team is mapped to; blank when unmapped",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "mapped_country",
   "dtype": "str",
-  "description": "Country name of the mapped team",
-  "source": "Mapping"
+  "description": "Country name of the mapped code",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "mapping_type",
   "dtype": "str",
   "description": "current / renamed / successor / multinational / defunct / unmapped",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "mapping_method",
   "dtype": "str",
   "description": "exact_name / curated_alias / fuzzy / fuzzy_rejected / unmapped",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "confidence",
   "dtype": "float64",
-  "description": "Mapping confidence 0-100",
-  "source": "Mapping"
+  "description": "Mapping confidence, 0-100",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "reviewed",
   "dtype": "bool",
-  "description": "True when a human reviewed the mapping decision",
-  "source": "Mapping"
+  "description": "True when the mapping decision has been reviewed",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "note",
   "dtype": "str",
   "description": "Reason for the mapping decision",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "fuzzy_candidate",
   "dtype": "str",
   "description": "Closest country name by string similarity",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "fuzzy_score",
   "dtype": "float64",
-  "description": "Similarity score 0-100 for the fuzzy candidate",
-  "source": "Mapping"
+  "description": "Similarity score of that candidate, 0-100",
+  "source": "Derived: team mapping (src/team_mapping.py)"
  },
  {
   "dataset": "team_mapping.csv",
   "column": "fuzzy_decision",
   "dtype": "str",
   "description": "accepted / not_needed / reviewed_unmapped / rejected_after_review / below_threshold_needs_review",
-  "source": "Mapping"
+  "source": "Derived: team mapping (src/team_mapping.py)"
  }
 ]
