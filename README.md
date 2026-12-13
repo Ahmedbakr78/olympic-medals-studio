@@ -11,6 +11,7 @@
 [![Medal rows](https://img.shields.io/badge/medal%20rows-1,431-0f6b53)](#-row-counts)
 [![Games](https://img.shields.io/badge/Summer%20Games-30-c2761b)](#-row-counts)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![CI](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml)
 
 **[🌐 Live project site](https://ahmedbakr78.github.io/olympic-medals-studio/)** · **[📊 Dashboard](#-the-dashboard-app)** · **[📁 Repository](https://github.com/Ahmedbakr78/olympic-medals-studio)** · **[📄 Reports](reports/)**
 
@@ -393,4 +394,4 @@ Released under the [MIT License](LICENSE).
 }}
 ```
 
-<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T15:43:27Z</sub></div>
+<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T15:47:05Z</sub></div>

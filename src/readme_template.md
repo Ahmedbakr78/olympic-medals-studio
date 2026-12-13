@@ -11,6 +11,7 @@
 [![Medal rows](https://img.shields.io/badge/medal%20rows-@@MEDALS@@-0f6b53)](#-row-counts)
 [![Games](https://img.shields.io/badge/Summer%20Games-@@GAMES@@-c2761b)](#-row-counts)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![CI](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml)
 
 **[🌐 Live project site](@@WEBSITE_URL@@)** · **[📊 Dashboard](#-the-dashboard-app)** · **[📁 Repository](@@REPO_URL@@)** · **[📄 Reports](reports/)**
 
