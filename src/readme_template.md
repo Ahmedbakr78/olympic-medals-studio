@@ -1,58 +1,7 @@
-<div align="center">
-
 # Olympic Medals Studio
 
-**30 Summer Games · 3 heterogeneous public sources · 1 tidy dataset · 19 automated checks**
-
-[![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://python.org)
-[![pandas](https://img.shields.io/badge/pandas-3.1-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![Flask](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com)
-[![Validation](https://img.shields.io/badge/validation-@@VALIDATION_PASSED@@%2F@@VALIDATION_TOTAL@@-success)](#-validation)
-[![Medal rows](https://img.shields.io/badge/medal%20rows-@@MEDALS@@-0f6b53)](#-row-counts)
-[![Games](https://img.shields.io/badge/Summer%20Games-@@GAMES@@-c2761b)](#-row-counts)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
-[![CI](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml)
-
-**[Live project site](@@WEBSITE_URL@@)** · **[Dashboard](#the-dashboard-app)** · **[Repository](@@REPO_URL@@)** · **[Reports](reports/)**
-
-</div>
-
-> **Data Wrangling course project** - a team of six, a six-stage pipeline
-> (Discovery → Integration → Cleaning → Transformation → Validation → Publishing) and a personal twist
-> parameter: the case-study country **@@TWIST_LABEL@@ (@@TWIST_COUNTRY@@)**.
->
-> **The question:** which countries win more Olympic medals than their population and wealth would suggest,
-> and how has @@TWIST_LABEL@@ performed across the Summer Games?
-
-<p align="center">
-  <img src="reports/figures/fig2_medals_vs_gdp.png" alt="Medals against GDP, 2024, log scale" width="640">
-</p>
-
----
-
-## Table of contents
-
-- [1. Question](#1-question)
-- [2. Sources](#2-sources)
-- [3. How to run](#3-how-to-run)
-- [4. Row counts](#4-row-counts)
-- [5. Key cleaning decisions](#5-key-cleaning-decisions)
-- [6. Figures](#6-figures)
-- [7. Limitations](#7-limitations)
-- [8. Team roles](#8-team-roles)
-- [Engineering dossier](#engineering-dossier)
-  - [Architecture](#architecture)
-  - [Data model](#data-model)
-  - [Merge map](#merge-map)
-  - [Validation](#validation)
-  - [The dashboard app](#the-dashboard-app)
-  - [Repository map](#repository-map)
-  - [Reproducibility](#reproducibility)
-  - [Provenance & raw data](#provenance--raw-data)
-  - [Sources](#sources)
-  - [License & citation](#license--citation)
-
----
+Data Wrangling course project (Project 7, Olympic Games medals and country indicators). Case-study twist
+parameter: **@@TWIST_LABEL@@ (@@TWIST_COUNTRY@@)**. Data snapshot: @@GENERATED_AT@@.
 
 ## 1. Question
 
@@ -75,28 +24,70 @@ longevity scores per source.
 
 ## 3. How to run
 
+Needs **Python 3.12 or newer**. The raw snapshots are committed, so a normal run is offline.
+
+Mac / Linux (the first run creates `.venv` and installs `requirements.txt`):
+
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-./run.sh                 # the whole pipeline from saved raw data (offline)
-./serve.sh               # dashboard at http://@@HOST@@:@@PORT@@
+./run.sh
 ```
 
-`./run.sh --download` fetches the raw snapshots once when they are missing (network needed).
-After that the pipeline reads the dated raw snapshots and cached pages and never touches the live sites.
+Windows (PowerShell, from the project folder):
 
-Useful options:
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m src.pipeline
+```
+
+The options below work with both `./run.sh` and `python -m src.pipeline`:
 
 | Command | What it does |
 |---|---|
-| `./run.sh` | full pipeline, offline |
-| `./run.sh --download` | fetch missing raw snapshots, then run |
-| `./run.sh --stage clean` | stop after a stage |
-| `./run.sh --stage validate` | re-run validation from saved data |
-| `./run.sh --stage figures` | re-draw the six figures only |
-| `./run.sh --stage publish` | rebuild reports, README and app data |
-| `./serve.sh` | start the dashboard |
-| `.venv/bin/python -m unittest discover -s tests -t .` | 26 unit tests |
+| `./run.sh` | full pipeline from the saved raw data |
+| `./run.sh --download` | fetch only the raw snapshots that are missing (network), then run |
+| `./run.sh --sample 10` | live download of 10 records per source into `data/sample/` (network); raw data is not touched |
+| `./run.sh --stage figures` | re-run a late stage (`validate`, `figures` or `publish`) from the saved tables |
+
+**Change a setting and re-run:** edit `config.yaml` (for example `project.twist.recent_games_year` or
+`cleaning.fuzzy_match_threshold`), then run `./run.sh` again. It recomputes everything from raw in a few seconds.
+
+**Trace rows back to raw data** (on Windows use `python`):
+
+```bash
+.venv/bin/python -m src.trace --random 3
+```
+
+**Tests:**
+
+```bash
+.venv/bin/python -m unittest discover -s tests -t .
+```
+
+**Optional extra: dashboard.** `app/` is a local, read-only Flask dashboard over the published data. It is not
+part of the required pipeline. Start it with `./serve.sh` after one run (Windows: `python app/server.py`) and
+open `http://@@HOST@@:@@PORT@@`.
+
+**Repository map**
+
+```
+README.md          this file (generated from src/readme_template.md)
+requirements.txt   pinned dependencies
+config.yaml        paths, sources, retries, thresholds, twist
+run.sh             one command for the pipeline
+schedule.md        scheduled job and retry plan
+data/raw/          untouched dated snapshots, cached pages and MANIFEST.csv
+data/interim/      per-source cleaned files
+data/rejected/     rejected rows, each with a reject_reason
+data/final/        final datasets and data_dictionary.csv
+reports/           source evaluation, quality, cleaning, integration, validation, figures
+src/               one module per stage, pipeline.py and trace.py
+tests/             unit tests
+notebooks/         exploration only (the pipeline does not depend on them)
+logs/              pipeline.log and download.log (UTC timestamps)
+app/, serve.sh     optional dashboard
+```
 
 ## 4. Row counts
 
@@ -134,6 +125,9 @@ Raw rows reconcile with final plus rejected rows: **1,461 = @@MEDALS@@ + 30** fo
    the curated table overrules it where needed (Australasia → Australia scores 90% but also represents New Zealand).
 8. **Explicit UTC dates:** Games years become the real opening date (table in `src/dates.py`; merges still use the nominal year); annual indicators
    become 31 December UTC; invalid dates are logged.
+9. **Raw is sacred, output is gated:** every run re-hashes all @@RAW_FILES@@ raw files against
+   `data/raw/MANIFEST.csv` and runs @@VALIDATION_TOTAL@@ checks (@@VALIDATION_PASSED@@ passed on this run,
+   see [`reports/validation_report.md`](reports/validation_report.md)); any failure stops publication.
 
 ## 6. Figures
 
@@ -166,234 +160,3 @@ Each has a one-to-two sentence finding in [`reports/visualization_notes.md`](rep
 | 4 | Cleaning lead | `src/clean_*.py`, `data/rejected/`, `reports/cleaning_changelog.csv` |
 | 5 | Dates and transformation lead | `src/dates.py`, `src/transform.py`, `src/analyze.py`, `src/figures.py`, `reports/figures/` |
 | 6 | Validation and publishing lead | `src/validation.py`, `src/publish.py`, `src/pipeline.py`, `app/`, `README.md` |
-
----
-
-# Engineering dossier
-
-## Architecture
-
-```mermaid
-flowchart LR
-  subgraph RAW["Raw sources - public links"]
-    W["Wikipedia medal tables<br/>30 Games · HTML pages"]
-    C["Country metadata<br/>JSON · REST Countries equivalent"]
-    B["World Bank<br/>population + GDP zips<br/>paginated country API"]
-  end
-
-  subgraph ING["Ingestion · src/fetch_*.py"]
-    PC["PoliteClient<br/>30s timeout · 3 retries · 1.5x backoff<br/>1s delay · robots.txt · disk cache"]
-  end
-
-  subgraph PIPE["Pipeline · src/pipeline.py"]
-    CL["Clean<br/>2 layouts · markers · rejects"]
-    MP["Team mapping<br/>166 names · reviewed"]
-    TR["Transform<br/>tidy reshape · UTC dates"]
-    IN["Integrate<br/>4 cardinality-checked merges"]
-    AN["Analyse<br/>efficiency · Egypt"]
-    VA["Validate<br/>19 checks · hard gate"]
-    PU["Publish<br/>6 figures · reports · README · app data"]
-  end
-
-  RAW --> PC
-  PC --> CL --> MP --> TR --> IN --> AN --> VA
-  VA -->|all pass| PU
-  VA -->|any fail| STOP["Exit code 1<br/>no publication"]
-```
-
-## Data model
-
-```mermaid
-erDiagram
-    GAMES {
-        int games_year PK
-        string games_label
-        datetime games_date_utc
-    }
-    COUNTRY {
-        string cca3 PK
-        string cca2
-        string name_common
-        string name_ar
-        string region
-        string subregion
-        string capital
-        string flag_emoji
-    }
-    INDICATOR {
-        string cca3 FK
-        int year FK
-        float population
-        float gdp
-        datetime indicator_date_utc
-    }
-    TEAM_MAPPING {
-        string team_name PK
-        string mapped_cca3 FK
-        string mapping_type
-        string mapping_method
-        float confidence
-        bool reviewed
-    }
-    MEDAL_ROW {
-        int games_year FK
-        string team_name FK
-        string team_raw
-        string mapped_cca3 FK
-        int gold
-        int silver
-        int bronze
-        int total_medals
-        bool host_marker
-        string source_file
-    }
-
-    GAMES ||--o{ MEDAL_ROW : "games_year"
-    TEAM_MAPPING ||--o{ MEDAL_ROW : "team_name"
-    COUNTRY ||--o{ MEDAL_ROW : "mapped_cca3"
-    COUNTRY ||--o{ INDICATOR : "cca3"
-    INDICATOR }o--o{ MEDAL_ROW : "cca3 + year"
-```
-
-## Merge map
-
-```mermaid
-flowchart TD
-  M["Medal rows<br/>@@MEDALS@@"] -->|many-to-one on team_name| MAP["Team mapping<br/>@@MAPPING_ROWS@@ teams"]
-  MAP -->|many-to-one on mapped_cca3| C["Country dimension<br/>@@COUNTRIES@@ countries"]
-  C -->|many-to-one on cca3 + Games year| I["Population / GDP<br/>@@INDICATOR_ROWS@@ country-years"]
-  C -->|one-to-one on cca3| WB["World Bank metadata<br/>217 economies"]
-  I --> E["Efficiency ranking<br/>@@EFFICIENCY_ROWS@@ country-Games rows"]
-```
-
-Every merge records key uniqueness, matched keys, left-only keys, right-only keys and row counts before/after
-in [`reports/integration_report.md`](reports/integration_report.md).
-
-## Run sequence
-
-```mermaid
-sequenceDiagram
-  autonumber
-  actor Dev as Developer
-  participant Run as run.sh
-  participant Pipe as src/pipeline.py
-  participant Raw as Raw snapshots
-  participant Val as validation.py
-  participant Pub as publish.py
-  Dev->>Run: ./run.sh
-  Run->>Pipe: python -m src.pipeline
-  Pipe->>Raw: read dated snapshots and cached pages (no network)
-  Pipe->>Pipe: clean → map → transform → integrate → analyse
-  Pipe->>Val: 19 checks + re-hash MANIFEST.csv
-  alt every check passes
-    Val-->>Pipe: PASS
-    Pipe->>Pub: 6 figures · reports · README · app data
-    Pub-->>Dev: exit 0
-  else any check fails
-    Val-->>Pipe: FAIL
-    Pipe-->>Dev: exit 1, nothing published
-  end
-```
-
-## Validation
-
-**@@VALIDATION_PASSED@@ / @@VALIDATION_TOTAL@@ checks passed** - the pipeline refuses to publish if any check fails.
-
-@@VALIDATION_TABLE@@
-
-Full details: [`reports/validation_report.md`](reports/validation_report.md).
-Raw files are re-hashed against `data/raw/MANIFEST.csv` in every run (raw is sacred).
-
-## The dashboard app
-
-A local, read-only Flask + vanilla-JS dashboard over the published data - no external assets, no tracking.
-
-| | |
-|---|---|
-| **14 views** | Overview · Medals explorer · Efficiency lab · Compare builder · Egypt · Team mapping · Indicators · Data explorer · Dictionary · Validation · Figures · Reports · Features · About |
-| **Builders** | live filters, sorting, pagination, column picker, top-N, year ranges, minimum medals, region, historical toggle |
-| **Design** | light / dark / system themes, 6 accents, 3 densities, font scaling, reduced motion, hidden scrollbars, collapsible sidebar, searchable dropdowns |
-| **Mobile** | fixed drawer sidebar, responsive tables and charts, tested at 390 px with zero horizontal overflow |
-| **Extras** | command palette (⌘K), CSV export, Arabic-normalised search, figure lightbox, Markdown reader, 28 persisted settings |
-
-<p align="center">
-  <img src="docs/assets/app-overview.jpeg" alt="Dashboard overview" width="820">
-</p>
-
-Start it with `./serve.sh` and open `http://@@HOST@@:@@PORT@@`.
-
-## Repository map
-
-```
-team_XX_olympic_medals/
-├── README.md                  ← this file (generated by the pipeline)
-├── requirements.txt           pinned dependencies
-├── config.yaml                paths, sources, windows, retries, thresholds
-├── run.sh / serve.sh          one command to run the pipeline / the dashboard
-├── schedule.md                cron + retry plan
-├── data/
-│   ├── raw/                   35 untouched snapshots + MANIFEST.csv
-│   ├── interim/               per-source cleaned files
-│   ├── rejected/              dropped rows, each with reject_reason
-│   └── final/                 published datasets + data_dictionary.csv
-├── reports/
-│   ├── source_evaluation.md
-│   ├── data_quality_report.md
-│   ├── cleaning_changelog.csv
-│   ├── integration_report.md
-│   ├── validation_report.md
-│   ├── visualization_notes.md
-│   └── figures/               6 pipeline figures
-├── src/                       one module per stage + pipeline.py + tests
-├── tests/                     26 unit tests
-├── notebooks/                 exploration only (pipeline never depends on them)
-├── app/                       Flask dashboard (templates, static, data)
-├── docs/                      GitHub Pages website
-├── logs/pipeline.log          UTC timestamps, written by logging
-└── schedule.md
-```
-
-## Reproducibility
-
-Everything is deterministic and offline-first:
-
-1. **Raw is sacred.** Dated snapshots are written once, never edited; `MANIFEST.csv` stores URL, retrieval time
-   and SHA-256. The defense re-hashes two files, and the pipeline re-hashes all @@RAW_FILES@@ every run.
-2. **One command.** `./run.sh` rebuilds all interim, rejected and final tables from the saved raw data.
-   A fresh copy of the repository rebuilt the six final datasets **byte-for-byte identical**.
-3. **Traceable rows.** `python -m src.trace --random 3` follows any final row back to its raw HTML page, its
-   hash, its mapping decision, its indicator row and the change-log steps that touched it.
-4. **Audit trail.** Every dropped row is saved with a reason; every merge has cardinality counts; every report
-   is generated by code, not typed by hand.
-
-## Provenance & raw data
-
-- **@@RAW_FILES@@ raw files** across the three sources, all hashed in [`data/raw/MANIFEST.csv`](data/raw/MANIFEST.csv).
-- Ethical scraping: robots.txt checked and cached, descriptive User-Agent with contact, ≥1 second between
-  requests, one download per page, every later run reads the cache.
-- API hygiene: explicit timeouts, bounded retries with backoff, and pagination for the World Bank country API.
-
-## Sources
-
-- Wikipedia medal tables - <https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table>
-- Country metadata (REST Countries equivalent) - <https://raw.githubusercontent.com/mledoze/countries/master/countries.json>
-  (original course link: <https://restcountries.com/>, retired)
-- World Bank population - <https://data.worldbank.org/indicator/SP.POP.TOTL>
-- World Bank GDP - <https://data.worldbank.org/indicator/NY.GDP.MKTP.CD>
-- World Bank country API - <https://api.worldbank.org/v2/country>
-
-## License & citation
-
-Released under the [AGPL-3.0 License](LICENSE).
-
-```bibtex
-@misc{olympic_medals_studio,
-  title  = {Olympic Medals Studio: Olympic Games Medals & Country Indicators},
-  author = {Data Wrangling course team},
-  year   = {2026},
-  url    = {@@REPO_URL@@},
-  note   = {pandas pipeline over Wikipedia, REST Countries-equivalent metadata and World Bank data}
-}}
-```
-
-<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot @@GENERATED_AT@@</sub></div>

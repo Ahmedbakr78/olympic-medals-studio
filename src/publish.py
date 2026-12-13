@@ -574,12 +574,8 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
                    figures: list[dict[str, str]], cfg: dict[str, Any], logger: logging.Logger) -> None:
     medals = datasets["olympic_medals.csv"]
     mapping = datasets["team_mapping.csv"]
-    efficiency = datasets["efficiency_ranking.csv"]
     figure_list = "\n".join(
         f"- **{fig['title']}** (`reports/figures/{fig['file']}`) - {fig['finding']}" for fig in figures)
-    val_view = validation[["check", "passed", "failing_rows"]].copy()
-    val_view["status"] = val_view["passed"].map({True: "PASS", False: "FAIL"})
-    val_view = val_view.drop(columns=["passed"]).rename(columns={"failing_rows": "failing rows"})
     tokens = {
         "VALIDATION_PASSED": int(validation["passed"].sum()),
         "VALIDATION_TOTAL": len(validation),
@@ -588,7 +584,6 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
         "GAMES": medals["games_year"].nunique(),
         "COUNTRIES": len(datasets["countries.csv"]),
         "INDICATOR_ROWS": f"{len(datasets['indicators_country_year.csv']):,}",
-        "EFFICIENCY_ROWS": f"{len(efficiency):,}",
         "MAPPING_ROWS": len(mapping),
         "UNMAPPED_TEAMS": int(mapping["mapped_cca3"].isna().sum()),
         "FUZZY_THRESHOLD": cfg["cleaning"]["fuzzy_match_threshold"],
@@ -597,11 +592,9 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
         "TWIST_COUNTRY": cfg["project"]["twist"]["case_study_country"],
         "HOST": cfg["app"]["host"],
         "PORT": cfg["app"]["port"],
-        "REPO_URL": cfg["project"]["repo_url"],
         "RAW_FILES": len(pd.read_csv(ROOT / cfg["paths"]["raw"] / "MANIFEST.csv")),
         "GENERATED_AT": _snapshot_stamp(cfg),
         "FIGURE_LIST": figure_list,
-        "VALIDATION_TABLE": md_table(val_view, max_rows=30),
     }
     template = (ROOT / "src" / "readme_template.md").read_text(encoding="utf-8")
     for key, value in tokens.items():
