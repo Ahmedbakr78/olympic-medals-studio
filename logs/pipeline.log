@@ -1154,3 +1154,9 @@ IndexError: single positional indexer is out-of-bounds
 2026-12-13T16:02:09Z | INFO    | pipeline | reports written
 2026-12-13T16:02:09Z | INFO    | pipeline | README written from template (20 tokens)
 2026-12-13T16:02:09Z | INFO    | pipeline | late stage finished: publish
+2026-12-13T16:04:17Z | INFO    | pipeline | pipeline start (stage=publish, download=False)
+2026-12-13T16:04:17Z | INFO    | pipeline | final datasets written: olympic_medals.csv, countries.csv, indicators_country_year.csv, efficiency_ranking.csv, team_mapping.csv
+2026-12-13T16:04:17Z | INFO    | pipeline | app data written to /home/ahmed/Downloads/DW_Project/app/data
+2026-12-13T16:04:17Z | INFO    | pipeline | reports written
+2026-12-13T16:04:17Z | INFO    | pipeline | README written from template (20 tokens)
+2026-12-13T16:04:17Z | INFO    | pipeline | late stage finished: publish

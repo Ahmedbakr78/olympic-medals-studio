@@ -2,6 +2,12 @@
 
 All notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-12-13
+
+### Changed
+- Project license changed from MIT to **AGPL-3.0** (GNU Affero General Public License v3.0).
+- Removed decorative emoji from the README and project-site headings for a cleaner, text-first presentation.
+
 ## [1.1.0] - 2026-12-13
 
 Dashboard and repository polish release.
@@ -56,4 +62,5 @@ First complete release of the Olympic Medals Studio.
 
 [1.0.0]: https://github.com/Ahmedbakr78/olympic-medals-studio/releases/tag/v1.0.0
 [1.1.0]: https://github.com/Ahmedbakr78/olympic-medals-studio/releases/tag/v1.1.0
+[1.2.0]: https://github.com/Ahmedbakr78/olympic-medals-studio/releases/tag/v1.2.0
 

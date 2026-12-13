@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏅 Olympic Medals Studio
+# Olympic Medals Studio
 
 **30 Summer Games · 3 heterogeneous public sources · 1 tidy dataset · 19 automated checks**
 
@@ -10,10 +10,10 @@
 [![Validation](https://img.shields.io/badge/validation-19%2F19-success)](#-validation)
 [![Medal rows](https://img.shields.io/badge/medal%20rows-1,431-0f6b53)](#-row-counts)
 [![Games](https://img.shields.io/badge/Summer%20Games-30-c2761b)](#-row-counts)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 [![CI](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ahmedbakr78/olympic-medals-studio/actions/workflows/ci.yml)
 
-**[🌐 Live project site](https://ahmedbakr78.github.io/olympic-medals-studio/)** · **[📊 Dashboard](#-the-dashboard-app)** · **[📁 Repository](https://github.com/Ahmedbakr78/olympic-medals-studio)** · **[📄 Reports](reports/)**
+**[Live project site](https://ahmedbakr78.github.io/olympic-medals-studio/)** · **[Dashboard](#the-dashboard-app)** · **[Repository](https://github.com/Ahmedbakr78/olympic-medals-studio)** · **[Reports](reports/)**
 
 </div>
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 📚 Table of contents
+## Table of contents
 
 - [1. Question](#1-question)
 - [2. Sources](#2-sources)
@@ -408,7 +408,7 @@ Everything is deterministic and offline-first:
 
 ## License & citation
 
-Released under the [MIT License](LICENSE).
+Released under the [AGPL-3.0 License](LICENSE).
 
 ```bibtex
 @misc{olympic_medals_studio,
@@ -420,4 +420,4 @@ Released under the [MIT License](LICENSE).
 }}
 ```
 
-<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T16:02:09Z</sub></div>
+<div align="center"><sub>Built with Python, pandas, BeautifulSoup, lxml, matplotlib and Flask · data snapshot 2026-12-13T16:04:17Z</sub></div>
