@@ -6,11 +6,18 @@ the pipeline. Read-only: no uploads, no personal data, no external calls.
 from __future__ import annotations
 
 import json
+import os
 import re
+import socket
+import sys
 from pathlib import Path
 
-import yaml
-from flask import Flask, abort, jsonify, render_template, send_from_directory
+try:
+    import yaml
+    from flask import Flask, abort, jsonify, render_template, send_from_directory
+except ImportError as error:
+    raise SystemExit(f"ERROR: {error}. Run ./run.sh (Windows: run.bat) once, then start the dashboard "
+                     "with .venv's Python.")
 
 ROOT = Path(__file__).resolve().parents[1]
 APP_DIR = ROOT / "app"
@@ -108,5 +115,32 @@ def health():
     return jsonify({"status": "ok", "app": "olympic-medals-studio"})
 
 
+def free_port(host: str, wanted: int, tries: int = 20) -> int | None:
+    """The configured port, or the next one that is not in use."""
+    for port in range(wanted, wanted + tries):
+        with socket.socket() as probe:
+            if os.name != "nt":  # ignore connections still closing from a previous run
+                probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            try:
+                probe.bind((host, port))
+            except OSError:
+                continue
+            return port
+    return None
+
+
+def main() -> None:
+    if not (DATA_DIR / "summary.json").is_file():
+        raise SystemExit("ERROR: app data is missing. Run ./run.sh (Windows: run.bat) once first.")
+    host, wanted = CONFIG["app"]["host"], int(CONFIG["app"]["port"])
+    port = free_port(host, wanted)
+    if port is None:
+        raise SystemExit(f"ERROR: ports {wanted}-{wanted + 19} are all busy. Change app.port in config.yaml.")
+    if port != wanted:
+        print(f"Port {wanted} is busy (is the dashboard already running?), using {port}.", file=sys.stderr)
+    print(f"Dashboard: http://{host}:{port}   (stop with Ctrl-C)", file=sys.stderr, flush=True)
+    app.run(host=host, port=port, debug=False)
+
+
 if __name__ == "__main__":
-    app.run(host=CONFIG["app"]["host"], port=CONFIG["app"]["port"], debug=False)
+    main()
