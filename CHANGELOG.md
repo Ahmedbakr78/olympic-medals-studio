@@ -2,6 +2,26 @@
 
 All notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-12-13
+
+Dashboard and repository polish release.
+
+### Added
+- Collapsible desktop sidebar (icon rail) with a persisted setting, a top-bar toggle and the `[` shortcut; the mobile drawer stays full width.
+- Searchable, grouped, flag-aware modern dropdowns on every select (countries, years, datasets, settings), with full keyboard navigation and viewport-aware positioning.
+- Year-range builder on the Indicators view: the "To" list follows "From", impossible ranges are clamped, and a live range chip shows the span.
+- Fuzzy-review columns in the team-mapping deliverable (`fuzzy_candidate`, `fuzzy_score`, `fuzzy_decision`) plus a documented above-threshold rejection.
+- Traceability tool: `python -m src.trace --random 3`.
+- GitHub Actions CI, GitHub Pages project site, long-form README with Mermaid diagrams and a v1.0.0 release.
+
+### Changed
+- Validation is now a hard gate: the pipeline exits non-zero and stops publication if a check fails.
+- Missing-value policy and fuzzy review are explicit sections of the data quality report.
+- README is generated from a template with diagrams, badges and a table of contents.
+
+### Removed
+- Redundant top-bar Settings button (the avatar and profile chip still open the drawer) and the duplicate Features links.
+
 ## [1.0.0] - 2026-12-13
 
 First complete release of the Olympic Medals Studio.
@@ -35,3 +55,5 @@ First complete release of the Olympic Medals Studio.
 - MIT license, citation file and contribution guide.
 
 [1.0.0]: https://github.com/Ahmedbakr78/olympic-medals-studio/releases/tag/v1.0.0
+[1.1.0]: https://github.com/Ahmedbakr78/olympic-medals-studio/releases/tag/v1.1.0
+

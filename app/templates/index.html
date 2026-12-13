@@ -19,6 +19,7 @@
       if (s.hideScrollbars === false) document.documentElement.dataset.scrollbars = "show";
       if (s.reduceMotion) document.documentElement.dataset.motion = "reduce";
       if (s.fontScale) document.documentElement.style.setProperty("--font-scale", s.fontScale);
+      if (s.sidebarCollapsed) document.documentElement.dataset.sidebar = "collapsed";
       if (s.chartGrid === false) document.documentElement.dataset.grid = "off";
       const accents = { amber: ["#b45309", "#f0b45b"], emerald: ["#0f6b53", "#3ddc97"], ocean: ["#1d4ed8", "#7aa2ff"], violet: ["#6d28d9", "#b79cff"], rose: ["#be185d", "#ff8fbf"], slate: ["#475569", "#a8b7c7"] };
       const pair = accents[s.accent];
@@ -148,7 +149,8 @@
   <div class="main-col">
     <header class="topbar">
       <div class="topbar-left">
-        <button class="icon-btn" id="sidebar-open" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+        <button class="icon-btn" id="sidebar-collapse" title="Collapse sidebar ([)" aria-label="Collapse sidebar"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+        <button class="icon-btn" id="sidebar-open" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
         <div class="title-block">
           <p class="crumb" id="crumb">Workspace / Overview</p>
           <h1 id="page-title">Overview</h1>
@@ -162,7 +164,6 @@
         </button>
         <button class="icon-btn" id="reload-btn" title="Reload data silently" aria-label="Reload data"><svg class="icon"><use href="#i-refresh"/></svg></button>
         <button class="icon-btn" id="theme-btn" title="Toggle theme (T)" aria-label="Toggle theme"><svg class="icon theme-icon"><use href="#i-sun"/></svg></button>
-        <button class="icon-btn" id="settings-btn" title="Account and settings" aria-label="Settings"><svg class="icon"><use href="#i-settings"/></svg></button>
         <button class="avatar avatar-btn" id="avatar-btn" aria-label="Account">GA</button>
       </div>
     </header>
@@ -176,7 +177,6 @@
       <span class="footer-links">
         <a href="#/reports">Reports</a>
         <a href="#/validation">Validation</a>
-        <a href="#/features">Features</a>
       </span>
     </footer>
   </div>

@@ -52,6 +52,7 @@
     numberFormat: "standard", countryLanguage: "en", showFlags: true,
     defaultGames: "2024", defaultMetric: "medals_per_million", pageSize: 25,
     includeHistorical: true, rememberFilters: true, paletteHints: true, confirmReset: true,
+    sidebarCollapsed: false,
   };
 
   function loadSettings() {
@@ -76,6 +77,7 @@
     document.documentElement.dataset.motion = s.reduceMotion ? "reduce" : "full";
     document.documentElement.dataset.scrollbars = s.hideScrollbars ? "hide" : "show";
     document.documentElement.dataset.grid = s.chartGrid ? "on" : "off";
+    document.documentElement.dataset.sidebar = s.sidebarCollapsed ? "collapsed" : "expanded";
     document.documentElement.style.setProperty("--font-scale", s.fontScale);
     const accent = ACCENTS[s.accent] || ACCENTS.amber;
     document.documentElement.style.setProperty("--accent", theme === "dark" ? accent.dark : accent.light);
@@ -85,6 +87,13 @@
     if (themeBtn) {
       themeBtn.querySelector("use").setAttribute("href", theme === "dark" ? "#i-moon" : s.theme === "system" ? "#i-monitor" : "#i-sun");
       themeBtn.title = `Theme: ${theme}${s.theme === "system" ? " (system)" : ""} - press T to toggle`;
+    }
+    const collapseBtn = $("#sidebar-collapse");
+    if (collapseBtn) {
+      const collapsed = !!s.sidebarCollapsed;
+      collapseBtn.querySelector("use").setAttribute("href", collapsed ? "#i-chevron-right" : "#i-chevron-left");
+      collapseBtn.title = collapsed ? "Expand sidebar ([)" : "Collapse sidebar ([)";
+      collapseBtn.setAttribute("aria-label", collapsed ? "Expand sidebar" : "Collapse sidebar");
     }
   }
   function toggleTheme() {
@@ -240,6 +249,151 @@
   const countryByCode = (code) => (COUNTRY_INDEX || (COUNTRY_INDEX = countryMap())).get(code);
   const countryAr = (code) => countryByCode(code)?.name_ar || "";
 
+  // ------------------------------------------------------------------ modern select
+  // Upgrades every native <select class="select"> to a searchable, grouped listbox.
+  // The native select stays in the DOM (hidden) so all existing filter/setting
+  // logic keeps working through a normal bubbling "change" event.
+  let OPEN_SELECT = null;
+
+  function closeModernSelect() {
+    if (!OPEN_SELECT) return;
+    const { wrap, btn } = OPEN_SELECT;
+    if (wrap && wrap.isConnected) {
+      wrap.classList.remove("open", "up");
+      btn.setAttribute("aria-expanded", "false");
+      wrap.querySelector(".mselect-pop")?.remove();
+    }
+    OPEN_SELECT = null;
+  }
+
+  function optionFlag(value) {
+    const c = countryByCode(value);
+    return c?.flag_emoji ? `<span class="mo-flag">${esc(c.flag_emoji)}</span>` : "";
+  }
+
+  function enhanceSelects(root = document) {
+    root.querySelectorAll("select.select:not([data-enhanced])").forEach((sel) => {
+      if (sel.multiple) return;
+      sel.dataset.enhanced = "1";
+      sel.classList.add("mselect-native");
+      sel.tabIndex = -1;
+      sel.setAttribute("aria-hidden", "true");
+      const wrap = document.createElement("div");
+      wrap.className = "mselect";
+      sel.parentNode.insertBefore(wrap, sel);
+      wrap.appendChild(sel);
+      const label = sel.id ? document.querySelector(`label[for="${sel.id}"]`) : null;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mselect-btn";
+      btn.setAttribute("aria-haspopup", "listbox");
+      btn.setAttribute("aria-expanded", "false");
+      if (label) btn.setAttribute("aria-label", label.textContent.trim());
+      btn.innerHTML = `<span class="mselect-value"></span>${icon("chevron-down")}`;
+      wrap.appendChild(btn);
+      const update = () => {
+        const opt = sel.selectedOptions[0];
+        btn.querySelector(".mselect-value").innerHTML =
+          opt ? `${optionFlag(opt.value)}<span class="mo-text">${esc(opt.textContent.trim())}</span>` : "–";
+      };
+      update();
+      sel._mselectUpdate = update;
+      btn.addEventListener("click", () => {
+        if (wrap.classList.contains("open")) closeModernSelect();
+        else openModernSelect(sel, btn, wrap);
+      });
+      btn.addEventListener("keydown", (event) => {
+        if (["ArrowDown", "ArrowUp", "Enter", " "].includes(event.key)) {
+          event.preventDefault();
+          openModernSelect(sel, btn, wrap);
+        }
+      });
+    });
+  }
+
+  function openModernSelect(sel, btn, wrap) {
+    closeModernSelect();
+    wrap.classList.add("open");
+    btn.setAttribute("aria-expanded", "true");
+    const pop = document.createElement("div");
+    pop.className = "mselect-pop";
+    const showSearch = sel.options.length > 8;
+    pop.innerHTML = `${showSearch ? `<div class="mselect-search">${icon("search")}<input type="search" placeholder="Search ${sel.options.length} options…" aria-label="Search options" autocomplete="off"></div>` : ""}<div class="mselect-list" role="listbox"></div>`;
+    const list = pop.querySelector(".mselect-list");
+
+    const choose = (value) => {
+      sel.value = value;
+      closeModernSelect();
+      sel.dispatchEvent(new Event("change", { bubbles: true }));
+      btn.focus();
+    };
+
+    const build = (query = "") => {
+      list.innerHTML = "";
+      const q = searchNorm(query);
+      let visible = 0;
+      const addOption = (opt) => {
+        const text = opt.textContent.trim();
+        const hay = `${text} ${countryAr(opt.value)} ${opt.value}`;
+        if (q && !searchNorm(hay).includes(q)) return;
+        visible++;
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "mselect-option" + (opt.selected ? " selected" : "");
+        item.setAttribute("role", "option");
+        item.setAttribute("aria-selected", String(opt.selected));
+        item.dataset.value = opt.value;
+        item.innerHTML = `${optionFlag(opt.value)}<span class="mo-text"></span>${opt.selected ? icon("check") : ""}`;
+        item.querySelector(".mo-text").textContent = text;
+        item.addEventListener("click", () => choose(opt.value));
+        list.appendChild(item);
+      };
+      for (const child of sel.children) {
+        if (child.tagName === "OPTGROUP") {
+          const groupOptions = [...child.children];
+          const matches = groupOptions.filter((o) => !q || searchNorm(`${o.textContent} ${countryAr(o.value)} ${o.value}`).includes(q));
+          if (!matches.length) continue;
+          const head = document.createElement("div");
+          head.className = "mselect-group";
+          head.textContent = child.label;
+          list.appendChild(head);
+          groupOptions.forEach(addOption);
+        } else if (child.tagName === "OPTION") {
+          addOption(child);
+        }
+      }
+      if (!visible) list.innerHTML = `<div class="mselect-empty">No matches for “${esc(query)}”</div>`;
+    };
+    build();
+
+    const search = pop.querySelector("input");
+    if (search) {
+      search.addEventListener("input", () => build(search.value));
+      search.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") { event.stopPropagation(); closeModernSelect(); btn.focus(); }
+        else if (event.key === "Enter") { event.preventDefault(); list.querySelector(".mselect-option")?.click(); }
+        else if (event.key === "ArrowDown") { event.preventDefault(); list.querySelector(".mselect-option")?.focus(); }
+      });
+    }
+    list.addEventListener("keydown", (event) => {
+      const items = [...list.querySelectorAll(".mselect-option")];
+      const index = items.indexOf(document.activeElement);
+      if (event.key === "ArrowDown") { event.preventDefault(); (items[index + 1] || items[0])?.focus(); }
+      else if (event.key === "ArrowUp") { event.preventDefault(); (items[index - 1] || items[items.length - 1])?.focus(); }
+      else if (event.key === "Escape") { event.preventDefault(); closeModernSelect(); btn.focus(); }
+      else if (event.key === "Tab") closeModernSelect();
+    });
+
+    wrap.appendChild(pop);
+    const rect = btn.getBoundingClientRect();
+    const popRect = pop.getBoundingClientRect();
+    if (rect.bottom + popRect.height > window.innerHeight - 8 && rect.top > popRect.height) wrap.classList.add("up");
+    if (rect.left + popRect.width > window.innerWidth - 8) { pop.style.left = "auto"; pop.style.right = "0"; }
+    OPEN_SELECT = { wrap, btn };
+    if (search) search.focus();
+    else (list.querySelector(".mselect-option.selected") || list.querySelector(".mselect-option"))?.focus();
+  }
+
   function countryLabel(row) {
     const code = row.mapped_cca3 || row.cca3;
     if (state.settings.countryLanguage === "ar") {
@@ -366,6 +520,7 @@
   function renderRoute() {
     const route = parseRoute();
     state.route = route;
+    closeModernSelect();
     setActiveNav(route);
     const meta = ROUTES[route];
     $("#page-title").textContent = meta.title;
@@ -381,6 +536,7 @@
     }
     try {
       root.innerHTML = view.render();
+      enhanceSelects(root);
       if (view.mount) Promise.resolve(view.mount()).catch((err) => console.error(err));
       window.scrollTo({ top: 0, behavior: "instant" });
       if (focusId) {
@@ -518,7 +674,7 @@
     document.body.style.overflow = "";
   }
   function closeOverlays() {
-    closeModal(); closeSettings(); closeSidebar();
+    closeModal(); closeSettings(); closeSidebar(); closeModernSelect();
     const palette = $("#palette");
     if (!palette.hidden) { palette.hidden = true; }
   }
@@ -556,6 +712,7 @@
         settingRow("Theme", "Light, dark or follow the system", seg("theme", s.theme, [{ value: "light", label: "Light", icon: "sun" }, { value: "dark", label: "Dark", icon: "moon" }, { value: "system", label: "System", icon: "monitor" }])),
         settingRow("Accent", "Highlight colour across charts and chips", `<div class="swatches">${accentSwatches}</div>`),
         settingRow("Density", "Spacing of cards and table rows", seg("density", s.density, [{ value: "compact", label: "Compact", icon: "minus" }, { value: "comfortable", label: "Comfort", icon: "layout" }, { value: "spacious", label: "Spacious", icon: "plus" }])),
+        settingRow("Collapsible sidebar", "Icon rail on desktop; persists between visits (press [)", sw("sidebarCollapsed", s.sidebarCollapsed)),
         settingRow("Font size", "Scale the whole interface", `<input type="range" min="0.9" max="1.2" step="0.05" value="${s.fontScale}" data-setting="fontScale"><span class="tiny mono" id="font-scale-value">${Math.round(s.fontScale * 100)}%</span>`),
         settingRow("Reduce motion", "Turns off every transition and animation", sw("reduceMotion", s.reduceMotion)),
         settingRow("Hide scrollbars", "Keep scrolling, hide the bars", sw("hideScrollbars", s.hideScrollbars)),
@@ -586,6 +743,7 @@
       ])}
       <input type="file" id="settings-import" accept="application/json" hidden>
     `;
+    enhanceSelects(host);
   }
   function workspaceId() {
     let id = null;
@@ -994,12 +1152,21 @@
   VIEWS.indicators = {
     render() {
       const f = state.F.indicators;
+      const fromYear = Math.min(Number(f.from), 2025);
+      f.to = clamp(Number(f.to), fromYear, 2025);
+      const toYear = Number(f.to);
+      const fromChoices = [1960, 1965, 1970, 1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025];
+      const toChoices = [];
+      for (let y = fromYear; y <= 2025; y += 5) toChoices.push(y);
+      if (toChoices[toChoices.length - 1] !== 2025) toChoices.push(2025);
+      if (!toChoices.includes(toYear)) toChoices.push(toYear);
+      toChoices.sort((a, b) => a - b);
       const countries = countryOptions();
       const grouped = {};
       for (const c of countries) (grouped[c.region || "Other"] ||= []).push(c);
       const options = Object.entries(grouped).sort(([a], [b]) => a.localeCompare(b)).map(([region, list]) => `<optgroup label="${esc(region)}">${list.map((c) => `<option value="${c.cca3}" ${c.cca3 === f.country ? "selected" : ""}>${esc(c.name_common)}</option>`).join("")}</optgroup>`).join("");
       const metricLabel = f.metric === "gdp" ? "GDP (current US$)" : "Population";
-      const rows = (DB.indicators || []).filter((r) => r.cca3 === f.country && Number(r.year) >= Number(f.from) && Number(r.year) <= Number(f.to));
+      const rows = (DB.indicators || []).filter((r) => r.cca3 === f.country && Number(r.year) >= fromYear && Number(r.year) <= toYear);
       const valid = rows.filter((r) => r[f.metric] != null);
       const latest = valid[valid.length - 1];
       const columns = [
@@ -1017,8 +1184,9 @@
         <div class="filter-bar">
           <div class="field field--wide"><label for="ind-country">Country</label><select class="select" id="ind-country" data-filter="indicators.country">${options}</select></div>
           <div class="field"><label>Metric</label><div class="segmented"><button class="${f.metric === "population" ? "active" : ""}" data-action="ind-metric" data-value="population">Population</button><button class="${f.metric === "gdp" ? "active" : ""}" data-action="ind-metric" data-value="gdp">GDP</button></div></div>
-          ${selectFilter("indicators", "from", [1960, 1970, 1980, 1990, 2000, 2010, 2020].map((y) => ({ value: y, label: `From ${y}` })), f.from, "From year", "field--tiny")}
-          ${selectFilter("indicators", "to", [1990, 2000, 2010, 2018, 2020, 2022, 2024, 2025].map((y) => ({ value: y, label: `To ${y}` })), f.to, "To year", "field--tiny")}
+          ${selectFilter("indicators", "from", fromChoices.map((y) => ({ value: y, label: `From ${y}` })), fromYear, "From year", "field--tiny")}
+          ${selectFilter("indicators", "to", toChoices.map((y) => ({ value: y, label: `To ${y}` })), toYear, "To year", "field--tiny")}
+          <div class="field"><label>Range</label><div class="range-chip">${fromYear}<span>→</span>${toYear}<em>${toYear - fromYear + 1} ${toYear - fromYear === 0 ? "yr" : "yrs"}</em></div></div>
         </div>
       </div>
       <div class="kpi-grid mb">
@@ -1027,7 +1195,7 @@
         ${kpi("Years with data", nf(valid.length), `of ${nf(rows.length)} rows in range`, "calendar")}
         ${kpi("Missing in range", nf(rows.length - valid.length), "kept as missing, never imputed", "alert")}
       </div>
-      <div class="chart-card mb"><h3>${esc(country?.name_common || f.country)} · ${metricLabel}</h3><p>${f.from}–${f.to}, annual World Bank values.</p><div id="chart-indicator" class="mt-sm"></div></div>
+      <div class="chart-card mb"><h3>${esc(country?.name_common || f.country)} · ${metricLabel}</h3><p>${fromYear}–${toYear}, annual World Bank values.</p><div id="chart-indicator" class="mt-sm"></div></div>
       ${table.html}`;
     },
     mount() {
@@ -1172,6 +1340,7 @@
       ["Team mapping explorer", "Reviewed historical names with reasons and status", "git"],
       ["Indicators explorer", "Population/GDP by country and year range", "globe"],
       ["Data explorer", "Five datasets, column picker, global search, CSV export", "table"],
+      ["Modern dropdowns", "Searchable, grouped, flag-aware listboxes with full keyboard support", "filter"],
       ["Data dictionary", "Every column documented with type and source", "book"],
       ["Validation center", "19 checks with pass/fail cards and details", "shield"],
       ["Figures gallery", "Pipeline figures with findings and a lightbox", "image"],
@@ -1195,6 +1364,8 @@
       ["Reduced motion", "Disables every transition and animation", "zap"],
       ["Hidden scrollbars", "No visible bars, scrolling still works; can be restored", "minus"],
       ["SVG icon set", "45+ inline icons, no external assets", "sparkles"],
+      ["Floating rounded shell", "Rounded sidebar, top bar, footer and settings drawer", "layout"],
+      ["Collapsible sidebar", "Icon rail on desktop with a persisted state and [ shortcut", "menu"],
       ["Focus rings & ARIA", "Dialogs, labels and keyboard focus are handled", "target"],
       ["No pie charts", "The chart type follows the data", "chart-bar"],
     ] },
@@ -1224,6 +1395,9 @@
     "Account & settings drawer with 20 controls",
     "14 workspace views, including 5 filterable builders",
     "SVG chart toolkit: bars, lines, stacked bars, log scatter",
+    "Searchable modern dropdowns on every select",
+    "Rounded floating sidebar, top bar, footer and settings drawer",
+    "Collapsible sidebar with a persisted icon-rail mode",
     "Hidden scrollbars everywhere (optional)",
     "45+ inline icons and a fully icon-driven navigation",
     "Arabic country names with normalised search",
@@ -1288,6 +1462,12 @@
   // ------------------------------------------------------------------ actions
   const ACTIONS = {
     goto(ds) { navigate(ds.route); },
+    "toggle-sidebar-collapse"() {
+      state.settings.sidebarCollapsed = !state.settings.sidebarCollapsed;
+      saveSettings();
+      applySettings();
+      if ($("#settings-drawer").classList.contains("open")) renderSettings();
+    },
     sort(ds) {
       const f = state.F[ds.view];
       if (!f) return;
@@ -1424,6 +1604,10 @@
       fn(el.dataset, el, event);
     });
 
+    document.addEventListener("click", (event) => {
+      if (OPEN_SELECT && !event.target.closest(".mselect")) closeModernSelect();
+    });
+
     document.addEventListener("change", (event) => {
       const el = event.target.closest("[data-filter]");
       if (!el) return;
@@ -1433,6 +1617,7 @@
       let value = el.type === "checkbox" ? el.checked : el.value;
       if (["minMedals", "topN", "from", "to", "pageSize"].includes(key)) value = Number(value);
       f[key] = value;
+      if (view === "indicators" && key === "from" && Number(f.to) < Number(value)) f.to = Number(value);
       if (view === "explorer" && key === "dataset") { f.columns = []; f.page = 1; }
       if (key !== "page") f.page = 1;
       persistFilters();
@@ -1463,6 +1648,7 @@
       if (event.key === "Escape") { closeOverlays(); return; }
       if (typing) return;
       if (event.key === "t" || event.key === "T") { toggleTheme(); }
+      else if (event.key === "[") { ACTIONS["toggle-sidebar-collapse"](); }
       else if (event.key === "?") { event.preventDefault(); showHelp(); }
       else if (event.key === "/") {
         event.preventDefault();
@@ -1478,9 +1664,14 @@
     }
 
     $("#sidebar-open").addEventListener("click", openSidebar);
+    $("#sidebar-collapse").addEventListener("click", () => ACTIONS["toggle-sidebar-collapse"]());
+    $$(".nav-item").forEach((a) => {
+      const label = a.querySelector("span:not(.nav-badge)");
+      if (label) a.title = label.textContent.trim();
+    });
     $("#sidebar-close").addEventListener("click", closeSidebar);
     $("#overlay").addEventListener("click", () => { closeSidebar(); closeSettings(); });
-    $("#settings-btn").addEventListener("click", openSettings);
+    $("#settings-btn")?.addEventListener("click", openSettings);
     $("#avatar-btn").addEventListener("click", openSettings);
     $("#open-settings").addEventListener("click", openSettings);
     $("#settings-close").addEventListener("click", closeSettings);
@@ -1542,7 +1733,7 @@
   }
   function showHelp() {
     openModal("Keyboard shortcuts", `<div class="grid grid-2">
-      ${[["Ctrl / ⌘ + K", "Command palette"], ["T", "Toggle light / dark"], ["/", "Focus the search field"], ["?", "This help"], ["Esc", "Close palette, drawer or modal"], ["↑ ↓", "Move in the palette"], ["Enter", "Open the selected palette item"]].map(([k, v]) => `<div class="setting"><div class="setting-label"><strong>${esc(v)}</strong></div><div class="setting-control"><kbd>${esc(k)}</kbd></div></div>`).join("")}
+      ${[["Ctrl / ⌘ + K", "Command palette"], ["T", "Toggle light / dark"], ["[", "Collapse / expand the sidebar"], ["/", "Focus the search field"], ["?", "This help"], ["Esc", "Close palette, drawer or modal"], ["↑ ↓", "Move in the palette"], ["Enter", "Open the selected palette item"]].map(([k, v]) => `<div class="setting"><div class="setting-label"><strong>${esc(v)}</strong></div><div class="setting-control"><kbd>${esc(k)}</kbd></div></div>`).join("")}
     </div><p class="small muted mt">Tip: every table header is clickable, every explorer has a CSV button, and the settings drawer has 20 live controls.</p>`);
   }
 

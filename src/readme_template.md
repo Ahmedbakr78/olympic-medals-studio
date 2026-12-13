@@ -285,7 +285,7 @@ A local, read-only Flask + vanilla-JS dashboard over the published data - no ext
 |---|---|
 | **14 views** | Overview · Medals explorer · Efficiency lab · Compare builder · Egypt · Team mapping · Indicators · Data explorer · Dictionary · Validation · Figures · Reports · Features · About |
 | **Builders** | live filters, sorting, pagination, column picker, top-N, year ranges, minimum medals, region, historical toggle |
-| **Design** | light / dark / system themes, 6 accents, 3 densities, font scaling, reduced motion, hidden scrollbars |
+| **Design** | light / dark / system themes, 6 accents, 3 densities, font scaling, reduced motion, hidden scrollbars, collapsible sidebar, searchable dropdowns |
 | **Mobile** | fixed drawer sidebar, responsive tables and charts, tested at 390 px with zero horizontal overflow |
 | **Extras** | command palette (⌘K), CSV export, Arabic-normalised search, figure lightbox, Markdown reader, 28 persisted settings |
 
