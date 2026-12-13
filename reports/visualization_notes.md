@@ -20,11 +20,11 @@ Across 87 medal-winning countries in 2024, GDP and medals have a rank correlatio
 
 Grenada leads 2024 with 17.06 medals per million people, ahead of Dominica (15.10).
 
-## Egypt medals across all Games
+## Egypt medals at every Summer Games
 
-![Egypt medals across all Games](figures/fig4_egypt_medals.png)
+![Egypt medals at every Summer Games](figures/fig4_egypt_medals.png)
 
-Egypt has won 41 medals in 12 Games; the best Games is 2020 with 6 medals.
+Egypt won 41 medals in 12 of 30 Games, with a best of 6 in 2020; zero bars are Games without a medal, including those not attended. The 1960 medals were won as the United Arab Republic.
 
 ## Main numeric column before and after cleaning
 

@@ -136,21 +136,34 @@ def make_figures(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.Logge
                                 f"ahead of {top.iloc[-2]['country_name']} "
                                 f"({top.iloc[-2]['medals_per_million']:.2f}).")})
 
-    # 4. Egypt's medals across all Games
-    egypt_plot = egypt.set_index("games_year")[["gold", "silver", "bronze"]]
-    ax = egypt_plot.plot.bar(stacked=True, figsize=(8, 4.6),
+    # 4. Egypt's medals across all Games, with a zero bar where there was no medal
+    games = sorted(int(year) for year in cfg["sources"]["wikipedia"]["pages"])
+    egypt_plot = egypt.set_index("games_year")[["gold", "silver", "bronze"]].reindex(games, fill_value=0)
+    ax = egypt_plot.plot.bar(stacked=True, figsize=(9, 4.6),
                             color=[PALETTE["gold"], PALETTE["silver"], PALETTE["bronze"]], width=0.7)
-    ax.set_title(f"{case_label} medals at every Summer Games where {case_label} won")
+    ax.set_title(f"{case_label} medals at every Summer Games, {games[0]}-{games[-1]}")
     ax.set_xlabel("Games year")
     ax.set_ylabel("Medals")
     ax.legend(["Gold", "Silver", "Bronze"], loc="upper left")
     totals = egypt_plot.sum(axis=1)
     for i, value in enumerate(totals):
-        ax.text(i, value + 0.1, str(int(value)), ha="center", fontsize=7)
+        ax.text(i, value + 0.08, str(int(value)), ha="center", fontsize=7,
+                color=PALETTE["dark"] if value else PALETTE["muted"])
+    # years in which the case-study country competed under the United Arab Republic name
+    uar = medals[(medals["mapped_cca3"] == case_code) & (medals["team_name"] == "United Arab Republic")]
+    for year in uar["games_year"].astype(int):
+        position = games.index(year)
+        ax.annotate("UAR (United\nArab Republic)", (position, totals[year] + 0.4), xytext=(position, totals[year] + 1.7),
+                    ha="center", fontsize=7, arrowprops={"arrowstyle": "-", "color": PALETTE["muted"]})
+    ax.set_ylim(0, totals.max() + 1.2)
+    best = ", ".join(str(year) for year in totals[totals == totals.max()].index)
+    note = f" The {', '.join(map(str, uar['games_year'].astype(int)))} medals were won as the United Arab Republic." \
+        if len(uar) else ""
     figures.append({"file": _save(ax.figure, cfg, "fig4_egypt_medals.png", logger),
-                    "title": f"{case_label} medals across all Games",
-                    "finding": (f"{case_label} has won {int(totals.sum())} medals in {len(totals)} Games; the best "
-                                f"Games is {int(totals.idxmax())} with {int(totals.max())} medals.")})
+                    "title": f"{case_label} medals at every Summer Games",
+                    "finding": (f"{case_label} won {int(totals.sum())} medals in {int((totals > 0).sum())} of "
+                                f"{len(totals)} Games, with a best of {int(totals.max())} in {best}; zero bars are "
+                                f"Games without a medal, including those not attended.{note}")})
 
     # 5. the main numeric column before and after cleaning
     before = ctx["medals_raw"]["total_reported"].dropna()
