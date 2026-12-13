@@ -32,7 +32,7 @@ Mac / Linux (the first run creates `.venv` and installs `requirements.txt`):
 ./run.sh
 ```
 
-Windows (PowerShell, from the project folder):
+Windows (from the project folder): `.\run.bat` does the same, or by hand in PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -41,7 +41,9 @@ pip install -r requirements.txt
 python -m src.pipeline
 ```
 
-The options below work with both `./run.sh` and `python -m src.pipeline`:
+If PowerShell refuses to run `activate`, skip it and call `.venv\Scripts\python` instead of `python`.
+
+The options below work with `./run.sh`, `run.bat` and `python -m src.pipeline`:
 
 | Command | What it does |
 |---|---|
@@ -52,6 +54,7 @@ The options below work with both `./run.sh` and `python -m src.pipeline`:
 
 **Change a setting and re-run:** edit `config.yaml` (for example `project.twist.recent_games_year` or
 `cleaning.fuzzy_match_threshold`), then run `./run.sh` again. It recomputes everything from raw in a few seconds.
+Put the setting back and run once more, and the outputs are byte-identical to before.
 
 **Trace rows back to raw data** (on Windows use `python`; each run picks and prints a new seed, `--seed N` repeats it):
 
@@ -67,7 +70,19 @@ The options below work with both `./run.sh` and `python -m src.pipeline`:
 
 **Optional extra: dashboard.** `app/` is a local, read-only Flask dashboard over the published data. It is not
 part of the required pipeline. Start it with `./serve.sh` after one run (Windows: `python app/server.py`) and
-open `http://127.0.0.1:9341`.
+open `http://127.0.0.1:9341`. Ctrl-C stops it.
+
+**If something goes wrong.** A run that stops (failed check, changed raw file, crash) changes no published file;
+only `logs/` is written. The console names the failed checks and rows, also saved in
+`logs/last_failed_validation.md`.
+
+| Problem | What to do |
+|---|---|
+| No internet | A normal run is offline. Only the first setup (installing packages), `--download` and `--sample` need the network. |
+| Port 9341 busy | The dashboard uses the next free port and prints the address. |
+| Wrong or old Python | Install Python 3.12 or newer and run again; a broken `.venv` is rebuilt automatically. |
+| A raw file was edited | `git checkout -- data/raw` |
+| A setting was edited | `git checkout -- config.yaml` |
 
 **Repository map**
 
@@ -75,7 +90,7 @@ open `http://127.0.0.1:9341`.
 README.md          this file (generated from src/readme_template.md)
 requirements.txt   pinned dependencies
 config.yaml        paths, sources, retries, thresholds, twist
-run.sh             one command for the pipeline
+run.sh, run.bat    one command for the pipeline (Mac/Linux, Windows)
 schedule.md        scheduled job and retry plan
 data/raw/          untouched dated snapshots, cached pages and MANIFEST.csv
 data/interim/      per-source cleaned files
@@ -127,7 +142,8 @@ Raw rows reconcile with final plus rejected rows: **1,461 = 1,431 + 30** for Wik
    become 31 December UTC; invalid dates are logged.
 9. **Raw is sacred, output is gated:** every run re-hashes all 35 raw files against
    `data/raw/MANIFEST.csv` and runs 19 checks (19 passed on this run,
-   see [`reports/validation_report.md`](reports/validation_report.md)); any failure stops publication.
+   see [`reports/validation_report.md`](reports/validation_report.md)). Outputs are built in a scratch folder and
+   moved into place only if the whole run succeeds, so a failure publishes nothing.
 
 ## 6. Figures
 
