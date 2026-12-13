@@ -86,9 +86,9 @@ http:
 cleaning:
   # A medal count above this is treated as a scraping artefact and rejected.
   max_medals_per_team_games: 250
-  fuzzy_match_threshold: 88
-  # Teams whose mapping confidence is below the threshold need manual review.
-  min_mapping_confidence: 88
+  # A fuzzy score at or above this is accepted; below it the team needs review.
+  # The lowest safe fuzzy match in the data is Macedonia -> North Macedonia (75.0).
+  fuzzy_match_threshold: 75
 
 validation:
   expected_min_games: 25

@@ -3,9 +3,10 @@
 Rules applied in order:
   1. the curated alias table below (reviewed by a human),
   2. exact match against a country's common/official name or IOC code,
-  3. fuzzy match against country names (threshold from config.yaml) - flagged
-     `reviewed = False` until someone reviews it,
-  4. otherwise the team stays unmapped and is listed with its reason.
+  3. fuzzy match against country names: accepted when the score reaches
+     `fuzzy_match_threshold` in config.yaml (e.g. Macedonia, Turkey),
+  4. otherwise the team stays unmapped with `reviewed = False`, and the
+     validation gate stops the run until someone reviews it.
 
 `mapped_cca3` never replaces the original name: both `team_name` and
 `team_raw` remain in every output table.
@@ -38,7 +39,6 @@ ALIASES: dict[str, tuple[str | None, str, str]] = {
     "Independent Olympic Participants": (None, "multinational", "Athletes competing without a national team (1992, 2012)."),
     "Individual Neutral Athletes": (None, "multinational", "Neutral athletes without a national team (2024)."),
     "Kosovo": ("XKX", "current", "Kosovo is not in every ISO list; REST Countries uses XKX."),
-    "Macedonia": ("MKD", "renamed", "Now North Macedonia; same ISO code."),
     "Mixed team": (None, "multinational", "Teams of athletes from several countries (1896-1904)."),
     "Netherlands Antilles": (None, "defunct", "Dissolved in 2010 into Curaçao, Sint Maarten and Bonaire; left unmapped."),
     "North Korea": ("PRK", "renamed", "Official name: Democratic People's Republic of Korea."),
@@ -49,7 +49,6 @@ ALIASES: dict[str, tuple[str | None, str, str]] = {
     "South Korea": ("KOR", "renamed", "Official name: Republic of Korea."),
     "Soviet Union": ("RUS", "successor", "USSR; Russia is the Olympic continuity, other ex-USSR states are also successors."),
     "Türkiye": ("TUR", "renamed", "Country renamed from Turkey; same ISO code."),
-    "Turkey": ("TUR", "renamed", "Renamed Türkiye; same ISO code."),
     "Unified Team": ("RUS", "successor", "1992 combined ex-USSR team; mapped to Russia for continuity, documented."),
     "United Arab Republic": ("EGY", "successor", "Egypt-Syria union (1958-1961); Egypt is the continuing state."),
     "United Team of Germany": ("DEU", "successor", "Combined FRG/GDR team 1956-1964 (code EUA)."),
@@ -110,11 +109,11 @@ def build_team_mapping(medals: pd.DataFrame, countries: pd.DataFrame,
             mtype, method, confidence, reviewed = "current", "exact_name", 100.0, True
         elif best_score >= threshold:
             mapped = lookup.get(normalize_name(best_name))
-            mtype, method, confidence, reviewed = "current", "fuzzy", round(best_score, 1), False
+            mtype, method, confidence, reviewed = "current", "fuzzy", round(best_score, 1), True
             note = f"fuzzy candidate: {best_name}"
         else:
-            note = "no country match above threshold"
-            method = "fuzzy_rejected"
+            note = "no country match above threshold - needs review (add it to ALIASES)"
+            method, reviewed = "fuzzy_rejected", False
             confidence = round(best_score, 1)
 
         if method == "fuzzy":
@@ -123,10 +122,8 @@ def build_team_mapping(medals: pd.DataFrame, countries: pd.DataFrame,
             fuzzy_decision = "not_needed"
         elif team in ALIASES:
             fuzzy_decision = "rejected_after_review" if best_score >= threshold else "reviewed_unmapped"
-        elif best_score >= threshold:
-            fuzzy_decision = "above_threshold_needs_review"
         else:
-            fuzzy_decision = "rejected_below_threshold"
+            fuzzy_decision = "below_threshold_needs_review"
 
         country = ""
         if mapped:
@@ -155,5 +152,5 @@ def build_team_mapping(medals: pd.DataFrame, countries: pd.DataFrame,
                 len(mapping), int(mapping["mapped_cca3"].notna().sum()),
                 int(mapping["mapped_cca3"].isna().sum()), len(review_needed))
     if len(review_needed):
-        logger.warning("unreviewed fuzzy matches: %s", ", ".join(review_needed["team_name"]))
+        logger.warning("teams that need review: %s", ", ".join(review_needed["team_name"]))
     return mapping

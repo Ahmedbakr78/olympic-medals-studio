@@ -72,14 +72,12 @@ def _finalise_validation(validation: pd.DataFrame, cfg: dict[str, Any], logger: 
     logger.info("validation gate passed (%s checks)", len(validation))
 
 
-def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_after: str | None = None) -> None:
+def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool) -> None:
     interim = ROOT / cfg["paths"]["interim"]
     rejected = ROOT / cfg["paths"]["rejected"]
     final = ROOT / cfg["paths"]["final"]
 
     _fetch(cfg, logger, download)
-    if stop_after == "fetch":
-        return
 
     medals_kept, medals_rej = clean_wikipedia(cfg, logger)
     countries, countries_rej = clean_countries(cfg, logger)
@@ -95,33 +93,23 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
     _save(wb_rej, rejected / "worldbank_rejected.csv")
     page_dates = wikipedia_page_dates(cfg, logger)
     _save(page_dates, interim / "wikipedia_page_dates.csv")
-    if stop_after == "clean":
-        return
 
     mapping = blank_to_na(build_team_mapping(medals_kept, countries, cfg, logger))
     _save(mapping, interim / "team_mapping.csv")
-    if stop_after == "mapping":
-        return
 
     medals_t = transform_medals(medals_kept, logger)
     indicators = transform_indicators(wb_kept, logger)
     _save(medals_t, interim / "medals_transformed.csv")
     _save(indicators, interim / "indicators_wide.csv")
-    if stop_after == "transform":
-        return
 
     integrated, merge_stats = integrate(medals_t, mapping, countries, indicators, wb_countries, logger)
     _save(integrated["medals"], interim / "medals_integrated.csv")
     _save(integrated["countries"], interim / "countries_enriched.csv")
     (interim / "merge_stats.json").write_text(json.dumps(merge_stats, indent=2), encoding="utf-8")
-    if stop_after == "integrate":
-        return
 
     results = analyze(integrated["medals"], cfg, logger)
     _save(results["efficiency_ranking"], interim / "efficiency_ranking.csv")
     _save(results["egypt_by_games"], interim / "egypt_by_games.csv")
-    if stop_after == "analyze":
-        return
 
     manifest_check = verify_manifest(cfg)
     validation = run_validation({
@@ -132,8 +120,6 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
         "merge_stats": merge_stats, "manifest_check": manifest_check,
     }, logger)
     _finalise_validation(validation, cfg, logger)
-    if stop_after == "validate":
-        return
 
     ctx = {
         "medals": integrated["medals"], "medals_raw": pd.concat([medals_kept, medals_rej]),
@@ -144,8 +130,6 @@ def run_full(cfg: dict[str, Any], logger: logging.Logger, download: bool, stop_a
         "egypt_by_games": results["egypt_by_games"], "cfg": cfg,
     }
     figures = make_figures(ctx, cfg, logger)
-    if stop_after == "figures":
-        return
 
     datasets = publish_datasets(ctx, cfg, logger)
     publish_app_data(ctx, datasets, figures, validation, cfg, logger)
@@ -180,22 +164,23 @@ def load_late_ctx(cfg: dict[str, Any], logger: logging.Logger) -> dict[str, Any]
 
 
 def run_late(cfg: dict[str, Any], logger: logging.Logger, stage: str) -> None:
+    """Re-run one late stage from the saved tables, then refresh every output that depends on it."""
     ctx = load_late_ctx(cfg, logger)
     app_dir = ROOT / cfg["paths"]["app_data"]
     if stage == "validate":
-        manifest_check = verify_manifest(cfg)
-        validation = run_validation({**ctx, "manifest_check": manifest_check}, logger)
+        validation = run_validation({**ctx, "manifest_check": verify_manifest(cfg)}, logger)
         _finalise_validation(validation, cfg, logger)
-    elif stage == "figures":
-        make_figures(ctx, cfg, logger)
     else:
         validation = pd.read_csv(ROOT / cfg["paths"]["interim"] / "validation.csv", keep_default_na=False)
-        fig_path = app_dir / "figures.json"
-        figures = json.loads(fig_path.read_text(encoding="utf-8")) if fig_path.exists() else make_figures(ctx, cfg, logger)
-        datasets = publish_datasets(ctx, cfg, logger)
-        publish_app_data(ctx, datasets, figures, validation, cfg, logger)
-        publish_reports(ctx, datasets, validation, figures, cfg, logger)
-        publish_readme(ctx, datasets, validation, figures, cfg, logger)
+    fig_path = app_dir / "figures.json"
+    if stage == "figures" or not fig_path.exists():
+        figures = make_figures(ctx, cfg, logger)
+    else:
+        figures = json.loads(fig_path.read_text(encoding="utf-8"))
+    datasets = publish_datasets(ctx, cfg, logger)
+    publish_app_data(ctx, datasets, figures, validation, cfg, logger)
+    publish_reports(ctx, datasets, validation, figures, cfg, logger)
+    publish_readme(ctx, datasets, validation, figures, cfg, logger)
     logger.info("late stage finished: %s", stage)
 
 
@@ -203,7 +188,8 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="Olympic medals data-wrangling pipeline")
     parser.add_argument("--download", action="store_true", help="fetch missing raw snapshots from the live sources")
     parser.add_argument("--stage", choices=["all"] + STAGES, default="all",
-                        help="run everything, or (re)run one stage")
+                        help="validate/figures/publish reuse the saved tables; any earlier stage "
+                             "recomputes from raw. Every stage carries through to the final outputs")
     parser.add_argument("--sample", type=int, nargs="?", const=10, metavar="N",
                         help="only download N records per source (default 10) into data/sample/ and exit")
     args = parser.parse_args(argv)
@@ -217,7 +203,7 @@ def main(argv: list[str] | None = None) -> None:
         elif args.stage in LATE_STAGES and (ROOT / cfg["paths"]["final"] / "olympic_medals.csv").exists():
             run_late(cfg, logger, args.stage)
         else:
-            run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
+            run_full(cfg, logger, args.download)
     except Exception:
         logger.exception("pipeline failed")
         raise

@@ -149,7 +149,7 @@ def publish_datasets(ctx: dict[str, Any], cfg: dict[str, Any], logger: logging.L
         "mapping_method": ("exact_name / curated_alias / fuzzy / fuzzy_rejected / unmapped", "Mapping"),
         "fuzzy_candidate": ("Closest country name by string similarity", "Mapping"),
         "fuzzy_score": ("Similarity score 0-100 for the fuzzy candidate", "Mapping"),
-        "fuzzy_decision": ("accepted / not_needed / reviewed_unmapped / rejected_after_review / rejected_below_threshold", "Mapping"),
+        "fuzzy_decision": ("accepted / not_needed / reviewed_unmapped / rejected_after_review / below_threshold_needs_review", "Mapping"),
         "confidence": ("Mapping confidence 0-100", "Mapping"),
         "reviewed": ("True when a human reviewed the mapping decision", "Mapping"),
         "note": ("Reason for the mapping decision", "Mapping"),
@@ -376,7 +376,8 @@ team names, even when an exact match or curated alias already wins, so the decis
 |---|---|
 {chr(10).join(f"| {k} | {v} |" for k, v in fuzzy_counts.items())}
 
-**No fuzzy match was accepted**, so there is no unreviewed guess in the dataset.
+Fuzzy matching decided **{int((mapping["fuzzy_decision"] == "accepted").sum())}** team(s): {", ".join(mapping.loc[mapping["fuzzy_decision"] == "accepted", "team_name"]) or "none"}. A score below the threshold
+is never guessed: the team stays unmapped and the validation gate stops the run.
 `not_needed` means an exact name or curated alias already resolved the team; `reviewed_unmapped` means the team is
 multinational or multi-successor and was deliberately left without a country; `rejected_after_review` means the
 candidate was above the threshold but a human overruled it (for example Australasia also represents New Zealand).
@@ -545,6 +546,8 @@ def publish_readme(ctx: dict[str, Any], datasets: dict[str, pd.DataFrame], valid
         "EFFICIENCY_ROWS": f"{len(efficiency):,}",
         "MAPPING_ROWS": len(mapping),
         "UNMAPPED_TEAMS": int(mapping["mapped_cca3"].isna().sum()),
+        "FUZZY_THRESHOLD": cfg["cleaning"]["fuzzy_match_threshold"],
+        "FUZZY_ACCEPTED": ", ".join(mapping.loc[mapping["fuzzy_decision"] == "accepted", "team_name"]) or "none",
         "TWIST_LABEL": cfg["project"]["twist"]["case_study_label"],
         "TWIST_COUNTRY": cfg["project"]["twist"]["case_study_country"],
         "HOST": cfg["app"]["host"],
