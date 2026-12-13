@@ -10,18 +10,20 @@ pages in `data/raw/cache/`. A normal run never contacts the live sites.
 ./run.sh --stage figures # re-run just one late stage
 ```
 
-## Refresh schedule (semester)
+## Scheduled job (semester)
 
-Raw is sacred: a refresh never edits an existing snapshot. The fetch code creates a new dated
-snapshot only when a source is missing; every page is downloaded once.
+The scheduled job fetches **only missing sources** and then rebuilds everything. It does not refresh
+snapshots that already exist, so with a complete `data/raw/` it downloads nothing and simply re-runs
+the pipeline and its checks. Raw is sacred: an existing snapshot is never edited, and taking a newer
+copy of a source is a deliberate manual change that is not part of this job.
 
 ```cron
-# every Monday at 03:15, refresh anything that is missing, rebuild, keep the log
-15 3 * * 1  cd /home/ahmed/Downloads/DW_Project && ./run.sh --download >> logs/cron.log 2>&1
+# every Monday at 03:15: fetch anything missing, rebuild, keep the log
+15 3 * * 1  cd /path/to/project && ./run.sh --download >> logs/cron.log 2>&1
 ```
 
-On Windows Task Scheduler: weekly trigger, action `bash -lc "./run.sh --download"`, start in the
-project folder.
+On Windows Task Scheduler: weekly trigger, program `python`, arguments `-m src.pipeline --download`,
+"Start in" the project folder (use the `python.exe` inside `.venv\Scripts`).
 
 ## Retry plan
 
