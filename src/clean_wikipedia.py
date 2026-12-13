@@ -192,6 +192,26 @@ def clean_wikipedia(cfg: dict[str, Any], logger: logging.Logger) -> tuple[pd.Dat
     return final, rejected
 
 
+def count_raw_table_rows(cfg: dict[str, Any]) -> tuple[int, int]:
+    """Count medal-table <tr> data rows straight from the raw HTML, without using the parser.
+
+    Returns (rows that contain at least one <td>, pages without a medal table).
+    """
+    total = missing = 0
+    for path in sorted((ROOT / cfg["paths"]["raw"] / "wikipedia").glob("wikipedia_*_*.html")):
+        if not re.match(r"wikipedia_\d{4}_\d{8}\.html$", path.name):
+            continue
+        soup = BeautifulSoup(path.read_text(encoding="utf-8", errors="replace"), "lxml")
+        for table in soup.select("table.wikitable"):
+            header = table.find("tr")
+            if header and {"gold", "silver", "bronze"} <= {_cell_text(c).lower() for c in header.find_all("th")}:
+                total += sum(1 for tr in table.find_all("tr") if tr.find("td"))
+                break
+        else:
+            missing += 1
+    return total, missing
+
+
 def wikipedia_page_dates(cfg: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
     """Parse the 'last edited' date of every cached page (explicit format -> UTC)."""
     from .dates import wikipedia_last_edited

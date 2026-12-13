@@ -6,6 +6,8 @@ from typing import Any
 
 import pandas as pd
 
+from .clean_wikipedia import count_raw_table_rows
+
 
 def _check(name: str, description: str, failing: int, detail: str = "") -> dict[str, Any]:
     return {"check": name, "description": description, "passed": failing == 0,
@@ -75,15 +77,15 @@ def run_validation(ctx: dict[str, Any], logger: logging.Logger) -> pd.DataFrame:
 
     # 13-15 row reconciliation (raw data rows = final + rejected)
     if manifest is not None:
-        wiki_mask = manifest["source"].eq("wikipedia") & manifest["file"].astype(str).str.contains(r"wikipedia_\d{4}_")
         wb_mask = manifest["source"].eq("worldbank") & manifest["file"].astype(str).str.endswith(".zip")
-        wiki_raw = int(manifest[wiki_mask]["rows"].dropna().sum())
         wb_raw = int(manifest[wb_mask]["rows"].dropna().sum())
     else:
-        wiki_raw = wb_raw = -1
+        wb_raw = -1
+    wiki_raw, pages_without_table = count_raw_table_rows(cfg)
     wiki_rows = len(ctx["medals_kept"]) + len(ctx["medals_rejected"])
-    checks.append(_check("medal_rows_reconcile", "Wikipedia raw rows = kept + rejected", abs(wiki_raw - wiki_rows),
-                         f"raw={wiki_raw}, kept={len(ctx['medals_kept'])}, rejected={len(ctx['medals_rejected'])}"))
+    checks.append(_check("medal_rows_reconcile", "Wikipedia raw rows = kept + rejected",
+                         abs(wiki_raw - wiki_rows) + pages_without_table,
+                         f"raw <tr> rows={wiki_raw}, pages without table={pages_without_table}, kept={len(ctx['medals_kept'])}, rejected={len(ctx['medals_rejected'])}"))
     wb_rows = len(ctx["wb_kept"]) + len(ctx["wb_rejected"])
     checks.append(_check("indicator_rows_reconcile", "World Bank raw rows = kept + rejected", abs(wb_raw - wb_rows),
                          f"raw={wb_raw}, kept={len(ctx['wb_kept'])}, rejected={len(ctx['wb_rejected'])}"))
