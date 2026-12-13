@@ -21,6 +21,7 @@ from .fetch_worldbank import fetch_worldbank
 from .figures import make_figures
 from .integrate import integrate
 from .provenance import raw_latest, verify_manifest
+from .sample import run_sample
 from .publish import (publish_app_data, publish_datasets, publish_readme, publish_reports,
                       write_validation_report)
 from .team_mapping import build_team_mapping
@@ -203,13 +204,17 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--download", action="store_true", help="fetch missing raw snapshots from the live sources")
     parser.add_argument("--stage", choices=["all"] + STAGES, default="all",
                         help="run everything, or (re)run one stage")
+    parser.add_argument("--sample", type=int, nargs="?", const=10, metavar="N",
+                        help="only download N records per source (default 10) into data/sample/ and exit")
     args = parser.parse_args(argv)
     cfg = load_config()
     ensure_dirs(cfg)
     logger = setup_logging(cfg, "pipeline")
     logger.info("pipeline start (stage=%s, download=%s)", args.stage, args.download)
     try:
-        if args.stage in LATE_STAGES and (ROOT / cfg["paths"]["final"] / "olympic_medals.csv").exists():
+        if args.sample is not None:
+            run_sample(cfg, logger, args.sample)
+        elif args.stage in LATE_STAGES and (ROOT / cfg["paths"]["final"] / "olympic_medals.csv").exists():
             run_late(cfg, logger, args.stage)
         else:
             run_full(cfg, logger, args.download, None if args.stage == "all" else args.stage)
