@@ -6,7 +6,7 @@ import logging
 from pathlib import Path
 from typing import Any
 
-from .common import PoliteClient, write_json
+from .common import ROOT, PoliteClient, write_json
 from .provenance import raw_latest, save_raw, set_raw_rows
 
 SOURCE = "worldbank"
@@ -45,7 +45,7 @@ def fetch_worldbank(cfg: dict[str, Any], client: PoliteClient, logger: logging.L
                              json.dumps(records, ensure_ascii=False, indent=2).encode(),
                              "json", f"{wb['country_api_url']}?format=json",
                              notes=f"country metadata API, {len(records)} records, {pages} pages")
-        write_json(Path(cfg["paths"]["interim"]) / "worldbank_country_metadata_pages.json",
+        write_json(ROOT / cfg["paths"]["interim"] / "worldbank_country_metadata_pages.json",
                    {"pages": pages, "per_page": per_page, "records": len(records)})
     records = json.loads(meta_path.read_text(encoding="utf-8"))
     set_raw_rows(cfg, meta_path, len(records),
